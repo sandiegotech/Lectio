@@ -688,7 +688,7 @@ def llms_txt(library: list[dict], index_desc: str, mission_desc: str) -> str:
         a = real_author(b)
         lines.append(f"- [{b['work']['title']}{', ' + a if a else ''}]({BASE}/lectio/{b['url']}/): {seo_of(b)[1]}")
     lines += ["", "## The Institute", ""]
-    for name, rel in (("Daily", "daily.html"), ("Academics", "academics.html"), ("Projects", "projects.html"),
+    for name, rel in (("The degree", "academics.html"), ("Daily", "daily.html"), ("Projects", "projects.html"),
                       ("Philosophy", "philosophy.html"), ("Papers", "papers/index.html")):
         d = meta_description(rel)
         if d:
@@ -711,9 +711,9 @@ MASTHEAD = """  <!-- ============ MASTHEAD ============ -->
       <a href="/" class="wordmark"><img class="masthead-crest" src="/assets/sdit-shield-ink.png" alt="" width="19" height="23" /><span>San Diego Institute of Technology</span></a>
       <button class="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
       <nav class="toc" id="site-nav" aria-label="Site">
+        <a href="/academics.html">Degree</a>
+        <a href="/lectio/" class="is-active">Lectio</a>
         <a href="/daily.html">Daily</a>
-        <a href="/academics.html">Academics</a>
-        <a href="/projects.html" class="is-active">Projects</a>
         <a href="/events.html">Events</a>
         <a href="/philosophy.html">Philosophy</a>
         <a href="/apply.html" class="is-apply">Join</a>
