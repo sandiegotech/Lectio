@@ -1,8 +1,8 @@
 # Lectio — the plan
 
 Written 2026-11-17. `BIBLE.md` says what Lectio is. This says what happens next, and where
-things live. It has seven parts: V1, the editions, releases, models and vintages, print,
-the website, and spare tokens.
+things live. Its parts: V1, the editions, releases, models and vintages, print, the website,
+where things live, spare tokens, and how the books are stored and delivered.
 
 Three commands show where everything stands:
 
@@ -67,7 +67,8 @@ fixed. Nothing else is in the way.
 ### Not in V1
 
 Audio, accounts, downloads on demand, the Lexicon, other languages, the cloud Philosopher.
-All stay in the bible. None ships until V1 is live and being read.
+All stay in the bible. None ships until V1 is live and being read. Downloads on demand come
+first after it, in 1.1 (part 9).
 
 ## 2. The editions
 
@@ -150,6 +151,9 @@ from that day. So books do not need an App Store release each: one app update a 
 carries the next four or five finished books, and each appears on its Monday. A book is put
 in an update only when it is **ready**. If it is not ready, it does not go in, and the next
 one moves up (`tools/release.py hold <slug>`, then `schedule`).
+
+This is the route for 1.0 only. From 1.1 a book is a file on the server and needs no app
+update at all (part 9).
 
 **The weekly routine.**
 
@@ -291,3 +295,86 @@ start and end, what was done, what failed.
 
 **During the week.** Keep a tenth of the allowance as a floor for ordinary work. If Monday
 evening shows more than a third unused, start the run early rather than larger.
+
+## 9. Storing and delivering the books
+
+Decided 2026-12-25. Each book is its own small download. The reason is not size. It is that
+a book inside the app can only be released by an app update and Apple's review, and a weekly
+release should not depend on either.
+
+**The measurements** (2026-12-25, 17 works in the bundle):
+
+- A book is about 0.5 MB compressed and 1.5 MB on disk. The largest, the *Iliad* with three
+  editions, is 1.1 MB compressed.
+- The whole app with 17 books is a 9.6 MB download.
+- All 219 books in the register would be about 110 MB compressed, 330 MB on disk.
+
+Text will never strain a phone. Audio will (100–400 MB a work), and it is handled apart.
+
+### How a book is stored
+
+- **The catalog.** One small file listing every released book: title, author, cover, size,
+  version, release date, fingerprint, and where its pack is. The app fetches it on launch
+  and keeps the last copy, so it works offline. It is the only thing held in memory.
+- **A pack per book.** One compressed file holding that work's `work.json`, editions,
+  enrichment and cover: the same folder the bundle has now, zipped. Each version has its own
+  file name and is never changed, so it caches forever, and a bad release is undone by
+  pointing the catalog back at the last one.
+- **Hosting.** Static files on the S3 and CloudFront setup SDIT already runs. No server. A
+  tool writes the packs and the catalog from `content/`, the way `tools/site.py` writes the
+  site. Packs do not go in the website repo.
+- **Their own host** (decided 2026-12-25): the packs and the catalog live on a host of
+  their own, `books.sandiegotech.org` unless a better name is chosen, with its own bucket,
+  apart from the website's deploy. Not set up yet.
+- **In the app.** The Library shows every released book from the catalog. Tapping one
+  downloads it, a second or two, and it stays on the device. A few starter books stay built
+  in, so a first launch with no signal still has something to read.
+- **Audio, later.** Apple-hosted asset packs (Background Assets, iOS 26+), with Cloudflare R2
+  as the fallback. Never bundled, never in git.
+
+### What keeps it fast and stable
+
+- Only the catalog is in memory. A book's text is decoded when it is opened, as now.
+- A download is checked against its fingerprint and moved into place only when complete. A
+  dropped connection cannot leave half a book.
+- Segment ids stay frozen, so a corrected edition replaces the old one without losing
+  highlights, notes or the reader's place.
+- Every pack carries a format version. An older app skips a pack it cannot read.
+- Books are stored where iOS does not purge them (Application Support), and are left out of
+  the iCloud backup, since they can be fetched again.
+- A book the reader has opened is never removed by the app. Removing is the reader's choice.
+
+### Versions
+
+| Version | When | What |
+|---|---|---|
+| 1.0 | After the editor's review | Books inside the app: the launch shelf and whichever dated books are ready, hidden until their Monday. Monthly updates carry the rest (part 3). |
+| 1.1 | Before 2027-03-22, the twelfth dated Monday | The catalog and per-book packs. From here a weekly release is a file upload. |
+| 1.x | After that | Audio, search across downloaded books, other languages. A language is more packs. |
+
+1.0 does not wait on any of this. The dated Mondays are the time in which 1.1 is built and
+tested.
+
+### The weekly release, from 1.1
+
+1. The edition is approved (`tools/release.py approve <slug>`).
+2. Its pack is built and uploaded; its page goes up on the site.
+3. The catalog is updated with the book and its Monday.
+4. On Monday the app shows it, and the newsletter carries it.
+
+### Building 1.1, in order
+
+1. The pack and catalog format, written down in `CONTENT_PIPELINE.md`, with the format version.
+2. `tools/packs.py`: packs and catalog from `content/`, with fingerprints; a `--check`.
+3. `Library.swift`: read works from the built-in bundle and from the downloaded store, one
+   code path for both; catalog fetch with the cached copy as fallback.
+4. Download, verify, install; the Library's states (on the server, downloading, on device).
+5. Moving a reader from 1.0: books they have opened stay readable with no download.
+6. A week on TestFlight with the network off, slow, and cut mid-download.
+
+### Owed before 1.0
+
+- Three launch books are drafted but not in the bundle: *Apology, Crito & Phaedo*, *The Art
+  of War*, the Golden Sayings. The shelf is 17, not 20, until they are ingested and reviewed.
+- The age rating answers must cover everything the app can ever download, the whole
+  register, not only the launch shelf.
