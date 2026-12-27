@@ -1193,6 +1193,9 @@ def _giles_text(chapter: str, expect: int, name: str) -> str:
         if m:
             depth = 0                            # the next saying always ends a note
         opens, closes = b.count("["), b.count("]")
+        if depth > 0 and not b.startswith("[") and b[0].islower():
+            depth = 0                            # the saying resumes: the note before it never closed
+                                                 # its bracket in the source (XIII.26, after "in 1401.")
         if depth > 0 or b.startswith("[") or closes > opens:
             depth = max(0, depth + opens - closes)   # his brackets nest and do not always balance
             continue
