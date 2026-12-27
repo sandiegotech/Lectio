@@ -335,3 +335,154 @@ final class MockDocent: DocentProvider {
     }
 }
 #endif
+
+// MARK: - The definer (a held word with no editor's note)
+
+// Tier 1 is the editor's glossary, and it always wins. For every other word the
+// on-device model writes one line on what the word means in this sentence, with the
+// editor's nearby notes as grounding. It is labeled as machine-written, it never
+// leaves the phone, and the system dictionary stays one tap away.
+@MainActor
+final class WordDefiner: ObservableObject {
+    struct Request: Equatable {
+        var key: String              // segment + token: one answer per place in the text
+        var term: String
+        var sentence: String
+        var workTitle: String
+        var author: String
+        var composed: String
+        var notes: [String]
+    }
+
+    @Published private(set) var key = ""
+    @Published private(set) var text = ""
+    @Published private(set) var done = false
+    @Published private(set) var failed = false
+    private var cache: [String: String] = [:]
+    private var task: Task<Void, Never>?
+
+    static var isAvailable: Bool {
+        #if DEBUG
+        if ProcessInfo.processInfo.environment["LECTIO_DEBUG_DOCENT_MOCK"] != nil { return true }
+        #endif
+        #if canImport(FoundationModels)
+        if #available(iOS 26.0, *) { return AppleDocent.systemAvailability == .available }
+        #endif
+        return false
+    }
+
+    /// The finished line for this place in the text, if there is one.
+    func definition(for key: String) -> String? {
+        cache[key] ?? (key == self.key && done && !failed ? text : nil)
+    }
+
+    func define(_ r: Request) {
+        guard r.key != key || failed else { return }
+        task?.cancel()
+        key = r.key
+        failed = false
+        if let hit = cache[r.key] { text = hit; done = true; return }
+        text = ""
+        done = false
+        task = Task { [weak self] in
+            do {
+                var last = ""
+                for try await partial in Self.stream(r) {
+                    guard !Task.isCancelled, self?.key == r.key else { return }
+                    last = partial
+                    self?.text = Self.clean(partial, term: r.term)
+                }
+                guard let self, !Task.isCancelled, self.key == r.key else { return }
+                let line = Self.clean(last, term: r.term)
+                if line.isEmpty { self.failed = true } else { self.cache[r.key] = line; self.text = line }
+                self.done = true
+            } catch {
+                guard let self, !Task.isCancelled, self.key == r.key else { return }
+                self.failed = true
+                self.done = true
+            }
+        }
+    }
+
+    func cancel() {
+        task?.cancel()
+        task = nil
+        if !done { key = "" }
+    }
+
+    // The model likes to open with "In this passage, X means". The card already
+    // shows the word, so keep only the meaning.
+    private static func clean(_ s: String, term: String) -> String {
+        var out = s.trimmingCharacters(in: .whitespacesAndNewlines)
+            .trimmingCharacters(in: CharacterSet(charactersIn: "\"\u{201C}\u{201D}*"))
+        let word = NSRegularExpression.escapedPattern(for: term)
+        let opening = "^(meaning:\\s*)?(in this passage,?\\s*)?(the word\\s*)?[\"\u{201C}']?\(word)[\"\u{201D}']?,?\\s*"
+            + "(in this passage,?\\s*)?(here\\s*)?(is used (here )?to mean|is used to describe|means|refers to|are|is)\\s+(that\\s+)?"
+        if let r = out.range(of: opening, options: [.regularExpression, .caseInsensitive]) {
+            out.removeSubrange(r)
+        }
+        if let first = out.first, first.isLowercase { out = first.uppercased() + out.dropFirst() }
+        return out
+    }
+
+    private static func stream(_ r: Request) -> AsyncThrowingStream<String, Error> {
+        #if DEBUG
+        if ProcessInfo.processInfo.environment["LECTIO_DEBUG_DOCENT_MOCK"] != nil {
+            return AsyncThrowingStream { c in
+                c.yield("Willingness to give freely, of money or of oneself.")
+                c.finish()
+            }
+        }
+        #endif
+        #if canImport(FoundationModels)
+        if #available(iOS 26.0, *) {
+            return AsyncThrowingStream { continuation in
+                let work = Task { @MainActor in
+                    do {
+                        let session = LanguageModelSession(instructions: instructions)
+                        for try await snapshot in session.streamResponse(to: prompt(r)) {
+                            continuation.yield(snapshot.content)
+                        }
+                        continuation.finish()
+                    } catch {
+                        continuation.finish(throwing: error)
+                    }
+                }
+                continuation.onTermination = { _ in work.cancel() }
+            }
+        }
+        #endif
+        return AsyncThrowingStream { $0.finish(throwing: DocentError.notReady) }
+    }
+
+    // Tuned against the model on a list of plain, old and odd words. It is reliable on
+    // ordinary vocabulary and older senses, and it makes things up about names, so
+    // names never reach it (see ReaderView.plainMeaning).
+    private static let instructions = """
+    You are the dictionary inside a reading app for classic books. The reader has pressed \
+    on one word in a passage. Write what that word means as it is used in the passage.
+
+    Write one plain sentence of 8 to 25 words, the way a good learner's dictionary would. \
+    Begin with the meaning itself. Never begin with the word, with "In this passage" or \
+    with "It". When the passage shows a particular use, such as an older sense, a custom \
+    or a purpose, give that sense and say so. Do not quote the passage and do not address \
+    the reader.
+
+    Examples.
+    Passage: He took up the lyre and sang of the war. Word: lyre. Meaning: A small \
+    harp-like stringed instrument, played here to accompany a song.
+    Passage: Suffer the little children to come unto me. Word: suffer. Meaning: To allow \
+    or permit; this is an older use of the word.
+    Passage: She bore her grief with fortitude. Word: fortitude. Meaning: Courage and \
+    steadiness in facing pain or trouble.
+    """
+
+    private static func prompt(_ r: Request) -> String {
+        var lines = ["Book: \(r.workTitle) by \(r.author) (\(r.composed))"]
+        if !r.notes.isEmpty {
+            lines.append("Editor's notes on nearby terms:\n" + r.notes.map { "- \($0)" }.joined(separator: "\n"))
+        }
+        lines += ["Passage: \(r.sentence)", "Word: \(r.term)", "Meaning:"]
+        return lines.joined(separator: "\n")
+    }
+}

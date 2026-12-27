@@ -24,6 +24,7 @@ struct ReaderView: View {
     @Environment(\.scenePhase) private var scenePhase
 
     @StateObject private var docent = DocentService()
+    @StateObject private var definer = WordDefiner()
     @State private var compareScrollTarget: String?
     @State private var syncCmpSegId: String?
     @State private var panel: SidePanel?
@@ -1358,7 +1359,8 @@ struct ReaderView: View {
                     }
                     Spacer(minLength: 0)
                     Button {
-                        saved.toggle(SavedWord(term: term, definition: r.def ?? "",
+                        let written = definer.definition(for: "\(sp.segmentId)#\(sp.range.lowerBound)")
+                        saved.toggle(SavedWord(term: term, definition: r.def ?? written ?? "",
                                                workTitle: work.title, workId: work.id))
                     } label: {
                         let isSaved = saved.isSaved(term, workId: work.id)
@@ -1374,12 +1376,37 @@ struct ReaderView: View {
                         .font(.system(.footnote, design: .serif)).foregroundColor(pal.ink)
                         .lineLimit(5)
                         .fixedSize(horizontal: false, vertical: true)
-                } else {
-                    Text(SystemDictionary.hasDefinition(term)
-                         ? "Not in this book's glossary — Explore opens the dictionary."
-                         : "Not in this book's glossary yet.")
-                        .font(.caption).foregroundColor(pal.inkSoft)
+                } else if let plain = plainMeaning(sp, term: term) {
+                    Text(plain)
+                        .font(.system(.footnote, design: .serif)).foregroundColor(pal.ink)
                         .fixedSize(horizontal: false, vertical: true)
+                } else if WordDefiner.isAvailable, let request = defineRequest(sp, term: term),
+                          !(definer.key == request.key && definer.failed) {
+                    // No note of ours for this word: the phone's own model writes one line
+                    // on what it means in this sentence.
+                    let mine = definer.key == request.key
+                    VStack(alignment: .leading, spacing: 4) {
+                        if mine && !definer.text.isEmpty {
+                            Text(definer.text)
+                                .font(.system(.footnote, design: .serif)).foregroundColor(pal.ink)
+                                .lineLimit(5)
+                                .fixedSize(horizontal: false, vertical: true)
+                        } else {
+                            Text("Working out the meaning here…")
+                                .font(.caption).foregroundColor(pal.inkSoft)
+                        }
+                        Text("Written on this device by Apple\u{2019}s model, for this sentence.")
+                            .font(.caption2).foregroundColor(pal.inkSoft.opacity(0.8))
+                    }
+                    .task(id: request.key) { definer.define(request) }
+                } else {
+                    // No model on this phone: hand the word to the system dictionary.
+                    // iOS gives no way to show that text inside the card.
+                    Button { SystemDictionary.lookUp(term) } label: {
+                        Label("Look up in the dictionary", systemImage: "character.book.closed")
+                            .font(.footnote).foregroundColor(pal.accent)
+                    }
+                    .buttonStyle(.plain)
                 }
             } else {
                 HStack(alignment: .top, spacing: 8) {
@@ -1407,6 +1434,9 @@ struct ReaderView: View {
                         dismissPopups()
                         if hSize == .compact { panel = nil }
                     })
+                }
+                if let term, !term.isEmpty {
+                    cardAction("Dictionary", "character.book.closed") { SystemDictionary.lookUp(term) }
                 }
                 if docent.isAvailable {
                     Button {
@@ -1469,6 +1499,43 @@ struct ReaderView: View {
         if y < halfH + m { y = p.y + halfH + 28 }
         y = min(max(y, halfH + m), size.height - halfH - m)
         return CGPoint(x: x, y: y)
+    }
+
+    // Words answered without the model: old forms have one fixed meaning, and a name
+    // the editor has not written up is said to be just that, because the model invents
+    // biographies.
+    private func plainMeaning(_ sp: SelPopup, term: String) -> String? {
+        if let old = OldForms.meaning(term) { return old }
+        guard let seg = currentEdition?.sections.lazy.flatMap(\.segments).first(where: { $0.id == sp.segmentId })
+        else { return nil }
+        if WordDictionary.looksLikeName(tokens: WordFlowText.tokenize(seg.text), index: sp.range.lowerBound) {
+            return docent.isAvailable
+                ? "A name. This book\u{2019}s notes don\u{2019}t cover it yet; Ask can say what the passage shows."
+                : "A name. This book\u{2019}s notes don\u{2019}t cover it yet."
+        }
+        return nil
+    }
+
+    // What the definer needs: the words around the held one, and the editor's notes
+    // on anything named there. Kept short so the answer starts at once.
+    private func defineRequest(_ sp: SelPopup, term: String) -> WordDefiner.Request? {
+        guard let seg = currentEdition?.sections.lazy.flatMap(\.segments).first(where: { $0.id == sp.segmentId })
+        else { return nil }
+        let tokens = WordFlowText.tokenize(seg.text)
+        let i = sp.range.lowerBound
+        guard tokens.indices.contains(i) else { return nil }
+        let window = tokens[max(0, i - 35)...min(tokens.count - 1, i + 35)].joined()
+            .replacingOccurrences(of: "\n", with: " ").trimmingCharacters(in: .whitespacesAndNewlines)
+        var notes: [String] = []
+        for entry in library.enrichment[work.id]?.glossary ?? [] where notes.count < 5 {
+            let names = [entry.term] + (entry.aliases ?? [])
+            if names.contains(where: { WordDictionary.containsWord($0, in: window) }) {
+                notes.append("\(entry.term): \(entry.gloss)")
+            }
+        }
+        return WordDefiner.Request(key: "\(sp.segmentId)#\(i)", term: term, sentence: window,
+                                   workTitle: work.title, author: work.author, composed: work.composed,
+                                   notes: notes)
     }
 
     private func passageGloss(_ word: String) -> String? {

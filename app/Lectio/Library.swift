@@ -202,7 +202,17 @@ final class Library: ObservableObject {
     // Curated, in-context entry for a tapped word — resolved by term or any alias
     // (Roman names, patronymics, variant spellings). nil if the word isn't curated.
     func glossEntry(workId: String, term: String) -> Enrichment.GlossEntry? {
-        glossIndex[workId]?[WordDictionary.normalize(term)]
+        guard let index = glossIndex[workId] else { return nil }
+        let word = WordDictionary.normalize(term)
+        if let hit = index[word] { return hit }
+        // The editor wrote "virtue"; the page says "virtues" or "Zeus's". Try the plain
+        // form before giving up, longest ending first.
+        for (ending, put) in [("'s", ""), ("\u{2019}s", ""), ("ies", "y"), ("ing", ""), ("ing", "e"),
+                              ("es", ""), ("ed", ""), ("ed", "e"), ("s", ""), ("'", ""), ("\u{2019}", "")]
+        where word.count > ending.count + 2 && word.hasSuffix(ending) {
+            if let hit = index[String(word.dropLast(ending.count)) + put] { return hit }
+        }
+        return nil
     }
 
     // The work's concept-bearing terms (glossary entries bound to a Concept node, plus

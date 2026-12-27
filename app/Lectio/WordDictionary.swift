@@ -55,3 +55,87 @@ enum SystemDictionary {
         return top
     }
 }
+
+// Old forms the classics are full of. The on-device model is unreliable on these small
+// words, and the answer never depends on the sentence, so they are simply written down.
+enum OldForms {
+    static func meaning(_ word: String) -> String? { table[word] }
+    private static let table: [String: String] = [
+        "thou": "You, said to one person. An old form.",
+        "thee": "You, said to one person. An old form.",
+        "thy": "Your. An old form.",
+        "thine": "Yours, or your before a vowel. An old form.",
+        "thyself": "Yourself. An old form.",
+        "ye": "You, said to more than one person. An old form.",
+        "art": "Are, as in \u{201C}thou art.\u{201D} An old form.",
+        "wast": "Were, as in \u{201C}thou wast.\u{201D} An old form.",
+        "wert": "Were. An old form.",
+        "hast": "Have, as in \u{201C}thou hast.\u{201D} An old form.",
+        "hath": "Has. An old form.",
+        "hadst": "Had. An old form.",
+        "dost": "Do, as in \u{201C}thou dost.\u{201D} An old form.",
+        "doth": "Does. An old form.",
+        "didst": "Did. An old form.",
+        "shalt": "Shall, as in \u{201C}thou shalt.\u{201D} An old form.",
+        "wilt": "Will, as in \u{201C}thou wilt.\u{201D} An old form.",
+        "canst": "Can. An old form.",
+        "wouldst": "Would. An old form.",
+        "shouldst": "Should. An old form.",
+        "mayst": "May. An old form.",
+        "saith": "Says. An old form.",
+        "unto": "To. An old form.",
+        "ere": "Before. An old word.",
+        "oft": "Often. An old form.",
+        "nay": "No. An old word.",
+        "yea": "Yes, or indeed. An old word.",
+        "aye": "Yes; or, in older verse, always.",
+        "whence": "From where. An old word.",
+        "whither": "To where. An old word.",
+        "hither": "To this place. An old word.",
+        "thither": "To that place. An old word.",
+        "thence": "From there. An old word.",
+        "hence": "From here; or, for this reason.",
+        "wherefore": "Why, or for which reason. An old word.",
+        "whereof": "Of which, or of what. An old word.",
+        "betwixt": "Between. An old word.",
+        "verily": "Truly. An old word.",
+        "forsooth": "Indeed, in truth. An old word.",
+        "methinks": "It seems to me. An old word.",
+        "prithee": "Please; short for \u{201C}I pray thee.\u{201D}",
+        "anon": "Soon, or at once. An old word.",
+        "'tis": "It is. An old short form.",
+        "'twas": "It was. An old short form.",
+        "o'er": "Over. A short form used in verse.",
+        "e'er": "Ever. A short form used in verse.",
+        "ne'er": "Never. A short form used in verse.",
+        "wroth": "Angry. An old word.",
+        "quoth": "Said. An old word.",
+        "spake": "Spoke. An old form.",
+        "begat": "Fathered. An old form of \u{201C}begot.\u{201D}",
+        "behold": "Look, or see.",
+        "lo": "Look. An old word used to draw attention."
+    ]
+}
+
+extension WordDictionary {
+    /// A capitalized word that is not just the start of a sentence: a person, place, people
+    /// or title. `tokens` are the paragraph's tokens and `index` the held one.
+    static func looksLikeName(tokens: [String], index: Int) -> Bool {
+        guard tokens.indices.contains(index) else { return false }
+        let raw = tokens[index].trimmingCharacters(in: CharacterSet.alphanumerics.inverted)
+        guard let first = raw.first, first.isUppercase, raw != "I", raw.count > 1 else { return false }
+        var before = index - 1
+        while before >= 0, tokens[before].trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { before -= 1 }
+        let opensSentence = before < 0 || {
+            let prev = tokens[before].trimmingCharacters(in: .whitespacesAndNewlines)
+                .trimmingCharacters(in: CharacterSet(charactersIn: "\"\u{201D}\u{2019}')"))
+            return prev.last.map { ".?!:".contains($0) } ?? true
+        }()
+        if !opensSentence { return true }
+        // First word of a sentence: a name if the lowercase form is not an English word.
+        let lower = raw.lowercased()
+        let miss = UITextChecker().rangeOfMisspelledWord(in: lower, range: NSRange(location: 0, length: lower.utf16.count),
+                                                         startingAt: 0, wrap: false, language: "en")
+        return miss.location != NSNotFound
+    }
+}
