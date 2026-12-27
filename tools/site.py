@@ -54,6 +54,8 @@ from __future__ import annotations
 
 import argparse
 import glob
+from hashlib import sha256
+from pathlib import Path
 import html
 import json
 import os
@@ -528,7 +530,7 @@ def to_markdown(page_html: str, path: str) -> str:
         def handle_starttag(self, tag, attrs):
             a = dict(attrs)
             cls = a.get("class") or ""
-            if self.skip or tag in ("script", "style") or "lx-crumbs" in cls or "article-label" in cls:
+            if self.skip or tag in ("script", "style") or a.get("id") in ("audio-resume", "audio-restart") or "lx-jump" in cls or "lx-crumbs" in cls or "article-label" in cls:
                 self.skip += 1 if tag not in ("img", "br", "meta", "link") else 0
                 return
             if tag in ("ul", "ol"):
@@ -563,6 +565,10 @@ def to_markdown(page_html: str, path: str) -> str:
                 self.buf.append("**")
             elif tag == "code" and self.buf is not None:
                 self.buf.append("`")
+            elif tag == "audio" and a.get("src"):
+                self.close()
+                target = BOOKS + path + "#listen" if path.count("/") == 2 else BOOKS + a["src"]
+                self.out.extend(["", f"[Listen to the recording]({target})"])
             elif tag == "a":
                 if self.buf is None:
                     self.buf, self.kind = [], "p"
@@ -772,6 +778,8 @@ def page(*, title: str, desc: str, path: str, body: str, jsonld: dict,
     # On the books host the masthead and footer point back at the main site.
     mast = MASTHEAD.replace('href="/', f'href="{BASE}/') if books else MASTHEAD
     foot = FOOTER.replace('href="/', f'href="{BASE}/') if books else FOOTER
+    if 'id="listen"' in body:
+        head_extra += AUDIO_CSS
     books_css = '  <link rel="stylesheet" href="/books.css">\n' if books else ''
     img, w, h, alt = image or (f"{BASE}/assets/sdit-crest-navy.png", 1200, 696, ORG)
     card = "summary_large_image" if w > h else "summary"
@@ -889,6 +897,242 @@ def pdf_for(b: dict) -> dict | None:
     return None
 
 
+def attach_audio(b: dict, *, stage_media: bool = True) -> None:
+    """Only explicitly released tracks can enter Books. Media are uploaded separately."""
+    directory = Path(ROOT) / "audio" / b["work"]["id"]
+    if not (directory / "manifest.json").is_file():
+        return
+    manifest = load(directory / "manifest.json")
+    if not manifest.get("web"):
+        return
+    validate_audio(b, manifest, directory, require_media=False)
+    for track in manifest["tracks"]:
+        if track["sha256"] not in manifest["web"]:
+            raise ValueError("Unreleased recording")
+        media = directory / "media" / track["file"]
+        if stage_media and media.exists():
+            dest = Path(BOOKS_OUT) / "audio" / track["file"]
+            dest.parent.mkdir(exist_ok=True, parents=True)
+            if not dest.exists() or sha256(dest.read_bytes()).hexdigest() != track["sha256"]:
+                shutil.copyfile(media, dest)
+    b["recording"] = manifest
+    b["voiceNotes"] = (directory / "script" / "voice.html").read_text(encoding="utf-8")
+
+
+def validate_audio(b: dict, manifest: dict, directory: Path, *, require_media: bool) -> None:
+    """Check the same edition, segment order, timings and media for draft and released audio."""
+    if manifest["editionId"] != b["lectio"]["id"] or manifest["workId"] != b["work"]["id"]:
+        raise ValueError("Audio belongs to a different edition")
+    if not manifest["tracks"]:
+        raise ValueError("No recorded chapters")
+    sections = {s["id"]: s for s in b["lectio"]["sections"]}
+    if not manifest["preview"] and [t["sectionId"] for t in manifest["tracks"]] != [
+            c["sec"]["id"] for c in chapters_of(b)]:
+        raise ValueError("The audiobook must cover every chapter in order")
+    for track in manifest["tracks"]:
+        sec = sections[track["sectionId"]]
+        segments = {s["id"]: s["text"] for s in sec["segments"] if s["kind"] != "omit"}
+        if not manifest["preview"] and [m["segmentId"] for m in track["marks"]] != list(segments):
+            raise ValueError("Missing or out-of-order audio cues in " + track["title"])
+        words = "\n\n".join(segments[m["segmentId"]] for m in track["marks"])
+        times = [m["t"] for m in track["marks"]]
+        if not times or times[0] != 0 or times != sorted(set(times)) or times[-1] >= track["duration"]:
+            raise ValueError("Invalid audio positions")
+        if sha256(words.encode()).hexdigest() != track["textSha256"]:
+            raise ValueError("The recorded text has changed in " + track["title"])
+        if not re.fullmatch(r"[a-z0-9-]+\.m4a", track["file"]):
+            raise ValueError("Invalid recording filename")
+        media = directory / "media" / track["file"]
+        if media.exists():
+            if media.stat().st_size != track["bytes"] or sha256(media.read_bytes()).hexdigest() != track["sha256"]:
+                raise ValueError("Wrong local recording")
+        elif require_media:
+            raise FileNotFoundError(media)
+
+
+def audio_player(b: dict, chapter: dict | None = None) -> str:
+    recording = b.get("recording")
+    if not recording:
+        return ""
+    tracks = {t["sectionId"]: t for t in recording["tracks"]}
+    chapters = [c for c in chapters_of(b) if c["sec"]["id"] in tracks]
+    track = tracks.get((chapter or chapters[0])["sec"]["id"])
+    if not track:
+        return ""
+    title = esc(recording["narrator"])
+    kind = "Audiobook sample" if recording["preview"] else "Audiobook"
+    if chapter is None:
+        minutes = round(sum(t["duration"] for t in tracks.values()) / 60)
+        span = f"{minutes // 60} hr {minutes % 60} min" if minutes >= 60 else f"{minutes} min"
+        heading = f'{kind} · {span}'
+        options = []
+        for c in chapters:
+            t = tracks[c["sec"]["id"]]
+            seconds = round(t["duration"])
+            options.append(f'<option value="/audio/{esc(t["file"])}" data-path="{c["path"]}#listen" '
+                           f'data-title="{esc(t["title"])}">{esc(t["title"])} · {seconds // 60}:{seconds % 60:02}</option>')
+        nav = (f'<label class="lx-jump">Listen to <select id="audio-book">{"".join(options)}</select></label>'
+               f'<a id="audio-read" href="{BOOKS}{chapters[0]["path"]}#listen">Read along in {esc(track["title"])} →</a>')
+    else:
+        heading = esc(track["title"])
+        jumps = "".join(
+            f'<option value="{m["t"]}" data-anchor="{esc(m["segmentId"].split(".")[-1])}">Paragraph {i}</option>'
+            for i, m in enumerate(track["marks"], 1))
+        nav = (f'<label class="lx-jump">Play from <select id="audio-paragraph">{jumps}</select></label>'
+               f'<a href="{BOOKS}/{b["url"]}/#listen">All recordings →</a>')
+    sequence = list(tracks.values())
+    index = sequence.index(track)
+    following = "/audio/" + sequence[index + 1]["file"] if index + 1 < len(sequence) else ""
+    return f"""
+          <div id="listen" data-next="{following}" aria-label="{kind}" role="region" data-edition="{esc(recording['editionId'])}">
+            <p><strong>{title}</strong> · {heading}<br><small>{esc(recording['description'])}</small></p>
+            <audio controls preload="metadata" aria-label="{title}" title="{title}" src="/audio/{esc(track['file'])}"></audio>
+            <div class="lx-listen-nav">{nav}</div>
+            <div class="lx-listen-nav lx-listen-note">
+              <a href="{BOOKS}/{b['url']}/#voice">How we re-created the voice</a>
+              <button type="button" id="audio-resume" hidden>Resume</button>
+              <button type="button" id="audio-restart" hidden>Restart chapter</button>
+            </div>
+          </div>""" + AUDIO_SCRIPT
+
+
+def voice_article(b: dict) -> str:
+    if not b.get("recording"):
+        return ""
+    notes = b["voiceNotes"] + f"""
+          <p><a href="{BOOKS}/{b['url']}/#listen">Listen to the recording ↑</a></p>
+          <p class="lx-audio-rights"><strong>Production credit.</strong> Lectio Edition, <em>Meditations</em>, Books I–XII. Voice design by Lectio using ElevenLabs Voice Design v3. Speech generated with Eleven v3.</p>"""
+    return article("Audiobook", "The voice of Marcus", notes, "voice")
+
+
+AUDIO_SCRIPT = """<script>
+(function () {
+  const panel = document.getElementById('listen'), player = panel.querySelector('audio');
+  const list = panel.querySelector('#audio-book'), read = panel.querySelector('#audio-read');
+  const jump = panel.querySelector('#audio-paragraph'), restart = panel.querySelector('#audio-restart');
+  const resume = panel.querySelector('#audio-resume');
+  const edition = document.querySelector('.lx-switch button[data-ed=""]');
+  const marks = jump ? Array.from(jump.options) : [];
+  const key = 'lectio.listen.' + panel.dataset.edition;
+  let last, saved, engaged = false, checkpoint = -1;
+  function update() {
+    const t = Math.floor(player.currentTime);
+    restart.hidden = t < 1 || player.ended;
+    resume.hidden = restart.hidden || !player.paused;
+    if (!resume.hidden) resume.textContent = 'Resume at ' + Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0');
+    if (!jump) return;
+    const active = marks.filter(m => +m.value <= player.currentTime).pop() || marks[0];
+    if (document.activeElement !== jump) jump.value = active.value;
+    const current = panel.hidden || player.ended ? null : document.getElementById(active.dataset.anchor);
+    if (last !== current) {
+      if (last) last.classList.remove('lx-speaking');
+      if (current) current.classList.add('lx-speaking');
+      last = current;
+    }
+  }
+  function save() {
+    if (!engaged || player.ended || player.readyState < 1) return;
+    checkpoint = player.currentTime;
+    try { localStorage.setItem(key, JSON.stringify({src: player.getAttribute('src'), at: checkpoint})); } catch (_) {}
+  }
+  function loadBook() {
+    const option = list.selectedOptions[0];
+    engaged = false;
+    checkpoint = -1;
+    if (player.getAttribute('src') !== option.value) player.src = option.value;
+    read.href = option.dataset.path;
+    read.textContent = 'Read along in ' + option.dataset.title + ' →';
+    update();
+  }
+  function start() {
+    player.play().catch(() => { /* Some browsers require the native play control. */ });
+  }
+  function restorePosition() {
+    try { saved = JSON.parse(localStorage.getItem(key)); } catch (_) { saved = null; }
+    if (list) {
+      const found = Array.from(list.options).find(o => o.value === saved?.src);
+      if (found) list.value = found.value;
+      loadBook();
+    }
+    if (saved?.src !== player.getAttribute('src') || !Number.isFinite(saved.at) || saved.at < 0) return;
+    const restore = () => {
+      if (saved && saved.src === player.getAttribute('src') && saved.at < player.duration) player.currentTime = saved.at;
+      update();
+    };
+    if (player.readyState >= 1) restore();
+    else player.addEventListener('loadedmetadata', restore, {once:true});
+  }
+  restorePosition();
+  window.addEventListener('pageshow', e => { if (e.persisted) restorePosition(); });
+  if (list) list.addEventListener('change', () => { saved = null; loadBook(); start(); });
+  if (jump) jump.addEventListener('change', () => {
+    saved = null;
+    player.currentTime = +jump.value;
+    start();
+    update();
+  });
+  resume.addEventListener('click', start);
+  restart.addEventListener('click', () => {
+    saved = null;
+    player.currentTime = 0;
+    engaged = true;
+    save();
+    update();
+  });
+  player.addEventListener('play', () => { engaged = true; save(); update(); });
+  player.addEventListener('timeupdate', () => {
+    update();
+    if (Math.abs(player.currentTime - checkpoint) >= 2) save();
+  });
+  player.addEventListener('seeked', () => { save(); update(); });
+  player.addEventListener('pause', () => { save(); update(); });
+  window.addEventListener('pagehide', () => {
+    if (!player.paused) save();
+    engaged = false;
+  });
+  player.addEventListener('ended', () => {
+    engaged = false;
+    update();
+    const next = list ? list.options[list.selectedIndex + 1]?.value : panel.dataset.next;
+    try {
+      if (next) localStorage.setItem(key, JSON.stringify({src: next, at: 0}));
+      else localStorage.removeItem(key);
+    } catch (_) {}
+    if (list && next) {
+      list.selectedIndex++;
+      loadBook();
+      start();
+    }
+  });
+  if (edition) new MutationObserver(() => {
+    panel.hidden = edition.getAttribute('aria-pressed') !== 'true';
+    if (panel.hidden) player.pause();
+    update();
+  }).observe(edition, {attributes:true, attributeFilter:['aria-pressed']});
+})();
+</script>"""
+
+AUDIO_CSS = """
+  <style>
+    #listen, #voice { scroll-margin-top: 6rem; }
+    #listen { border-block: 1px solid var(--hairline); padding: 1rem 0; margin: 1.5rem 0;
+      font-size: 1rem; color: var(--ink); max-width: 38rem; }
+    #listen p { margin: 0; font-size: 1rem; line-height: 1.5; }
+    #listen small, .article-body .lx-audio-rights { color: var(--muted); font-size: .9rem; }
+    #listen audio { display: block; width: 100%; margin: .7rem 0; }
+    .lx-listen-nav { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; align-items: center;
+      justify-content: space-between; font-size: .95rem; }
+    .lx-listen-note { margin-top: .65rem; font-size: .88rem; }
+    #listen button { font: inherit; color: var(--marine); cursor: pointer; padding: .35rem 0;
+      border: 0; background: none; text-decoration: underline; text-underline-offset: .18em; }
+    #listen select { font: inherit; background: var(--paper); color: var(--ink); padding: .4rem;
+      border: 1px solid var(--hairline); border-radius: 3px; }
+    #voice summary, .lx-listen-nav a, #voice a { color: var(--marine); cursor: pointer; text-underline-offset: .18em; }
+    #voice blockquote { margin: 1rem 0; border-left: 2px solid var(--gold); padding-left: 1rem; }
+    .lx-read .lx-speaking { box-shadow: -3px 0 var(--gold); padding-left: .8rem; margin-left: -.8rem; }
+  </style>"""
+
+
 def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[int, int],
               library: list[dict], share: tuple[int, int] | None) -> str:
     w, p, ed, reg = b["work"], b["page"], b["lectio"], b["reg"]
@@ -914,7 +1158,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
           <h1>{esc(title)}</h1>
           {f'<p class="lx-author">{esc(author)}</p>' if author else ''}
           <ul class="lx-tags" aria-label="About the work">{tags_html}</ul>
-          <p class="standfirst">{rich(p['what'])}</p>
+          <p class="standfirst">{rich(p['what'])}</p>{audio_player(b)}
         </div>
       </div>
     </section>"""
@@ -1058,7 +1302,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
     sec_print = article("In print", "PDF and book", pr + "\n          " + nav, "print", tail=True)
 
     chs = chapters_of(b)
-    body = (hero + sec_why + sec_open + contents_html(b, chs) + sec_choices + sec_others + sec_made
+    body = (hero + sec_why + sec_open + contents_html(b, chs) + voice_article(b) + sec_choices + sec_others + sec_made
             + downloads_html(b, pdf) + sec_print)
 
     page_url = f"{BOOKS}{path}"
@@ -1258,7 +1502,7 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
     status = ("Release. Reviewed by its readers and read in full by the editor." if b["reg"].get("approved") else
               f'Beta text, revised {esc(long_date(revised))}. If a line reads wrong, '
               f'<a href="{LX}#scholars">the review is open</a>.')
-    body = hero + article(ch["label"], f"{i + 1} of {len(chs)}", f"""          {switcher_html(b, ch)}
+    body = hero + article(ch["label"], f"{i + 1} of {len(chs)}", f"""          {switcher_html(b, ch)}{audio_player(b, ch)}
           <div class="lx-passage lx-read" data-edition="{esc(ed['id'])}" data-section="{esc(ch['sec']['id'])}">
             {text}
           </div>
@@ -1492,6 +1736,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
                            person or (b["work"].get("author") or "").replace("Anonymous · ", ""),
                            f"A modern English {'translation' if is_translation(b) else 'edition'}",
                            os.path.join(folder, "cover.jpg"), force_cards)
+        attach_audio(b)
         html_text = book_page(b, library[i - 1] if i else None,
                               library[i + 1] if i + 1 < len(library) else None, dims[b["slug"]], library, share)
         write(os.path.join(folder, "index.html"), html_text)
@@ -2326,6 +2571,9 @@ def check(library: list[dict]) -> None:
     by_url = {b["url"]: b for b in library}
     hosts = ((BOOKS, BOOKS_OUT), (BASE, SITE))
 
+    released_media = {"/audio/" + track["file"] for b in library
+                      for track in b.get("recording", {}).get("tracks", [])}
+
     def local(url: str, here: str, root: str) -> str:
         """The file an address names: on either host, or beside the page."""
         for base, folder in hosts:
@@ -2396,6 +2644,9 @@ def check(library: list[dict]) -> None:
                 bad(rel, f"JSON-LD does not parse: {e}")
         # links and assets resolve to files
         for ref in p.hrefs + p.srcs:
+            # Audio is published separately, and absent on text-only build machines.
+            if ref in released_media and not os.path.exists(os.path.join(BOOKS_OUT, ref.lstrip("/"))):
+                continue
             if ref.startswith(("http://", "https://", "mailto:", "#")) and not ref.startswith((BASE, BOOKS)):
                 continue
             target = ref.split("#")[0].split("?")[0]

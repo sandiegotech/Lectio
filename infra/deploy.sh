@@ -41,17 +41,18 @@ echo "→ Uploading packs"
 aws s3 sync "$SITE_ROOT/packs" "s3://$BUCKET/packs" --region "$REGION" \
   --content-type "application/zip" --cache-control "public, max-age=31536000, immutable"
 
+# Audio and cover loops are published separately and must survive site builds.
 # Everything else mirrors the folder, so a page removed here leaves the site.
 echo "→ Syncing site to s3://$BUCKET"
 aws s3 sync "$SITE_ROOT" "s3://$BUCKET" --region "$REGION" --delete \
-  --exclude "packs/*" --exclude ".DS_Store" --exclude "*/.DS_Store" \
+  --exclude "audio/*" --exclude "motion/*" --exclude "packs/*" --exclude ".DS_Store" --exclude "*/.DS_Store" \
   --exclude "*.md" --exclude "*.txt" --exclude "*.epub" --exclude "*.json" --exclude "*.xml"
 
 # Text types are sent by name so each states its charset: the editions carry Greek,
 # Hebrew and Chinese, and S3 would otherwise guess, or serve them as downloads.
 send() {  # pattern, content type
   aws s3 sync "$SITE_ROOT" "s3://$BUCKET" --region "$REGION" --delete \
-    --exclude "*" --include "$1" --exclude "packs/*" --content-type "$2"
+    --exclude "*" --include "$1" --exclude "audio/*" --exclude "motion/*" --exclude "packs/*" --content-type "$2"
 }
 echo "→ Uploading text, data and books"
 send "*.md"   "text/markdown; charset=utf-8"

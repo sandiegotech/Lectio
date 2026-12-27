@@ -22,6 +22,9 @@ targets:
         com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
     sources:
       - path: Lectio
+        excludes: [MotionCovers]
+      - path: ../audio/LectioAudio.json
+        buildPhase: resources
       # The content bundle lives at the repo root; include it as a folder
       # reference so its directory structure is preserved inside the app bundle.
       - path: ../content
@@ -43,6 +46,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         # Standard HTTPS/OS crypto only: skips the export-compliance question on every upload.
         ITSAppUsesNonExemptEncryption: false
+        UIBackgroundModes: [audio]
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
@@ -58,5 +62,5 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         PRODUCT_BUNDLE_IDENTIFIER: org.sandiegotech.Lectio
         MARKETING_VERSION: "1.0"
-        CURRENT_PROJECT_VERSION: "2"
+        CURRENT_PROJECT_VERSION: "3"
         TARGETED_DEVICE_FAMILY: "1,2"

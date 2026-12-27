@@ -1,0 +1,2246 @@
+{
+  "workId": "work.marcus-aurelius.meditations",
+  "editionId": "edition.meditations.lectio-modern",
+  "narrator": "Marcus to Himself",
+  "recorded": "2026-12-27",
+  "preview": false,
+  "provenance": {
+    "source": "ElevenLabs Audiobooks",
+    "aiModel": "Eleven v3",
+    "aiSourceEditionId": "edition.meditations.lectio-modern",
+    "voiceDesign": "Voice Design v3",
+    "voiceId": "U5u0EXEaeHsxz2senjxg",
+    "synthetic": true,
+    "rightsNote": "Generated on the paid Creator plan. The text license applies to the Lectio translation only.",
+    "direction": "A trained speaker reminding himself how to live. Quiet and conversational. A modern Roman Italian accent is a performance choice in English. Marcus’s personal voice cannot be recovered.",
+    "settings": {
+      "paragraphBreakSeconds": 1.0,
+      "language": "English",
+      "casting": "Single narrator",
+      "designGuidance": 0.68
+    },
+    "editing": "Twelve chapter exports, original speed, mono AAC. Consistent playback gain per chapter. Timings aligned to the Lectio text using local speech recognition.",
+    "sourceNotes": "script/voice.md",
+    "corrections": {
+      "VII.27": "Restored the clipped final word from the same paragraph.",
+      "XII.12": "Replaced a dropped phrase by rendering the complete paragraph again with the same voice. Eleven v3, Natural, version 2."
+    }
+  },
+  "tracks": [
+    {
+      "duration": 897.194,
+      "bytes": 11049670,
+      "sha256": "43a34e3b387fdcc869c01fac34e7d42bbeba2796aa9f6796a2617a2303b16011",
+      "file": "meditations-01-43a34e3b387f.m4a",
+      "title": "Book I",
+      "sectionId": "edition.meditations.lectio-modern.book-01",
+      "textSha256": "1079e88188bb20cae7bd6fe926bc057383da5dbabe8bc727e6ad90812ff8f157",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0002",
+          "t": 14.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0003",
+          "t": 22.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0004",
+          "t": 36.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0005",
+          "t": 48.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0006",
+          "t": 69.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0007",
+          "t": 104.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0008",
+          "t": 158.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0009",
+          "t": 200.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0010",
+          "t": 250.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0011",
+          "t": 273.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0012",
+          "t": 286.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0013",
+          "t": 304.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0014",
+          "t": 324.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0015",
+          "t": 374.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0016",
+          "t": 434.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-01.seg-0017",
+          "t": 695.48
+        }
+      ]
+    },
+    {
+      "duration": 871.773,
+      "bytes": 10730591,
+      "sha256": "6361f8ef4ceb633c339bf91048de6a232b15db9808da94b4eb67ae9307d40bf5",
+      "file": "meditations-02-6361f8ef4ceb.m4a",
+      "title": "Book II",
+      "sectionId": "edition.meditations.lectio-modern.book-02",
+      "textSha256": "6f7afa0a766729af6df11ab7e674922dca0919bcd91e8508b75b2a24931f24f3",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0002",
+          "t": 59.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0003",
+          "t": 115.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0004",
+          "t": 174.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0005",
+          "t": 207.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0006",
+          "t": 252.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0007",
+          "t": 272.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0008",
+          "t": 298.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0009",
+          "t": 313.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0010",
+          "t": 337.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0011",
+          "t": 401.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0012",
+          "t": 501.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0013",
+          "t": 577.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0014",
+          "t": 628.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0015",
+          "t": 708.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0016",
+          "t": 722.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-02.seg-0017",
+          "t": 789.7
+        }
+      ]
+    },
+    {
+      "duration": 1059.738,
+      "bytes": 13189348,
+      "sha256": "d7e06678662219fa962b90496711a8ce0fb24f3aeafeb07a8ee6704ec196ef90",
+      "file": "meditations-03-d7e066786622.m4a",
+      "title": "Book III",
+      "sectionId": "edition.meditations.lectio-modern.book-03",
+      "textSha256": "a55285f25cee9cf42867251bd597fb4e2d288134b0f6be4de3e90389f9ff37c5",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0002",
+          "t": 68.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0003",
+          "t": 164.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0004",
+          "t": 243.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0005",
+          "t": 405.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0006",
+          "t": 455.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0007",
+          "t": 568.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0008",
+          "t": 632.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0009",
+          "t": 668.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0010",
+          "t": 693.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0011",
+          "t": 734.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0012",
+          "t": 847.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0013",
+          "t": 878.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0014",
+          "t": 919.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0015",
+          "t": 944.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-03.seg-0016",
+          "t": 963.94
+        }
+      ]
+    },
+    {
+      "duration": 1769.652,
+      "bytes": 21437322,
+      "sha256": "5747ad80410dac0eba98e2a010a302dc49b26c3c2e4f7f366306f85751e1c866",
+      "file": "meditations-04-5747ad80410d.m4a",
+      "title": "Book IV",
+      "sectionId": "edition.meditations.lectio-modern.book-04",
+      "textSha256": "a1c901a6e54440ace2fa3b0d9173409924a2342ea42ab41397e82bec9350998e",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0002",
+          "t": 43.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0003",
+          "t": 51.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0004",
+          "t": 207.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0005",
+          "t": 267.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0006",
+          "t": 341.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0007",
+          "t": 362.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0008",
+          "t": 386.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0009",
+          "t": 398.76
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0010",
+          "t": 409.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0011",
+          "t": 416.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0012",
+          "t": 451.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0013",
+          "t": 462.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0014",
+          "t": 497.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0015",
+          "t": 507.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0016",
+          "t": 521.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0017",
+          "t": 531.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0018",
+          "t": 544.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0019",
+          "t": 558.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0020",
+          "t": 584.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0021",
+          "t": 628.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0022",
+          "t": 677.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0023",
+          "t": 747.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0024",
+          "t": 756.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0025",
+          "t": 767.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0026",
+          "t": 799.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0027",
+          "t": 857.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0028",
+          "t": 873.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0029",
+          "t": 916.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0030",
+          "t": 937.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0031",
+          "t": 951.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0032",
+          "t": 1002.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0033",
+          "t": 1022.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0034",
+          "t": 1041.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0035",
+          "t": 1125.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0036",
+          "t": 1206.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0037",
+          "t": 1213.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0038",
+          "t": 1222.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0039",
+          "t": 1252.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0040",
+          "t": 1271.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0041",
+          "t": 1282.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0042",
+          "t": 1341.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0043",
+          "t": 1368.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0044",
+          "t": 1374.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0045",
+          "t": 1385.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0046",
+          "t": 1400.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0047",
+          "t": 1418.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0048",
+          "t": 1442.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0049",
+          "t": 1489.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0050",
+          "t": 1513.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0051",
+          "t": 1592.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0052",
+          "t": 1603.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0053",
+          "t": 1683.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-04.seg-0054",
+          "t": 1750.54
+        }
+      ]
+    },
+    {
+      "duration": 1654.052,
+      "bytes": 20275861,
+      "sha256": "47ae57a3ce80d56fbb2bf59cded3e66ce28d810041ccdfdfda04d2e70333a9ee",
+      "file": "meditations-05-47ae57a3ce80.m4a",
+      "title": "Book V",
+      "sectionId": "edition.meditations.lectio-modern.book-05",
+      "textSha256": "2275aff52d7320deea8b1d4398a008a193a440582dd398860bd97a1c4facdbdc",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0002",
+          "t": 114.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0003",
+          "t": 127.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0004",
+          "t": 163.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0005",
+          "t": 194.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0006",
+          "t": 277.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0007",
+          "t": 358.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0008",
+          "t": 377.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0009",
+          "t": 530.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0010",
+          "t": 606.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0011",
+          "t": 694.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0012",
+          "t": 717.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0013",
+          "t": 786.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0014",
+          "t": 826.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0015",
+          "t": 849.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0016",
+          "t": 907.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0017",
+          "t": 979.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0018",
+          "t": 988.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0019",
+          "t": 1013.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0020",
+          "t": 1033.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0021",
+          "t": 1072.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0022",
+          "t": 1098.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0023",
+          "t": 1122.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0024",
+          "t": 1166.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0025",
+          "t": 1184.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0026",
+          "t": 1202.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0027",
+          "t": 1242.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0028",
+          "t": 1268.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0029",
+          "t": 1316.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0030",
+          "t": 1350.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0031",
+          "t": 1372.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0032",
+          "t": 1394.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0033",
+          "t": 1400.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0034",
+          "t": 1428.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0035",
+          "t": 1452.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0036",
+          "t": 1487.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0037",
+          "t": 1495.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0038",
+          "t": 1550.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0039",
+          "t": 1578.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0040",
+          "t": 1594.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-05.seg-0041",
+          "t": 1624.02
+        }
+      ]
+    },
+    {
+      "duration": 1767.352,
+      "bytes": 21295057,
+      "sha256": "89d8209647665d3b4594cbbf15ef0f1f631a5666f5897935d2e0cdd2754f58e2",
+      "file": "meditations-06-89d820964766.m4a",
+      "title": "Book VI",
+      "sectionId": "edition.meditations.lectio-modern.book-06",
+      "textSha256": "16fef52677598415389f2e6ab48ebfe1bc48d227343c0286495097c6b5e8b15b",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0002",
+          "t": 23.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0003",
+          "t": 53.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0004",
+          "t": 62.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0005",
+          "t": 75.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0006",
+          "t": 84.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0007",
+          "t": 90.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0008",
+          "t": 104.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0009",
+          "t": 120.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0010",
+          "t": 141.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0011",
+          "t": 179.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0012",
+          "t": 195.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0013",
+          "t": 222.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0014",
+          "t": 280.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0015",
+          "t": 338.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0016",
+          "t": 394.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0017",
+          "t": 531.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0018",
+          "t": 547.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0019",
+          "t": 573.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0020",
+          "t": 590.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0021",
+          "t": 630.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0022",
+          "t": 650.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0023",
+          "t": 664.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0024",
+          "t": 693.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0025",
+          "t": 710.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0026",
+          "t": 734.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0027",
+          "t": 772.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0028",
+          "t": 802.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0029",
+          "t": 816.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0030",
+          "t": 825.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0031",
+          "t": 961.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0032",
+          "t": 978.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0033",
+          "t": 1011.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0034",
+          "t": 1038.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0035",
+          "t": 1046.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0036",
+          "t": 1073.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0037",
+          "t": 1124.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0038",
+          "t": 1139.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0039",
+          "t": 1163.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0040",
+          "t": 1176.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0041",
+          "t": 1209.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0042",
+          "t": 1251.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0043",
+          "t": 1308.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0044",
+          "t": 1325.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0045",
+          "t": 1423.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0046",
+          "t": 1450.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0047",
+          "t": 1472.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0048",
+          "t": 1546.34
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0049",
+          "t": 1573.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0050",
+          "t": 1596.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0051",
+          "t": 1644.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0052",
+          "t": 1662.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0053",
+          "t": 1675.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0054",
+          "t": 1685.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0055",
+          "t": 1691.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0056",
+          "t": 1706.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0057",
+          "t": 1712.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0058",
+          "t": 1739.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-06.seg-0059",
+          "t": 1751.92
+        }
+      ]
+    },
+    {
+      "duration": 1725.439,
+      "bytes": 20460554,
+      "sha256": "c71b85fb53f60b586c38433a213219e125595cafb53385deaeeb62a71312bff3",
+      "file": "meditations-07-c71b85fb53f6.m4a",
+      "title": "Book VII",
+      "sectionId": "edition.meditations.lectio-modern.book-07",
+      "textSha256": "43b6362c9b9d0bdc5bc431428c14e89aa1d5421a0a33280fc81116da3b95629e",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0002",
+          "t": 35.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0003",
+          "t": 72.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0004",
+          "t": 107.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0005",
+          "t": 126.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0006",
+          "t": 167.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0007",
+          "t": 179.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0008",
+          "t": 196.54
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0009",
+          "t": 208.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0010",
+          "t": 248.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0011",
+          "t": 264.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0012",
+          "t": 272.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0013",
+          "t": 277.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0014",
+          "t": 315.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0015",
+          "t": 337.16
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0016",
+          "t": 354.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0017",
+          "t": 410.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0018",
+          "t": 436.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0019",
+          "t": 469.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0020",
+          "t": 495.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0021",
+          "t": 508.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0022",
+          "t": 516.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0023",
+          "t": 543.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0024",
+          "t": 569.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0025",
+          "t": 594.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0026",
+          "t": 611.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0027",
+          "t": 644.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0028",
+          "t": 669.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0029",
+          "t": 683.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0030",
+          "t": 709.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0031",
+          "t": 720.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0032",
+          "t": 749.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0033",
+          "t": 761.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0034",
+          "t": 787.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0035",
+          "t": 813.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0036",
+          "t": 835.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0037",
+          "t": 843.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0038",
+          "t": 855.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0039",
+          "t": 861.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0040",
+          "t": 866.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0041",
+          "t": 872.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0042",
+          "t": 876.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0043",
+          "t": 884.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0044",
+          "t": 890.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0045",
+          "t": 895.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0046",
+          "t": 923.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0047",
+          "t": 949.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0048",
+          "t": 985.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0049",
+          "t": 1001.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0050",
+          "t": 1032.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0051",
+          "t": 1059.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0052",
+          "t": 1069.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0053",
+          "t": 1078.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0054",
+          "t": 1094.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0055",
+          "t": 1109.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0056",
+          "t": 1127.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0057",
+          "t": 1145.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0058",
+          "t": 1177.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0059",
+          "t": 1227.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0060",
+          "t": 1239.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0061",
+          "t": 1250.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0062",
+          "t": 1302.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0063",
+          "t": 1310.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0064",
+          "t": 1330.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0065",
+          "t": 1342.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0066",
+          "t": 1360.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0067",
+          "t": 1385.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0068",
+          "t": 1438.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0069",
+          "t": 1446.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0070",
+          "t": 1504.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0071",
+          "t": 1547.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0072",
+          "t": 1613.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0073",
+          "t": 1625.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0074",
+          "t": 1648.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0075",
+          "t": 1660.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0076",
+          "t": 1671.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0077",
+          "t": 1687.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-07.seg-0078",
+          "t": 1700.02
+        }
+      ]
+    },
+    {
+      "duration": 1850.446,
+      "bytes": 22292022,
+      "sha256": "71a7b0275d6a7451ea70f5bd2b5aa773b31c8e998c86d7a6a68d7509a08a56d0",
+      "file": "meditations-08-71a7b0275d6a.m4a",
+      "title": "Book VIII",
+      "sectionId": "edition.meditations.lectio-modern.book-08",
+      "textSha256": "8be317412ee276e0332695b7835560a3104d90f0fcc1473552dbe49c58ef368d",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0002",
+          "t": 82.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0003",
+          "t": 108.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0004",
+          "t": 132.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0005",
+          "t": 140.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0006",
+          "t": 178.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0007",
+          "t": 203.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0008",
+          "t": 286.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0009",
+          "t": 306.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0010",
+          "t": 315.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0011",
+          "t": 335.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0012",
+          "t": 351.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0013",
+          "t": 377.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0014",
+          "t": 390.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0015",
+          "t": 415.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0016",
+          "t": 439.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0017",
+          "t": 465.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0018",
+          "t": 500.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0019",
+          "t": 520.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0020",
+          "t": 545.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0021",
+          "t": 575.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0022",
+          "t": 587.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0023",
+          "t": 609.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0024",
+          "t": 617.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0025",
+          "t": 625.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0026",
+          "t": 642.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0027",
+          "t": 656.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0028",
+          "t": 723.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0029",
+          "t": 748.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0030",
+          "t": 764.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0031",
+          "t": 791.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0032",
+          "t": 816.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0033",
+          "t": 826.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0034",
+          "t": 869.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0035",
+          "t": 918.76
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0036",
+          "t": 924.66
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0037",
+          "t": 978.18
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0038",
+          "t": 1011.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0039",
+          "t": 1054.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0040",
+          "t": 1099.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0041",
+          "t": 1106.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0042",
+          "t": 1118.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0043",
+          "t": 1142.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0044",
+          "t": 1215.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0045",
+          "t": 1225.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0046",
+          "t": 1245.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0047",
+          "t": 1270.76
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0048",
+          "t": 1303.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0049",
+          "t": 1331.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0050",
+          "t": 1386.14
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0051",
+          "t": 1432.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0052",
+          "t": 1476.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0053",
+          "t": 1536.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0054",
+          "t": 1556.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0055",
+          "t": 1598.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0056",
+          "t": 1633.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0057",
+          "t": 1650.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0058",
+          "t": 1679.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0059",
+          "t": 1699.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0060",
+          "t": 1726.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0061",
+          "t": 1799.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0062",
+          "t": 1819.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0063",
+          "t": 1827.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-08.seg-0064",
+          "t": 1842.12
+        }
+      ]
+    },
+    {
+      "duration": 1652.195,
+      "bytes": 20164272,
+      "sha256": "0aa1ca091ed3ec87472a4fcfad1370ec28f7e0a8bc1fe68627ac805aa2b33e52",
+      "file": "meditations-09-0aa1ca091ed3.m4a",
+      "title": "Book IX",
+      "sectionId": "edition.meditations.lectio-modern.book-09",
+      "textSha256": "3366eedf8987f0abd6ca44d68c7184e384c385962d8b4b8de20e902787d91e66",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0002",
+          "t": 161.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0003",
+          "t": 203.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0004",
+          "t": 304.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0005",
+          "t": 315.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0006",
+          "t": 324.64
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0007",
+          "t": 340.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0008",
+          "t": 351.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0009",
+          "t": 376.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0010",
+          "t": 530.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0011",
+          "t": 555.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0012",
+          "t": 584.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0013",
+          "t": 601.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0014",
+          "t": 613.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0015",
+          "t": 628.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0016",
+          "t": 643.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0017",
+          "t": 661.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0018",
+          "t": 671.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0019",
+          "t": 682.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0020",
+          "t": 694.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0021",
+          "t": 700.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0022",
+          "t": 752.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0023",
+          "t": 778.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0024",
+          "t": 808.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0025",
+          "t": 824.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0026",
+          "t": 841.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0027",
+          "t": 854.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0028",
+          "t": 889.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0029",
+          "t": 935.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0030",
+          "t": 961.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0031",
+          "t": 1038.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0032",
+          "t": 1081.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0033",
+          "t": 1099.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0034",
+          "t": 1129.58
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0035",
+          "t": 1145.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0036",
+          "t": 1168.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0037",
+          "t": 1202.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0038",
+          "t": 1233.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0039",
+          "t": 1266.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0040",
+          "t": 1274.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0041",
+          "t": 1309.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0042",
+          "t": 1408.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-09.seg-0043",
+          "t": 1479.32
+        }
+      ]
+    },
+    {
+      "duration": 1745.577,
+      "bytes": 21334356,
+      "sha256": "e763cf7a8453e80b922f6a940e9ca1e9479d5f9638fd9a4e529a840f3ca8c0f6",
+      "file": "meditations-10-e763cf7a8453.m4a",
+      "title": "Book X",
+      "sectionId": "edition.meditations.lectio-modern.book-10",
+      "textSha256": "b30c02272da04960b4cb23e8fa58f5629b2c55b800181db50b806d0078d92add",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0002",
+          "t": 84.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0003",
+          "t": 119.22
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0004",
+          "t": 156.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0005",
+          "t": 168.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0006",
+          "t": 182.04
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0007",
+          "t": 266.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0008",
+          "t": 389.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0009",
+          "t": 509.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0010",
+          "t": 536.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0011",
+          "t": 598.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0012",
+          "t": 621.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0013",
+          "t": 686.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0014",
+          "t": 734.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0015",
+          "t": 746.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0016",
+          "t": 782.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0017",
+          "t": 802.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0018",
+          "t": 830.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0019",
+          "t": 838.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0020",
+          "t": 854.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0021",
+          "t": 868.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0022",
+          "t": 898.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0023",
+          "t": 909.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0024",
+          "t": 933.44
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0025",
+          "t": 954.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0026",
+          "t": 976.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0027",
+          "t": 999.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0028",
+          "t": 1035.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0029",
+          "t": 1076.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0030",
+          "t": 1108.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0031",
+          "t": 1118.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0032",
+          "t": 1141.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0033",
+          "t": 1152.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0034",
+          "t": 1181.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0035",
+          "t": 1286.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0036",
+          "t": 1317.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0037",
+          "t": 1456.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0038",
+          "t": 1470.86
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0039",
+          "t": 1477.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0040",
+          "t": 1536.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0041",
+          "t": 1582.46
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0042",
+          "t": 1689.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-10.seg-0043",
+          "t": 1707.24
+        }
+      ]
+    },
+    {
+      "duration": 1439.281,
+      "bytes": 17353359,
+      "sha256": "1bd70f4ba16afc1e98ea43dcea66fdea59c0217c8ffbd94fa02f05b20392b3e0",
+      "file": "meditations-11-1bd70f4ba16a.m4a",
+      "title": "Book XI",
+      "sectionId": "edition.meditations.lectio-modern.book-11",
+      "textSha256": "c614deae1473b553fc442e02df4893437e335260e3a5070fe64fdf8380084fbb",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0002",
+          "t": 99.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0003",
+          "t": 142.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0004",
+          "t": 166.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0005",
+          "t": 181.54
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0006",
+          "t": 195.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0007",
+          "t": 280.54
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0008",
+          "t": 291.76
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0009",
+          "t": 362.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0010",
+          "t": 407.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0011",
+          "t": 447.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0012",
+          "t": 470.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0013",
+          "t": 494.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0014",
+          "t": 554.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0015",
+          "t": 565.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0016",
+          "t": 623.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0017",
+          "t": 688.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0018",
+          "t": 702.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0019",
+          "t": 734.7
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0020",
+          "t": 750.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0021",
+          "t": 786.06
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0022",
+          "t": 809.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0023",
+          "t": 826.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0024",
+          "t": 838.48
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0025",
+          "t": 879.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0026",
+          "t": 892.3
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0027",
+          "t": 958.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0028",
+          "t": 1019.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0029",
+          "t": 1041.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0030",
+          "t": 1084.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0031",
+          "t": 1167.92
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0032",
+          "t": 1209.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0033",
+          "t": 1217.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0034",
+          "t": 1225.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0035",
+          "t": 1235.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0036",
+          "t": 1249.96
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0037",
+          "t": 1259.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0038",
+          "t": 1279.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0039",
+          "t": 1295.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0040",
+          "t": 1310.36
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0041",
+          "t": 1315.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0042",
+          "t": 1320.08
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0043",
+          "t": 1325.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0044",
+          "t": 1334.72
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0045",
+          "t": 1358.5
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0046",
+          "t": 1371.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0047",
+          "t": 1375.56
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0048",
+          "t": 1403.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-11.seg-0049",
+          "t": 1412.46
+        }
+      ]
+    },
+    {
+      "duration": 1220.66,
+      "bytes": 14801466,
+      "sha256": "f65c07e0f078a30f4b3d6d29518310f0fd9aed6d28cb10a95f5c7009d4c54114",
+      "file": "meditations-12-f65c07e0f078.m4a",
+      "title": "Book XII",
+      "sectionId": "edition.meditations.lectio-modern.book-12",
+      "textSha256": "1cd6c40dd8b549fae8943ad5b51236774fec376a80c273caef4c62ee55b96d7a",
+      "marks": [
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0001",
+          "t": 0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0002",
+          "t": 91.62
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0003",
+          "t": 125.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0004",
+          "t": 211.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0005",
+          "t": 240.98
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0006",
+          "t": 311.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0007",
+          "t": 328.42
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0008",
+          "t": 345.26
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0009",
+          "t": 368.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0010",
+          "t": 384.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0011",
+          "t": 394.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0012",
+          "t": 406.02
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0013",
+          "t": 423.84
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0014",
+          "t": 433.0
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0015",
+          "t": 480.28
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0016",
+          "t": 494.12
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0017",
+          "t": 540.6
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0018",
+          "t": 549.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0019",
+          "t": 565.8
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0020",
+          "t": 586.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0021",
+          "t": 597.88
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0022",
+          "t": 619.94
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0023",
+          "t": 637.4
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0024",
+          "t": 717.2
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0025",
+          "t": 790.24
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0026",
+          "t": 798.1
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0027",
+          "t": 862.52
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0028",
+          "t": 928.78
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0029",
+          "t": 961.82
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0030",
+          "t": 992.38
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0031",
+          "t": 1051.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0032",
+          "t": 1086.74
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0033",
+          "t": 1119.9
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0034",
+          "t": 1134.32
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0035",
+          "t": 1147.68
+        },
+        {
+          "segmentId": "edition.meditations.lectio-modern.book-12.seg-0036",
+          "t": 1171.68
+        }
+      ]
+    }
+  ],
+  "web": [
+    "43a34e3b387fdcc869c01fac34e7d42bbeba2796aa9f6796a2617a2303b16011",
+    "6361f8ef4ceb633c339bf91048de6a232b15db9808da94b4eb67ae9307d40bf5",
+    "d7e06678662219fa962b90496711a8ce0fb24f3aeafeb07a8ee6704ec196ef90",
+    "5747ad80410dac0eba98e2a010a302dc49b26c3c2e4f7f366306f85751e1c866",
+    "47ae57a3ce80d56fbb2bf59cded3e66ce28d810041ccdfdfda04d2e70333a9ee",
+    "89d8209647665d3b4594cbbf15ef0f1f631a5666f5897935d2e0cdd2754f58e2",
+    "c71b85fb53f60b586c38433a213219e125595cafb53385deaeeb62a71312bff3",
+    "71a7b0275d6a7451ea70f5bd2b5aa773b31c8e998c86d7a6a68d7509a08a56d0",
+    "0aa1ca091ed3ec87472a4fcfad1370ec28f7e0a8bc1fe68627ac805aa2b33e52",
+    "e763cf7a8453e80b922f6a940e9ca1e9479d5f9638fd9a4e529a840f3ca8c0f6",
+    "1bd70f4ba16afc1e98ea43dcea66fdea59c0217c8ffbd94fa02f05b20392b3e0",
+    "f65c07e0f078a30f4b3d6d29518310f0fd9aed6d28cb10a95f5c7009d4c54114"
+  ],
+  "description": "A re-creation of Marcus Aurelius speaking to himself in English."
+}

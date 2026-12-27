@@ -1,3 +1,4 @@
+import ImageIO
 import UIKit
 
 // Decoded cover bitmaps, kept for the life of the process. The shelf views used to call
@@ -6,6 +7,25 @@ import UIKit
 // the library. NSCache evicts under memory pressure, so the worst case is a re-decode.
 enum CoverCache {
     private static let cache = NSCache<NSString, UIImage>()
+
+    // Decode shelf art directly at display size. Each reflection shares the
+    // same bitmap, and only the selected book needs the full 2040px cover.
+    static func thumbnail(at url: URL?) -> UIImage? {
+        guard let url else { return nil }
+        let key = ("shelf:" + url.path) as NSString
+        if let hit = cache.object(forKey: key) { return hit }
+        let options: [CFString: Any] = [
+            kCGImageSourceCreateThumbnailFromImageAlways: true,
+            kCGImageSourceThumbnailMaxPixelSize: 720,
+            kCGImageSourceShouldCacheImmediately: true
+        ]
+        guard let source = CGImageSourceCreateWithURL(url as CFURL, nil),
+              let cg = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary)
+        else { return image(at: url) }
+        let thumb = UIImage(cgImage: cg)
+        cache.setObject(thumb, forKey: key)
+        return thumb
+    }
 
     static func image(at url: URL?) -> UIImage? {
         guard let url else { return nil }
@@ -27,7 +47,7 @@ extension CoverCache {
     static func tone(at url: URL?) -> UIColor? {
         guard let url else { return nil }
         if let t = tones[url.path] { return t }
-        guard let cg = image(at: url)?.cgImage else { return nil }
+        guard let cg = thumbnail(at: url)?.cgImage else { return nil }
         var px = [UInt8](repeating: 0, count: 4)
         guard let ctx = CGContext(data: &px, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4,
                                   space: CGColorSpaceCreateDeviceRGB(),

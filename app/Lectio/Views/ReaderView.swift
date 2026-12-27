@@ -29,6 +29,7 @@ struct ReaderView: View {
     @State private var panel: SidePanel?
     @State private var currentBookIndex = 0
     @State private var currentEditionId: String?
+    @State private var audiobook: Audiobook?
     @State private var scrollTarget: String?
     @State private var introExpanded = true
     // Per-scroll bookkeeping lives OUTSIDE SwiftUI state on purpose: segments appear and
@@ -224,6 +225,7 @@ struct ReaderView: View {
                 .presentationDetents([.medium])
         }
         .onAppear {
+            audiobook = Audiobook.installed(for: work)
             if currentEditionId == nil { currentEditionId = work.defaultEditionId }
             // Resume where the reader left off, and show the intro expanded only the first time.
             if !didRestore {
@@ -1076,6 +1078,10 @@ struct ReaderView: View {
                 .font(.caption).tracking(2).foregroundColor(pal.accent)
             if let title = section.title {
                 Text(title).font(.system(.title3, design: .serif)).italic().foregroundColor(pal.ink)
+            }
+            if let audiobook, audiobook.editionId == currentEditionId,
+               audiobook.tracks.contains(where: { $0.sectionId == section.id }) {
+                AudiobookLink(book: audiobook, pal: pal, sectionId: section.id).padding(.top, 8)
             }
         }
         .padding(.top, 10)

@@ -140,6 +140,9 @@ struct LibraryView: View {
     @ViewBuilder
     private var myBooks: some View {
         let books = forceStarter ? [] : myBookWorks
+        let starter = library.work(id: StarterBook.workId)
+        ContinueListening(works: books.isEmpty ? [starter].compactMap { $0 } : books, pal: pal)
+            .padding(.horizontal, gutter)
         if let first = books.first {
             FeaturedBook(work: first)
                 .padding(.horizontal, gutter)
@@ -151,7 +154,7 @@ struct LibraryView: View {
         } else {
             // Nothing opened yet: one book waits on the desk. A presentation rule, not a
             // saved position — opening any book replaces it with the reader's own.
-            StarterBook(work: library.work(id: StarterBook.workId)) { browseMode = .library }
+            StarterBook(work: starter) { browseMode = .library }
                 .padding(.horizontal, gutter)
         }
     }
@@ -327,7 +330,7 @@ struct BookCoverArt: View {
         Color.clear
             .aspectRatio(908.0 / 1403.0, contentMode: .fit)
             .overlay {
-                if let img = CoverCache.image(at: library.coverURL(work.id)) {
+                if let img = CoverCache.thumbnail(at: library.coverURL(work.id)) {
                     Image(uiImage: img).resizable().scaledToFill()
                 } else {
                     SpineCard(work: work, height: nil)
