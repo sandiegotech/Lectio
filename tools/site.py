@@ -476,8 +476,9 @@ def share_card(dest: str, title: str, sub: str, kicker: str, cover: str | None, 
 
 # ---------------------------------------------------------------- the page as Markdown
 
-def to_markdown(page_html: str, path: str) -> str:
-    """The <main> of one generated page as plain Markdown: same words, no chrome."""
+def to_markdown(page_html: str, path: str, host: str = BASE) -> str:
+    """The <main> of one generated page as plain Markdown: same words, no chrome.
+    host is the site the page lives on, so its own links resolve there."""
     from html.parser import HTMLParser
     main = page_html.split('<main id="top">', 1)[1].split("</main>", 1)[0]
     BLOCKS = {"h1", "h2", "h3", "p", "li", "dt", "dd", "blockquote", "figcaption", "tr"}
@@ -574,11 +575,11 @@ def to_markdown(page_html: str, path: str) -> str:
                     self.buf, self.kind = [], "p"
                 href = a.get("href", "")
                 if href.startswith("/"):
-                    href = BASE + href
+                    href = host + href
                 elif href.startswith("#"):
-                    href = BASE + path + href
+                    href = host + path + href
                 elif not re.match(r"[a-z]+:", href):
-                    href = BASE + path + href
+                    href = host + path + href
                 self.href.append(href)
                 self.buf.append("[")
             elif tag == "span" and "s-label" in cls and self.buf is not None:
@@ -1741,7 +1742,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
                               library[i + 1] if i + 1 < len(library) else None, dims[b["slug"]], library, share)
         write(os.path.join(folder, "index.html"), html_text)
         url = f"{BOOKS}/{b['url']}/"
-        md = to_markdown(html_text, f"/{b['url']}/")
+        md = to_markdown(html_text, f"/{b['url']}/", BOOKS)
         write(os.path.join(folder, "index.md"), front_block([
             ("title", b["work"]["title"]), ("author", b["work"].get("author") or ""), ("edition", "Lectio Edition"),
             ("vintage", str(prov.get("vintage"))), ("revised", prov.get("revised")),
@@ -1758,7 +1759,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
                 ("vintage", str(prov.get("vintage"))), ("revised", prov.get("revised")),
                 ("status", "release" if b["reg"].get("approved") else "beta"),
                 ("publisher", ORG), ("license", f"{LICENSE_NAME} ({LICENSE_URL})"),
-                ("canonical", BOOKS + ch["path"])]) + to_markdown(ch_html, ch["path"]))
+                ("canonical", BOOKS + ch["path"])]) + to_markdown(ch_html, ch["path"], BOOKS))
             for short, frag in other_texts(b, ch).items():
                 write(os.path.join(folder, ch["slug"], short + ".json"), json.dumps(frag, ensure_ascii=False) + "\n")
         n_chapters[0] += len(chs)
@@ -1768,7 +1769,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
             ("title", f"{b['work']['title']}: the translation in detail"), ("edition", "Lectio Edition"),
             ("revised", prov.get("revised")), ("status", "release" if b["reg"].get("approved") else "beta"),
             ("publisher", ORG), ("license", f"{LICENSE_NAME} ({LICENSE_URL})"),
-            ("canonical", url + "translation/")]) + to_markdown(t_html, f"/{b['url']}/translation/"))
+            ("canonical", url + "translation/")]) + to_markdown(t_html, f"/{b['url']}/translation/", BOOKS))
         write(os.path.join(folder, "fixes.json"), json.dumps(fixes_of(b), ensure_ascii=False, indent=1) + "\n")
         write_downloads(b, chs, folder)
         rec = edition_record(b)
@@ -2451,7 +2452,7 @@ def books_site(library: list[dict], dims: dict, records: list[dict], last: str |
     write(os.path.join(BOOKS_OUT, "index.html"), shelf_html)
     write(os.path.join(BOOKS_OUT, "index.md"), front_block([
         ("title", "Lectio Books"), ("publisher", ORG), ("revised", last or ""), ("status", "beta"),
-        ("license", f"{LICENSE_NAME} ({LICENSE_URL})"), ("canonical", url)]) + to_markdown(shelf_html, "/"))
+        ("license", f"{LICENSE_NAME} ({LICENSE_URL})"), ("canonical", url)]) + to_markdown(shelf_html, "/", BOOKS))
 
     missing = page(title="Not found · Lectio Books", desc="This address has no page. The shelf lists every Lectio edition.",
                    path="/404.html", jsonld={"@context": "https://schema.org", "@graph": org_nodes()}, host=BOOKS, body=f"""
