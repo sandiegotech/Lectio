@@ -1232,11 +1232,11 @@ struct ReaderView: View {
         }
 
         var notes: [String] = []
-        let lowered = seg.text.lowercased()
         for entry in library.enrichment[work.id]?.glossary ?? [] {
             guard notes.count < 8 else { break }
             let names = [entry.term] + (entry.aliases ?? [])
-            if names.contains(where: { lowered.contains($0.lowercased()) }) {
+            // Whole words only: a short name like Er or Dan must not match inside "her".
+            if names.contains(where: { WordDictionary.containsWord($0, in: seg.text) }) {
                 notes.append("\(entry.term): \(entry.gloss)")
             }
         }

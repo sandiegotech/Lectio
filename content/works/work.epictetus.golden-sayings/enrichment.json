@@ -1,0 +1,1301 @@
+{
+  "workId": "work.epictetus.golden-sayings",
+  "glossary": [
+    {
+      "term": "Epictetus",
+      "gloss": "The Stoic teacher whose sayings make up this book. Born a slave, lame and later freed, he taught in Rome and then at Nicopolis in the first and second centuries.",
+      "kind": "person"
+    },
+    {
+      "term": "Socrates",
+      "gloss": "The Athenian philosopher put to death in 399 BC. Epictetus holds him up as the model of a free, calm and truthful life.",
+      "kind": "person"
+    },
+    {
+      "term": "Diogenes",
+      "gloss": "Diogenes of Sinope, the founding figure of the Cynics, who lived with almost no possessions. Epictetus treats him as an example of real freedom and of speaking frankly.",
+      "kind": "person"
+    },
+    {
+      "term": "Zeno",
+      "gloss": "Zeno of Citium, the founder of the Stoic school. Epictetus says God gave him the task of teaching and laying down doctrine.",
+      "kind": "person"
+    },
+    {
+      "term": "Chrysippus",
+      "gloss": "The third head of the Stoic school, who wrote many difficult books. Epictetus warns that explaining him is not the same as living by his teaching.",
+      "kind": "person"
+    },
+    {
+      "term": "Cleanthes",
+      "gloss": "The second head of the Stoic school, after Zeno. His hymn to Zeus closes this book.",
+      "kind": "person"
+    },
+    {
+      "term": "Antisthenes",
+      "gloss": "A follower of Socrates often seen as a forerunner of the Cynics.",
+      "kind": "person"
+    },
+    {
+      "term": "Rufus",
+      "gloss": "Musonius Rufus, the Roman Stoic who was Epictetus's own teacher.",
+      "kind": "person"
+    },
+    {
+      "term": "Plato",
+      "gloss": "The Athenian philosopher, pupil of Socrates, whose writings preserve much of what Socrates said.",
+      "kind": "person"
+    },
+    {
+      "term": "Xenophon",
+      "gloss": "An Athenian writer and follower of Socrates who recorded memories of him.",
+      "kind": "person"
+    },
+    {
+      "term": "Symposium",
+      "gloss": "Xenophon's account of a dinner party with Socrates, showing how he kept the talk friendly. The 1903 edition calls it the Banquet.",
+      "kind": "thing"
+    },
+    {
+      "term": "Homer",
+      "gloss": "The Greek poet credited with the Iliad and the Odyssey, which educated readers studied closely.",
+      "kind": "person"
+    },
+    {
+      "term": "Phidias",
+      "gloss": "The most famous Greek sculptor, maker of the huge gold and ivory statues of Zeus at Olympia and Athena at Athens.",
+      "kind": "person"
+    },
+    {
+      "term": "Phidian",
+      "gloss": "Made in the style of the sculptor Phidias.",
+      "kind": "word"
+    },
+    {
+      "term": "Apollonius",
+      "gloss": "A man quoted for advice about practicing self-discipline privately, without showing off.",
+      "kind": "person"
+    },
+    {
+      "term": "Euphrates",
+      "gloss": "A philosopher of the Roman period, quoted as saying he long tried to hide that he was a philosopher so as not to live for an audience.",
+      "kind": "person"
+    },
+    {
+      "term": "Favorinus",
+      "gloss": "A well-known speaker and philosopher of the second century, named as a source for one of Epictetus's sayings.",
+      "kind": "person"
+    },
+    {
+      "term": "Demetrius",
+      "gloss": "A Cynic philosopher in Rome, remembered here for answering Nero's threat of death without fear.",
+      "kind": "person"
+    },
+    {
+      "term": "Agrippinus",
+      "gloss": "A Roman Stoic who would not even consider lowering himself to please Nero.",
+      "kind": "person"
+    },
+    {
+      "term": "Florus",
+      "gloss": "A Roman who was wondering whether to perform in Nero's shows, and asked Agrippinus for advice.",
+      "kind": "person"
+    },
+    {
+      "term": "Nero",
+      "gloss": "Roman emperor from AD 54 to 68, known for cruelty and for staging shows in which prominent people were pushed to perform.",
+      "kind": "person"
+    },
+    {
+      "term": "Epaphroditus",
+      "gloss": "A powerful freed slave who served as Nero's secretary. He was Epictetus's master.",
+      "kind": "person"
+    },
+    {
+      "term": "Felicio",
+      "gloss": "A shoemaker whom Epaphroditus sold as useless, then flattered once the man worked for the emperor's household.",
+      "kind": "person",
+      "aliases": [
+        "Felicion"
+      ]
+    },
+    {
+      "term": "Heraclitus",
+      "gloss": "A friend of Epictetus who lost a small lawsuit in Rhodes by insulting the judges. He is not the early philosopher of the same name.",
+      "kind": "person"
+    },
+    {
+      "term": "Caesar",
+      "gloss": "The title of the Roman emperor. Epictetus uses him as the example of the greatest earthly power.",
+      "kind": "person",
+      "aliases": [
+        "Cæsar",
+        "Emperor"
+      ]
+    },
+    {
+      "term": "Augustus",
+      "gloss": "The first Roman emperor, who was worshipped after his death. A priesthood in his honor was a sought-after local distinction.",
+      "kind": "person"
+    },
+    {
+      "term": "Masurius",
+      "gloss": "Masurius Sabinus, a famous Roman legal expert. Epictetus contrasts human law with God's law.",
+      "kind": "person"
+    },
+    {
+      "term": "Cassius",
+      "gloss": "Cassius Longinus, a famous Roman legal expert, named here with Masurius as an authority on human law.",
+      "kind": "person"
+    },
+    {
+      "term": "Lycurgus",
+      "gloss": "The legendary lawgiver of Sparta, praised here for reforming the young man who blinded him in one eye instead of punishing him.",
+      "kind": "person"
+    },
+    {
+      "term": "Pittacus",
+      "gloss": "A ruler of Mytilene, counted among the Seven Sages of Greece, who freed a man who had wronged him.",
+      "kind": "person"
+    },
+    {
+      "term": "Cyrus",
+      "gloss": "Cyrus, king of Persia, the person addressed in the saying of Antisthenes about doing good and being spoken of badly.",
+      "kind": "person"
+    },
+    {
+      "term": "Philip",
+      "gloss": "Philip II of Macedon, father of Alexander the Great, who defeated the Greeks at Chaeronea.",
+      "kind": "person"
+    },
+    {
+      "term": "Xanthippe",
+      "gloss": "The wife of Socrates, known in old stories for her sharp temper.",
+      "kind": "person"
+    },
+    {
+      "term": "Crito",
+      "gloss": "A loyal old friend of Socrates, to whom Socrates spoke of accepting God's will before his death.",
+      "kind": "person"
+    },
+    {
+      "term": "Anytus",
+      "gloss": "One of the men who brought the charges that led to the death of Socrates.",
+      "kind": "person"
+    },
+    {
+      "term": "Meletus",
+      "gloss": "The main accuser at the trial of Socrates.",
+      "kind": "person",
+      "aliases": [
+        "Melitus"
+      ]
+    },
+    {
+      "term": "Odysseus",
+      "gloss": "The hero of Homer's Odyssey, whom the gods watched over. Epictetus names him with Socrates as one who felt God saw his every move.",
+      "kind": "person",
+      "aliases": [
+        "Ulysses"
+      ]
+    },
+    {
+      "term": "Heracles",
+      "gloss": "The greatest of Greek heroes, son of Zeus, who traveled the world destroying monsters. Stoics saw him as a model of willing hardship.",
+      "kind": "person",
+      "aliases": [
+        "Hercules"
+      ]
+    },
+    {
+      "term": "Eurystheus",
+      "gloss": "The king who ordered Heracles to perform his labors. He stands for a man who stays safely at home.",
+      "kind": "person"
+    },
+    {
+      "term": "Theseus",
+      "gloss": "The hero of Athens who cleared the roads of Attica of robbers and monsters.",
+      "kind": "person"
+    },
+    {
+      "term": "Procrustes",
+      "gloss": "A robber in Greek legend who stretched or cut his victims to fit his bed, killed by Theseus.",
+      "kind": "person"
+    },
+    {
+      "term": "Sciron",
+      "gloss": "A robber in Greek legend who threw travelers from the cliffs, killed by Theseus.",
+      "kind": "person"
+    },
+    {
+      "term": "Agamemnon",
+      "gloss": "The king who commanded the Greek army against Troy.",
+      "kind": "person"
+    },
+    {
+      "term": "Achilles",
+      "gloss": "The greatest Greek warrior in the war against Troy.",
+      "kind": "person"
+    },
+    {
+      "term": "Hector",
+      "gloss": "The greatest warrior of Troy, killed by Achilles.",
+      "kind": "person"
+    },
+    {
+      "term": "Thersites",
+      "gloss": "A loud, lowly soldier in Homer's Iliad who mocks the commanders. He stands for someone unfit to lead.",
+      "kind": "person"
+    },
+    {
+      "term": "Argus",
+      "gloss": "The many-eyed watchman of Greek myth, killed by Hermes.",
+      "kind": "person"
+    },
+    {
+      "term": "Adonis",
+      "gloss": "A beautiful youth of Greek myth. The gardens of Adonis were seeds grown in shallow pots that sprouted fast and soon withered.",
+      "kind": "god",
+      "aliases": [
+        "garden of Adonis"
+      ]
+    },
+    {
+      "term": "Zeus",
+      "gloss": "The chief of the Greek gods. In this book the name usually means the one God who made and governs the universe.",
+      "kind": "god"
+    },
+    {
+      "term": "God",
+      "gloss": "For Epictetus, the wise and caring mind that orders the universe, father of human beings, present within each person. He is often called Zeus.",
+      "kind": "concept",
+      "aliases": [
+        "Godhead",
+        "Divine Power"
+      ]
+    },
+    {
+      "term": "the gods",
+      "gloss": "The divine powers. Epictetus moves freely between speaking of many gods and of one God.",
+      "kind": "god",
+      "aliases": [
+        "Gods"
+      ]
+    },
+    {
+      "term": "Athena",
+      "gloss": "Goddess of wisdom. Here mainly the great statue of her made by Phidias.",
+      "kind": "god"
+    },
+    {
+      "term": "Victory",
+      "gloss": "A small winged figure of the goddess of victory, held in the outstretched hand of the statue of Athena.",
+      "kind": "god"
+    },
+    {
+      "term": "Hermes",
+      "gloss": "The messenger of the gods, whose wand was said to have magical powers.",
+      "kind": "god"
+    },
+    {
+      "term": "Dioscuri",
+      "gloss": "The twin gods Castor and Pollux, whom sailors called on for rescue in storms.",
+      "kind": "god"
+    },
+    {
+      "term": "Destiny",
+      "gloss": "The fixed course of events set by God or Nature. The wise person follows it willingly.",
+      "kind": "concept"
+    },
+    {
+      "term": "Hades",
+      "gloss": "The underworld of the dead in Greek belief.",
+      "kind": "place"
+    },
+    {
+      "term": "Acheron",
+      "gloss": "One of the rivers of the underworld, linked with sorrow.",
+      "kind": "place"
+    },
+    {
+      "term": "Cocytus",
+      "gloss": "A river of the underworld, the river of wailing.",
+      "kind": "place"
+    },
+    {
+      "term": "Pyriphlegethon",
+      "gloss": "The river of fire in the underworld.",
+      "kind": "place"
+    },
+    {
+      "term": "Athenians",
+      "gloss": "The people of Athens.",
+      "kind": "people",
+      "aliases": [
+        "Athenian"
+      ]
+    },
+    {
+      "term": "Corinthians",
+      "gloss": "The people of Corinth, a wealthy Greek city.",
+      "kind": "people",
+      "aliases": [
+        "Corinthian"
+      ]
+    },
+    {
+      "term": "Spartans",
+      "gloss": "The people of Sparta, a Greek city known for strict discipline.",
+      "kind": "people",
+      "aliases": [
+        "Spartan"
+      ]
+    },
+    {
+      "term": "Stoic",
+      "gloss": "A follower of the school founded by Zeno, which taught that virtue is the only true good and that peace comes from caring rightly about what is in our control.",
+      "kind": "people"
+    },
+    {
+      "term": "Cynic",
+      "gloss": "A follower of a radical way of life that gave up property, home and convention to live simply and speak frankly. Epictetus describes the true Cynic as God's messenger.",
+      "kind": "people"
+    },
+    {
+      "term": "Athens",
+      "gloss": "The chief city of Greek learning and the home of Socrates.",
+      "kind": "place"
+    },
+    {
+      "term": "Rome",
+      "gloss": "The capital of the empire, center of power and ambition.",
+      "kind": "place"
+    },
+    {
+      "term": "Nicopolis",
+      "gloss": "A city in northwestern Greece where Epictetus taught after philosophers were expelled from Rome.",
+      "kind": "place"
+    },
+    {
+      "term": "Gyara",
+      "gloss": "A small, barren Greek island used by Rome as a place of exile.",
+      "kind": "place",
+      "aliases": [
+        "Gyaros"
+      ]
+    },
+    {
+      "term": "Olympia",
+      "gloss": "The sanctuary of Zeus in Greece where the Olympic games were held and where Phidias's statue of Zeus stood.",
+      "kind": "place"
+    },
+    {
+      "term": "Acropolis",
+      "gloss": "The high rock of Athens crowned with temples.",
+      "kind": "place"
+    },
+    {
+      "term": "Thebes",
+      "gloss": "A major city of central Greece.",
+      "kind": "place"
+    },
+    {
+      "term": "Rhodes",
+      "gloss": "A Greek island and city in the southeastern Aegean.",
+      "kind": "place"
+    },
+    {
+      "term": "Attica",
+      "gloss": "The region around Athens.",
+      "kind": "place"
+    },
+    {
+      "term": "Troy",
+      "gloss": "The city the Greeks besieged in the Trojan War.",
+      "kind": "place"
+    },
+    {
+      "term": "Chaeronea",
+      "gloss": "Site of the battle in 338 BC where Philip of Macedon defeated Athens and Thebes.",
+      "kind": "place"
+    },
+    {
+      "term": "Cnossus",
+      "gloss": "Knossos, an old city on the island of Crete.",
+      "kind": "place"
+    },
+    {
+      "term": "Capitol",
+      "gloss": "The hill in Rome with the great temple of Jupiter, where officials offered sacrifice.",
+      "kind": "place"
+    },
+    {
+      "term": "providence",
+      "gloss": "God's wise care and planning for the world, by which everything is ordered.",
+      "kind": "concept"
+    },
+    {
+      "term": "Nature",
+      "gloss": "The rational order of the universe and the way a human being is made to live within it. To live by Nature is the Stoic aim.",
+      "kind": "concept"
+    },
+    {
+      "term": "in keeping with nature",
+      "gloss": "Living or acting as a rational human being is meant to, in agreement with the order of the universe.",
+      "kind": "concept"
+    },
+    {
+      "term": "universe",
+      "gloss": "The whole ordered world, which Stoics saw as a single city of gods and human beings, governed by reason.",
+      "kind": "concept"
+    },
+    {
+      "term": "reason",
+      "gloss": "The power to think and judge, which human beings share with God.",
+      "kind": "concept",
+      "aliases": [
+        "Right Reason"
+      ]
+    },
+    {
+      "term": "rational being",
+      "gloss": "A creature that has reason and so can understand the world and choose how to respond.",
+      "kind": "concept",
+      "aliases": [
+        "rational beings",
+        "rational creature",
+        "reasonable being"
+      ]
+    },
+    {
+      "term": "impressions",
+      "gloss": "The way things appear to the mind before we judge them. The Stoic task is to test them and use them rightly.",
+      "kind": "concept",
+      "aliases": [
+        "impression",
+        "things of sense"
+      ]
+    },
+    {
+      "term": "use of impressions",
+      "gloss": "How a person handles what appears to the mind: accepting, rejecting or questioning it. Epictetus says this is the one thing fully ours.",
+      "kind": "concept",
+      "aliases": [
+        "right use of the things of sense"
+      ]
+    },
+    {
+      "term": "the will",
+      "gloss": "The faculty of moral choice, what we decide and intend. It alone cannot be forced by anyone, and good and evil lie in it.",
+      "kind": "concept",
+      "aliases": [
+        "Will",
+        "free will"
+      ]
+    },
+    {
+      "term": "in our power",
+      "gloss": "What depends entirely on us, such as our judgments and choices, as opposed to the body, property and reputation.",
+      "kind": "concept",
+      "aliases": [
+        "in my power",
+        "in his power",
+        "in its own power",
+        "in the power of the will"
+      ]
+    },
+    {
+      "term": "external things",
+      "gloss": "Everything outside our moral choice, such as health, wealth, office and reputation.",
+      "kind": "concept",
+      "aliases": [
+        "outward things",
+        "external thing",
+        "outward thing"
+      ]
+    },
+    {
+      "term": "outside the will",
+      "gloss": "Not controlled by our own choice, and so neither good nor evil in itself.",
+      "kind": "concept",
+      "aliases": [
+        "outside thy will",
+        "independent of the will"
+      ]
+    },
+    {
+      "term": "indifferent",
+      "gloss": "In Stoic use, neither good nor bad in itself. Death, exile, wealth and the like are indifferent because they do not make a person better or worse.",
+      "kind": "concept",
+      "aliases": [
+        "things indifferent"
+      ]
+    },
+    {
+      "term": "ruling faculty",
+      "gloss": "The governing part of the soul, which judges, chooses and directs a person.",
+      "kind": "concept"
+    },
+    {
+      "term": "assent",
+      "gloss": "The mind's act of agreeing that an impression is true.",
+      "kind": "concept",
+      "aliases": [
+        "assenting"
+      ]
+    },
+    {
+      "term": "suspend judgment",
+      "gloss": "To hold back from saying yes or no when something is not clear.",
+      "kind": "concept",
+      "aliases": [
+        "suspension of judgement"
+      ]
+    },
+    {
+      "term": "preconceptions",
+      "gloss": "The basic ideas, such as good and bad, that all people share by nature before any study.",
+      "kind": "concept",
+      "aliases": [
+        "preconception",
+        "primary conceptions",
+        "natural principles"
+      ]
+    },
+    {
+      "term": "judgments",
+      "gloss": "The opinions a person holds about what things are and whether they are good or bad. Epictetus says these, not events, shape how we live.",
+      "kind": "concept",
+      "aliases": [
+        "judgment",
+        "judgement"
+      ]
+    },
+    {
+      "term": "principles",
+      "gloss": "The settled teachings or convictions a person lives by.",
+      "kind": "concept",
+      "aliases": [
+        "principle",
+        "teachings",
+        "doctrines"
+      ]
+    },
+    {
+      "term": "desire and aversion",
+      "gloss": "Reaching for what seems good and shrinking from what seems bad. Training these is a basic Stoic task.",
+      "kind": "concept",
+      "aliases": [
+        "aversion",
+        "aversions",
+        "desiring and declining"
+      ]
+    },
+    {
+      "term": "impulse",
+      "gloss": "The inner push toward doing or not doing something, which reason should direct.",
+      "kind": "concept",
+      "aliases": [
+        "impulses"
+      ]
+    },
+    {
+      "term": "passions",
+      "gloss": "Disturbing emotions such as fear, grief, craving and anger, which Stoics trace to mistaken judgments.",
+      "kind": "concept",
+      "aliases": [
+        "passion"
+      ]
+    },
+    {
+      "term": "freedom from passion",
+      "gloss": "A calm state no longer driven by fear, craving or grief. It does not mean having no feeling at all.",
+      "kind": "concept",
+      "aliases": [
+        "free from passion",
+        "free of passion",
+        "passionless"
+      ]
+    },
+    {
+      "term": "perturbation",
+      "gloss": "Inner disturbance or agitation.",
+      "kind": "word"
+    },
+    {
+      "term": "tranquillity",
+      "gloss": "A settled, untroubled mind.",
+      "kind": "concept",
+      "aliases": [
+        "Tranquility",
+        "peace of mind",
+        "Serenity"
+      ]
+    },
+    {
+      "term": "life that flows smoothly",
+      "gloss": "A Stoic phrase for happiness: living in steady agreement with nature, without inner conflict or obstruction.",
+      "kind": "concept",
+      "aliases": [
+        "flows smoothly"
+      ]
+    },
+    {
+      "term": "virtue",
+      "gloss": "Excellence of character, such as wisdom, justice, courage and self-control. Stoics held it to be the only true good.",
+      "kind": "concept"
+    },
+    {
+      "term": "vice",
+      "gloss": "Bad character, such as folly, injustice and cowardice. Stoics held it to be the only real evil.",
+      "kind": "concept"
+    },
+    {
+      "term": "essence of the good",
+      "gloss": "What goodness really is in itself. Epictetus finds it in reason and right choice, not in body or property.",
+      "kind": "concept",
+      "aliases": [
+        "real nature of the Good",
+        "ideal Good"
+      ]
+    },
+    {
+      "term": "greatness of soul",
+      "gloss": "A noble strength of mind that rises above fear, loss and petty concerns.",
+      "kind": "concept",
+      "aliases": [
+        "greatness of heart",
+        "great-minded"
+      ]
+    },
+    {
+      "term": "self-respect",
+      "gloss": "A sense of shame and dignity that keeps a person from doing what is unworthy.",
+      "kind": "concept",
+      "aliases": [
+        "self-respecting",
+        "sense of shame"
+      ]
+    },
+    {
+      "term": "piety",
+      "gloss": "Right reverence toward the gods, shown in true beliefs about them and willing acceptance of what happens.",
+      "kind": "concept",
+      "aliases": [
+        "pious"
+      ]
+    },
+    {
+      "term": "kinship",
+      "gloss": "Family relationship. Epictetus teaches that human beings are related to God because they share in reason.",
+      "kind": "concept",
+      "aliases": [
+        "kin",
+        "kinsmen",
+        "kinsman"
+      ]
+    },
+    {
+      "term": "citizen of the universe",
+      "gloss": "The idea that one belongs first to the whole community of gods and human beings, not to a single town.",
+      "kind": "concept",
+      "aliases": [
+        "citizen of the world"
+      ]
+    },
+    {
+      "term": "the door is open",
+      "gloss": "A Stoic image saying that a person may leave life if it becomes truly unbearable, so there is no call to complain while staying.",
+      "kind": "concept",
+      "aliases": [
+        "door stands open"
+      ]
+    },
+    {
+      "term": "post",
+      "gloss": "A soldier's assigned position, used for the place and duty God has given a person.",
+      "kind": "concept"
+    },
+    {
+      "term": "sounding the recall",
+      "gloss": "A military signal to withdraw, used as an image for God calling a person out of life.",
+      "kind": "concept",
+      "aliases": [
+        "sounding the retreat",
+        "signal for retreat",
+        "signal for my retreat"
+      ]
+    },
+    {
+      "term": "divine governance",
+      "gloss": "The way God runs the universe.",
+      "kind": "concept",
+      "aliases": [
+        "governance",
+        "Divine Administration",
+        "administration"
+      ]
+    },
+    {
+      "term": "guardian divinity",
+      "gloss": "The divine spirit set within or beside each person to watch over them; closely linked with reason and conscience.",
+      "kind": "concept",
+      "aliases": [
+        "Guardian Spirit",
+        "divinity"
+      ]
+    },
+    {
+      "term": "philosophy",
+      "gloss": "For Epictetus, a practical training in how to live, more than a subject to talk about.",
+      "kind": "concept"
+    },
+    {
+      "term": "laymen",
+      "gloss": "People who have no training in philosophy.",
+      "kind": "word",
+      "aliases": [
+        "layman"
+      ]
+    },
+    {
+      "term": "common sense",
+      "gloss": "Here, the basic understanding that all people who are not badly warped share.",
+      "kind": "concept"
+    },
+    {
+      "term": "universal law",
+      "gloss": "The divine reason that governs everything, which good people willingly obey.",
+      "kind": "concept",
+      "aliases": [
+        "Law universal"
+      ]
+    },
+    {
+      "term": "universal reason",
+      "gloss": "The rational principle of God that runs through and orders all things.",
+      "kind": "concept",
+      "aliases": [
+        "Word universal"
+      ]
+    },
+    {
+      "term": "drachma",
+      "gloss": "A Greek silver coin.",
+      "kind": "thing"
+    },
+    {
+      "term": "tunic",
+      "gloss": "A plain knee-length garment, the ordinary clothing of the ancient world. Epictetus also calls the body a last little tunic.",
+      "kind": "thing"
+    },
+    {
+      "term": "purple",
+      "gloss": "The costly purple stripe or border on a garment, a mark of rank. It stands for the one person who sets an example.",
+      "kind": "thing"
+    },
+    {
+      "term": "purple-bordered robe",
+      "gloss": "A Roman robe edged with purple, worn by high officials.",
+      "kind": "thing",
+      "aliases": [
+        "purple robe"
+      ]
+    },
+    {
+      "term": "doublet",
+      "gloss": "An old word for a close-fitting jacket, used in the 1903 edition for a tunic.",
+      "kind": "word"
+    },
+    {
+      "term": "household gods",
+      "gloss": "Small images of protecting gods kept in a shrine at home.",
+      "kind": "thing",
+      "aliases": [
+        "gods of my house"
+      ]
+    },
+    {
+      "term": "hemlock",
+      "gloss": "A poison plant; a drink made from it was used to execute Socrates.",
+      "kind": "thing"
+    },
+    {
+      "term": "hellebore",
+      "gloss": "A plant used in ancient medicine as a treatment for madness.",
+      "kind": "thing"
+    },
+    {
+      "term": "tribuneship",
+      "gloss": "The office of tribune, a Roman public post that brought rank and honor.",
+      "kind": "thing"
+    },
+    {
+      "term": "consul",
+      "gloss": "One of the two highest officials of Rome, an office of great prestige.",
+      "kind": "thing",
+      "aliases": [
+        "consulship"
+      ]
+    },
+    {
+      "term": "consular rank",
+      "gloss": "The status of a man who had served as consul.",
+      "kind": "thing"
+    },
+    {
+      "term": "quaestor",
+      "gloss": "A Roman official who handled public money and assisted governors.",
+      "kind": "thing"
+    },
+    {
+      "term": "proconsul",
+      "gloss": "The governor of a Roman province.",
+      "kind": "thing"
+    },
+    {
+      "term": "Superintendent of the Corn-market",
+      "gloss": "The official responsible for supplying Rome with grain.",
+      "kind": "thing",
+      "aliases": [
+        "grain supply"
+      ]
+    },
+    {
+      "term": "bedchamber",
+      "gloss": "The emperor's private room. The officials in charge of it controlled who could get in to see him.",
+      "kind": "thing",
+      "aliases": [
+        "lords of the Bedchamber"
+      ]
+    },
+    {
+      "term": "money-changer",
+      "gloss": "Someone who exchanged and tested coins; a banker.",
+      "kind": "thing",
+      "aliases": [
+        "banker"
+      ]
+    },
+    {
+      "term": "Great Games",
+      "gloss": "The major athletic festivals of Greece, such as the Olympics, with contests and religious rites.",
+      "kind": "thing"
+    },
+    {
+      "term": "Olympic games",
+      "gloss": "The athletic festival held every four years at Olympia in honor of Zeus.",
+      "kind": "thing",
+      "aliases": [
+        "Olympic victor"
+      ]
+    },
+    {
+      "term": "wrestling masters",
+      "gloss": "Coaches who taught wrestling, a favorite Greek sport.",
+      "kind": "thing"
+    },
+    {
+      "term": "pestle",
+      "gloss": "A heavy rod for pounding, lifted here as an exercise weight.",
+      "kind": "thing"
+    },
+    {
+      "term": "wand of Hermes",
+      "gloss": "The staff of the god Hermes, said to turn whatever it touched to gold.",
+      "kind": "thing",
+      "aliases": [
+        "rod of Hermes"
+      ]
+    },
+    {
+      "term": "Festival Procession",
+      "gloss": "The solemn parade at a religious festival, used as a picture of life.",
+      "kind": "thing",
+      "aliases": [
+        "procession"
+      ]
+    },
+    {
+      "term": "initiates",
+      "gloss": "People admitted into secret religious rites called mysteries.",
+      "kind": "word",
+      "aliases": [
+        "mystics"
+      ]
+    },
+    {
+      "term": "augur",
+      "gloss": "A Roman priest who read the will of the gods from signs, especially the flight and behavior of birds.",
+      "kind": "thing"
+    },
+    {
+      "term": "the victim",
+      "gloss": "An animal offered in sacrifice, whose entrails were examined for signs.",
+      "kind": "thing"
+    },
+    {
+      "term": "lyre",
+      "gloss": "A small stringed instrument like a harp.",
+      "kind": "thing",
+      "aliases": [
+        "lyre player",
+        "lute-player"
+      ]
+    },
+    {
+      "term": "thunderbolt",
+      "gloss": "The lightning weapon of Zeus.",
+      "kind": "thing",
+      "aliases": [
+        "bolt"
+      ]
+    },
+    {
+      "term": "embrace statues",
+      "gloss": "Some Cynics hugged cold statues to show how much hardship they could bear, which Epictetus calls showing off.",
+      "kind": "thing",
+      "aliases": [
+        "hug statues"
+      ]
+    },
+    {
+      "term": "helmsman",
+      "gloss": "The person who steers and commands a ship.",
+      "kind": "word",
+      "aliases": [
+        "pilot"
+      ]
+    },
+    {
+      "term": "consumptive",
+      "gloss": "Suffering from tuberculosis, and so thin and weak.",
+      "kind": "word"
+    },
+    {
+      "term": "fistula",
+      "gloss": "An abnormal channel in the body that keeps discharging.",
+      "kind": "word"
+    },
+    {
+      "term": "fluxes",
+      "gloss": "Old term for illnesses with a flow from the body, such as diarrhea.",
+      "kind": "word",
+      "aliases": [
+        "fluxions"
+      ]
+    },
+    {
+      "term": "gripings",
+      "gloss": "Sharp pains in the bowels.",
+      "kind": "word"
+    },
+    {
+      "term": "treatise",
+      "gloss": "A serious written work on a subject.",
+      "kind": "word",
+      "aliases": [
+        "treatises"
+      ]
+    },
+    {
+      "term": "compendiums",
+      "gloss": "Short summaries of a subject.",
+      "kind": "word"
+    },
+    {
+      "term": "grammarian",
+      "gloss": "A scholar who explains the wording of texts, especially poetry.",
+      "kind": "word"
+    },
+    {
+      "term": "hymning",
+      "gloss": "Praising in song.",
+      "kind": "word",
+      "aliases": [
+        "hymn",
+        "hymns"
+      ]
+    },
+    {
+      "term": "sojourned",
+      "gloss": "Stayed for a short time.",
+      "kind": "word"
+    },
+    {
+      "term": "naught",
+      "gloss": "Nothing.",
+      "kind": "word",
+      "aliases": [
+        "nought"
+      ]
+    },
+    {
+      "term": "aught",
+      "gloss": "Anything.",
+      "kind": "word"
+    },
+    {
+      "term": "let or hindrance",
+      "gloss": "Obstruction. Here \"let\" is an old word meaning to block, not to allow.",
+      "kind": "word",
+      "aliases": [
+        "let and hindrance",
+        "let or hindered"
+      ]
+    },
+    {
+      "term": "commingled",
+      "gloss": "Mixed together.",
+      "kind": "word"
+    },
+    {
+      "term": "base",
+      "gloss": "Low and unworthy; morally shabby.",
+      "kind": "word",
+      "aliases": [
+        "baseness"
+      ]
+    },
+    {
+      "term": "tribunals",
+      "gloss": "Courts or seats of judgment.",
+      "kind": "word",
+      "aliases": [
+        "tribunal"
+      ]
+    },
+    {
+      "term": "ingenuous",
+      "gloss": "Here, well-born in spirit: open, honest and promising.",
+      "kind": "word"
+    },
+    {
+      "term": "upbraid",
+      "gloss": "To scold or blame.",
+      "kind": "word",
+      "aliases": [
+        "upbraiding"
+      ]
+    },
+    {
+      "term": "petrifaction",
+      "gloss": "Turning to stone; here, a hardening of the mind so that it will not accept what is plain.",
+      "kind": "word"
+    },
+    {
+      "term": "prithee",
+      "gloss": "An old way of saying please.",
+      "kind": "word"
+    },
+    {
+      "term": "forthwith",
+      "gloss": "Immediately.",
+      "kind": "word"
+    },
+    {
+      "term": "equable",
+      "gloss": "Even-tempered and calm.",
+      "kind": "word"
+    },
+    {
+      "term": "vicissitude",
+      "gloss": "Change from one state to another.",
+      "kind": "word"
+    },
+    {
+      "term": "arraign",
+      "gloss": "To accuse.",
+      "kind": "word"
+    },
+    {
+      "term": "wroth",
+      "gloss": "Angry.",
+      "kind": "word"
+    },
+    {
+      "term": "wiseacre",
+      "gloss": "Someone who acts very wise; here said with irony.",
+      "kind": "word"
+    },
+    {
+      "term": "dearth",
+      "gloss": "Scarcity; lack.",
+      "kind": "word"
+    },
+    {
+      "term": "haled",
+      "gloss": "Dragged or hauled by force.",
+      "kind": "word"
+    },
+    {
+      "term": "hearken",
+      "gloss": "To listen carefully.",
+      "kind": "word"
+    },
+    {
+      "term": "raven",
+      "gloss": "A large black bird whose croaking was taken as a sign from the gods.",
+      "kind": "thing"
+    },
+    {
+      "term": "beseem",
+      "gloss": "To be fitting or proper for.",
+      "kind": "word",
+      "aliases": [
+        "beseemeth"
+      ]
+    },
+    {
+      "term": "as is meet",
+      "gloss": "As is fitting or proper.",
+      "kind": "word",
+      "aliases": [
+        "it is meet"
+      ]
+    },
+    {
+      "term": "repine",
+      "gloss": "To fret or complain.",
+      "kind": "word"
+    },
+    {
+      "term": "vouchsafe",
+      "gloss": "To kindly grant.",
+      "kind": "word"
+    },
+    {
+      "term": "beneficent",
+      "gloss": "Doing good; generous and helpful.",
+      "kind": "word",
+      "aliases": [
+        "beneficial"
+      ]
+    },
+    {
+      "term": "raiment",
+      "gloss": "Clothing.",
+      "kind": "word"
+    },
+    {
+      "term": "artificer",
+      "gloss": "A skilled maker.",
+      "kind": "word"
+    },
+    {
+      "term": "fain",
+      "gloss": "Gladly, or wishing to.",
+      "kind": "word"
+    },
+    {
+      "term": "intractable",
+      "gloss": "Stubborn and hard to manage.",
+      "kind": "word"
+    },
+    {
+      "term": "malignity",
+      "gloss": "Ill will; the wish to harm.",
+      "kind": "word",
+      "aliases": [
+        "malignant"
+      ]
+    },
+    {
+      "term": "betide",
+      "gloss": "To happen.",
+      "kind": "word"
+    },
+    {
+      "term": "stripling",
+      "gloss": "A youth.",
+      "kind": "word"
+    },
+    {
+      "term": "prate",
+      "gloss": "To chatter foolishly or emptily.",
+      "kind": "word"
+    },
+    {
+      "term": "nerveless",
+      "gloss": "Weak and without force.",
+      "kind": "word"
+    },
+    {
+      "term": "perforce",
+      "gloss": "Of necessity; whether one likes it or not.",
+      "kind": "word"
+    },
+    {
+      "term": "anon",
+      "gloss": "Soon after; at another moment.",
+      "kind": "word"
+    },
+    {
+      "term": "tabernacle",
+      "gloss": "A tent or temporary dwelling; here the body.",
+      "kind": "word"
+    },
+    {
+      "term": "mayhap",
+      "gloss": "Perhaps.",
+      "kind": "word"
+    },
+    {
+      "term": "stripes",
+      "gloss": "Lashes from a whip.",
+      "kind": "word"
+    },
+    {
+      "term": "set store by",
+      "gloss": "To value highly.",
+      "kind": "word",
+      "aliases": [
+        "set much store",
+        "store by it"
+      ]
+    },
+    {
+      "term": "knave",
+      "gloss": "A worthless or dishonorable fellow.",
+      "kind": "word"
+    },
+    {
+      "term": "pique yourself",
+      "gloss": "To pride yourself.",
+      "kind": "word",
+      "aliases": [
+        "pique"
+      ]
+    },
+    {
+      "term": "anechou",
+      "gloss": "A Greek command meaning bear or endure, the first half of a two-word rule of life.",
+      "kind": "word"
+    },
+    {
+      "term": "apechou",
+      "gloss": "A Greek command meaning hold back or abstain, the second half of the rule.",
+      "kind": "word"
+    },
+    {
+      "term": "indite",
+      "gloss": "To compose or write.",
+      "kind": "word"
+    },
+    {
+      "term": "intrepidity",
+      "gloss": "Fearlessness.",
+      "kind": "word"
+    },
+    {
+      "term": "sackcloth",
+      "gloss": "Coarse rough cloth, a sign of poverty.",
+      "kind": "word"
+    },
+    {
+      "term": "whithersoever",
+      "gloss": "To whatever place.",
+      "kind": "word"
+    }
+  ]
+}

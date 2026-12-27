@@ -1,0 +1,2199 @@
+{
+  "workId": "work.plato.apology-crito-phaedo",
+  "glossary": [
+    {
+      "term": "Socrates",
+      "gloss": "The Athenian philosopher condemned to death, who spends his last day arguing that the soul is immortal and then drinks the poison.",
+      "kind": "person"
+    },
+    {
+      "term": "Meletus",
+      "gloss": "The chief of Socrates' three accusers, who brought the written charge against him and is cross-examined at the trial.",
+      "kind": "person"
+    },
+    {
+      "term": "Anytus",
+      "gloss": "The most influential of Socrates' accusers, who speaks for the craftsmen and politicians and argues that Socrates must be put to death.",
+      "kind": "person"
+    },
+    {
+      "term": "Lycon",
+      "gloss": "One of the three accusers of Socrates, who acts on behalf of the orators.",
+      "kind": "person"
+    },
+    {
+      "term": "Plato",
+      "gloss": "The author of these works and a young follower of Socrates. He is present at the trial but, according to Phaedo, was ill on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Crito",
+      "gloss": "A wealthy old friend of Socrates, the same age and from the same district, who offers money for his fine and urges him to escape from prison.",
+      "kind": "person"
+    },
+    {
+      "term": "Critobulus",
+      "gloss": "Crito's son, one of the young companions of Socrates.",
+      "kind": "person"
+    },
+    {
+      "term": "Chaerephon",
+      "gloss": "A devoted and impulsive friend of Socrates who asked the oracle at Delphi whether anyone was wiser than Socrates. He had died before the trial.",
+      "kind": "person"
+    },
+    {
+      "term": "Apollodorus",
+      "gloss": "A devoted and very emotional follower of Socrates, who cannot stop weeping on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Phaedo",
+      "gloss": "A young follower of Socrates who was present on the last day and tells the story to Echecrates.",
+      "kind": "person"
+    },
+    {
+      "term": "Echecrates",
+      "gloss": "The man to whom Phaedo is telling the story of Socrates' last day, who now and then breaks in to react.",
+      "kind": "person"
+    },
+    {
+      "term": "Simmias",
+      "gloss": "A young visitor from Thebes and one of Socrates' two chief questioners. He objects that the soul may be like the tuning of a lyre, which vanishes when the instrument breaks.",
+      "kind": "person"
+    },
+    {
+      "term": "Cebes",
+      "gloss": "A young visitor from Thebes and one of Socrates' two chief questioners. He presses the objection that the soul might outlast many bodies and still perish in the end.",
+      "kind": "person"
+    },
+    {
+      "term": "Xanthippe",
+      "gloss": "The wife of Socrates, who is with him in the prison on his last morning.",
+      "kind": "person"
+    },
+    {
+      "term": "Philolaus",
+      "gloss": "A philosopher of the Pythagorean school who had spent time in Thebes, where Simmias and Cebes heard him.",
+      "kind": "person"
+    },
+    {
+      "term": "Evenus",
+      "gloss": "A poet from Paros who also charged fees to teach virtue. Socrates mentions him at the trial and sends him a message from prison.",
+      "kind": "person"
+    },
+    {
+      "term": "Gorgias of Leontini",
+      "gloss": "A famous traveling teacher of rhetoric from a Greek city in Sicily.",
+      "kind": "person",
+      "aliases": [
+        "Gorgias of Leontium",
+        "Gorgias"
+      ]
+    },
+    {
+      "term": "Prodicus of Ceos",
+      "gloss": "A well-known traveling teacher, or sophist, from the island of Ceos.",
+      "kind": "person",
+      "aliases": [
+        "Prodicus"
+      ]
+    },
+    {
+      "term": "Hippias of Elis",
+      "gloss": "A traveling teacher, or sophist, from Elis, known for claiming wide learning.",
+      "kind": "person",
+      "aliases": [
+        "Hippias"
+      ]
+    },
+    {
+      "term": "Callias",
+      "gloss": "A rich Athenian who had spent more on paid teachers than anyone else, and whom Socrates questions about the education of his sons.",
+      "kind": "person"
+    },
+    {
+      "term": "Hipponicus",
+      "gloss": "The father of Callias, the rich patron of the sophists.",
+      "kind": "person"
+    },
+    {
+      "term": "Anaxagoras",
+      "gloss": "An earlier Greek philosopher who taught that mind orders all things. Socrates was excited by the idea but disappointed that the book never used it to explain why things are for the best.",
+      "kind": "person",
+      "aliases": [
+        "Anaxagoras of Clazomenae"
+      ]
+    },
+    {
+      "term": "Aristophanes",
+      "gloss": "The Athenian comic playwright whose play The Clouds mocked Socrates as a man who studies the sky and teaches clever tricks of argument.",
+      "kind": "person"
+    },
+    {
+      "term": "Euripides",
+      "gloss": "A great Athenian writer of tragedies, mentioned in a translator's note as borrowing ideas from Anaxagoras.",
+      "kind": "person"
+    },
+    {
+      "term": "Aeschines",
+      "gloss": "A devoted companion of Socrates, son of Lysanias, present at the trial and on the last day. He is not the later orator of the same name.",
+      "kind": "person"
+    },
+    {
+      "term": "Lysanias",
+      "gloss": "The father of Aeschines, named as one of those present in court.",
+      "kind": "person",
+      "aliases": [
+        "Lysanias of Sphettus"
+      ]
+    },
+    {
+      "term": "Antiphon",
+      "gloss": "The father of Epigenes, named as one of those present in court.",
+      "kind": "person",
+      "aliases": [
+        "Antiphon of Cephisia",
+        "Antiphon of Cephisus"
+      ]
+    },
+    {
+      "term": "Epigenes",
+      "gloss": "A young companion of Socrates, present at the trial and on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Nicostratus",
+      "gloss": "A man present in court whose brother Theodotus had been a companion of Socrates.",
+      "kind": "person"
+    },
+    {
+      "term": "Theodotus",
+      "gloss": "A companion of Socrates who had died before the trial, brother of Nicostratus.",
+      "kind": "person"
+    },
+    {
+      "term": "Theozotides",
+      "gloss": "The father of Nicostratus and Theodotus.",
+      "kind": "person",
+      "aliases": [
+        "Theosdotides"
+      ]
+    },
+    {
+      "term": "Paralius",
+      "gloss": "A man present in court, son of Demodocus and brother of Theages.",
+      "kind": "person",
+      "aliases": [
+        "Paralus"
+      ]
+    },
+    {
+      "term": "Demodocus",
+      "gloss": "The father of Paralius and Theages.",
+      "kind": "person"
+    },
+    {
+      "term": "Theages",
+      "gloss": "A companion of Socrates whose brother Paralius was in court.",
+      "kind": "person"
+    },
+    {
+      "term": "Adeimantus",
+      "gloss": "A brother of Plato, named among those who could testify whether Socrates had corrupted anyone.",
+      "kind": "person"
+    },
+    {
+      "term": "Ariston",
+      "gloss": "The father of Plato and Adeimantus.",
+      "kind": "person"
+    },
+    {
+      "term": "Aeantodorus",
+      "gloss": "The brother of Apollodorus, named as present at the trial.",
+      "kind": "person"
+    },
+    {
+      "term": "Leon of Salamis",
+      "gloss": "A man the Thirty wanted to execute. Socrates was ordered to help arrest him and simply went home instead.",
+      "kind": "person",
+      "aliases": [
+        "Leon the Salaminian",
+        "Leon"
+      ]
+    },
+    {
+      "term": "Hermogenes",
+      "gloss": "A companion of Socrates present on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Antisthenes",
+      "gloss": "A companion of Socrates present on the last day, later known as a philosopher in his own right.",
+      "kind": "person"
+    },
+    {
+      "term": "Ctesippus",
+      "gloss": "A young companion of Socrates from the district of Paeania, present on the last day.",
+      "kind": "person",
+      "aliases": [
+        "Ctesippus of Paeania"
+      ]
+    },
+    {
+      "term": "Menexenus",
+      "gloss": "A young companion of Socrates present on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Phaedondes",
+      "gloss": "A visitor from outside Athens who was with Socrates on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Euclides",
+      "gloss": "A follower of Socrates from Megara who founded a school of philosophy there. He is not the mathematician Euclid.",
+      "kind": "person",
+      "aliases": [
+        "Euclid"
+      ]
+    },
+    {
+      "term": "Terpsion",
+      "gloss": "A friend of Socrates from Megara, present on the last day.",
+      "kind": "person",
+      "aliases": [
+        "Terpison"
+      ]
+    },
+    {
+      "term": "Aristippus",
+      "gloss": "A companion of Socrates from Cyrene, noted here as absent on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Cleombrotus",
+      "gloss": "A companion of Socrates who was reported to be in Aegina on the last day.",
+      "kind": "person"
+    },
+    {
+      "term": "Aesop",
+      "gloss": "The traditional author of Greek animal fables. In prison Socrates puts some of these tales into verse.",
+      "kind": "person"
+    },
+    {
+      "term": "Homer",
+      "gloss": "The poet of the Iliad and the Odyssey, quoted here as an authority on the soul and on the depths of the earth.",
+      "kind": "person"
+    },
+    {
+      "term": "Hesiod",
+      "gloss": "An early Greek poet who wrote about the gods and about farm life.",
+      "kind": "person"
+    },
+    {
+      "term": "Orpheus",
+      "gloss": "A legendary singer and poet linked with religious teachings about the afterlife.",
+      "kind": "person"
+    },
+    {
+      "term": "Musaeus",
+      "gloss": "A legendary poet and seer, often paired with Orpheus.",
+      "kind": "person"
+    },
+    {
+      "term": "Achilles",
+      "gloss": "The greatest Greek warrior in the Trojan War, who chose to avenge his friend although he knew it would cost him his life.",
+      "kind": "person",
+      "aliases": [
+        "son of Thetis"
+      ]
+    },
+    {
+      "term": "Hector",
+      "gloss": "The chief warrior of Troy, who killed Patroclus and was killed in turn by Achilles.",
+      "kind": "person"
+    },
+    {
+      "term": "Patroclus",
+      "gloss": "The close companion of Achilles, killed by Hector at Troy.",
+      "kind": "person"
+    },
+    {
+      "term": "Palamedes",
+      "gloss": "A Greek hero of the Trojan War who was put to death on a false charge.",
+      "kind": "person"
+    },
+    {
+      "term": "Ajax",
+      "gloss": "A great Greek warrior at Troy who took his own life after the armor of Achilles was awarded to another man.",
+      "kind": "person",
+      "aliases": [
+        "Ajax the son of Telamon"
+      ]
+    },
+    {
+      "term": "Telamon",
+      "gloss": "The father of the hero Ajax.",
+      "kind": "person"
+    },
+    {
+      "term": "Odysseus",
+      "gloss": "The Greek hero of the Trojan War famous for cunning, and the central figure of the Odyssey.",
+      "kind": "person"
+    },
+    {
+      "term": "Sisyphus",
+      "gloss": "A legendary king known for his trickery, punished in the underworld.",
+      "kind": "person"
+    },
+    {
+      "term": "Theseus",
+      "gloss": "The legendary hero of Athens who sailed to Crete and saved the young Athenians sent there to die.",
+      "kind": "person"
+    },
+    {
+      "term": "Minos",
+      "gloss": "A legendary king of Crete who serves as a judge of the dead.",
+      "kind": "person"
+    },
+    {
+      "term": "Rhadamanthus",
+      "gloss": "A brother of Minos, known for justice, who judges the dead.",
+      "kind": "person"
+    },
+    {
+      "term": "Aeacus",
+      "gloss": "A legendary king famous for fairness, who became a judge of the dead.",
+      "kind": "person"
+    },
+    {
+      "term": "Triptolemus",
+      "gloss": "A hero connected with the goddess of grain and with the mysteries, named here among the judges of the dead.",
+      "kind": "person"
+    },
+    {
+      "term": "Great King",
+      "gloss": "The king of Persia, a Greek byword for the richest and most fortunate man alive.",
+      "kind": "person"
+    },
+    {
+      "term": "Apollo",
+      "gloss": "The god of prophecy, music and healing, whose oracle spoke at Delphi and whose festival at Delos delays the execution.",
+      "kind": "god"
+    },
+    {
+      "term": "Zeus",
+      "gloss": "The king of the Greek gods. Speakers swear by him for emphasis.",
+      "kind": "god",
+      "aliases": [
+        "by Zeus"
+      ]
+    },
+    {
+      "term": "Hera",
+      "gloss": "The queen of the Greek gods and wife of Zeus, by whom Socrates swears.",
+      "kind": "god"
+    },
+    {
+      "term": "Thetis",
+      "gloss": "A sea goddess, the mother of Achilles.",
+      "kind": "god"
+    },
+    {
+      "term": "god of Delphi",
+      "gloss": "Apollo, who was believed to speak through the oracle at Delphi.",
+      "kind": "god",
+      "aliases": [
+        "god at Delphi"
+      ]
+    },
+    {
+      "term": "the god",
+      "gloss": "A god, and in this book often the divine power Socrates says he serves. In the story of the oracle it means Apollo.",
+      "kind": "god",
+      "aliases": [
+        "God"
+      ]
+    },
+    {
+      "term": "demigods",
+      "gloss": "Beings of partly divine birth, such as the children of a god and a mortal. The word also covers heroes of legend.",
+      "kind": "god"
+    },
+    {
+      "term": "nymphs",
+      "gloss": "Minor female divinities of springs, woods and mountains.",
+      "kind": "god"
+    },
+    {
+      "term": "Athenians",
+      "gloss": "The citizens of Athens, whose court has sentenced Socrates to death.",
+      "kind": "people",
+      "aliases": [
+        "men of Athens",
+        "Athenian"
+      ]
+    },
+    {
+      "term": "Thirty",
+      "gloss": "The Thirty Tyrants, a small group who ruled Athens by terror for several months after its defeat by Sparta in 404 BC.",
+      "kind": "people",
+      "aliases": [
+        "the Thirty"
+      ]
+    },
+    {
+      "term": "Eleven",
+      "gloss": "The board of Athenian officials in charge of the prison and of carrying out executions.",
+      "kind": "people",
+      "aliases": [
+        "the Eleven",
+        "eleven magistrates"
+      ]
+    },
+    {
+      "term": "sophists",
+      "gloss": "Professional traveling teachers who charged fees to teach skill in speaking and success in public life.",
+      "kind": "people"
+    },
+    {
+      "term": "Thessalian",
+      "gloss": "A person from Thessaly, a region in northern Greece.",
+      "kind": "people"
+    },
+    {
+      "term": "judges",
+      "gloss": "The large panel of ordinary citizens who heard a case and voted on it, acting as both judge and jury.",
+      "kind": "people",
+      "aliases": [
+        "judge"
+      ]
+    },
+    {
+      "term": "Prytanes",
+      "gloss": "The fifty members of one tribe who took turns leading the Council and Assembly.",
+      "kind": "people",
+      "aliases": [
+        "presiding members"
+      ]
+    },
+    {
+      "term": "Athens",
+      "gloss": "The leading city of Greece in culture and learning, where Socrates lived, taught and was tried.",
+      "kind": "place"
+    },
+    {
+      "term": "Delphi",
+      "gloss": "The site in central Greece of the most famous oracle of Apollo.",
+      "kind": "place"
+    },
+    {
+      "term": "Delos",
+      "gloss": "A small Aegean island sacred to Apollo, to which Athens sent a ship each year.",
+      "kind": "place"
+    },
+    {
+      "term": "Hades",
+      "gloss": "The unseen world where the souls of the dead go, also the name of the god who rules it. Socrates connects the name with the idea of the unseen.",
+      "kind": "place",
+      "aliases": [
+        "true Hades"
+      ]
+    },
+    {
+      "term": "Troy",
+      "gloss": "The city in Asia Minor that the Greeks besieged in the Trojan War.",
+      "kind": "place"
+    },
+    {
+      "term": "Sunium",
+      "gloss": "The cape at the southern tip of the land around Athens, where ships were sighted on their way home.",
+      "kind": "place"
+    },
+    {
+      "term": "Phthia",
+      "gloss": "The fertile homeland of Achilles. In Crito's prison the line about reaching it is taken to mean that Socrates will soon die and go home.",
+      "kind": "place"
+    },
+    {
+      "term": "Potidaea",
+      "gloss": "A town in northern Greece where Socrates served as a soldier.",
+      "kind": "place"
+    },
+    {
+      "term": "Amphipolis",
+      "gloss": "A town in northern Greece, the scene of a campaign in which Socrates served.",
+      "kind": "place"
+    },
+    {
+      "term": "Delium",
+      "gloss": "The site of a battle in 424 BC where the Athenians were defeated and Socrates fought.",
+      "kind": "place"
+    },
+    {
+      "term": "Salamis",
+      "gloss": "An island just off the coast near Athens.",
+      "kind": "place"
+    },
+    {
+      "term": "Olympia",
+      "gloss": "The site in southern Greece where the Olympic Games were held.",
+      "kind": "place"
+    },
+    {
+      "term": "Thebes",
+      "gloss": "The chief city of Boeotia, home of Simmias and Cebes and, in legend, of Cadmus and Harmonia.",
+      "kind": "place"
+    },
+    {
+      "term": "Megara",
+      "gloss": "A city near Athens where Socrates could have fled had he chosen to escape.",
+      "kind": "place"
+    },
+    {
+      "term": "Thessaly",
+      "gloss": "A region of northern Greece, described as lawless and disorderly, where Crito has friends who would shelter Socrates.",
+      "kind": "place"
+    },
+    {
+      "term": "Lacedaemon",
+      "gloss": "Another name for Sparta and its territory, often praised for its strict laws.",
+      "kind": "place"
+    },
+    {
+      "term": "Crete",
+      "gloss": "A large Greek island, admired for its old laws and the setting of the story of Theseus.",
+      "kind": "place"
+    },
+    {
+      "term": "Isthmus",
+      "gloss": "The narrow neck of land near Corinth, where the Isthmian Games were held.",
+      "kind": "place"
+    },
+    {
+      "term": "Aegina",
+      "gloss": "An island a short sail from Athens.",
+      "kind": "place"
+    },
+    {
+      "term": "Phlius",
+      "gloss": "A small town in southern Greece, the home of Echecrates.",
+      "kind": "place",
+      "aliases": [
+        "Phliasian"
+      ]
+    },
+    {
+      "term": "Paros",
+      "gloss": "A Greek island in the Aegean, home of Evenus.",
+      "kind": "place",
+      "aliases": [
+        "Parian"
+      ]
+    },
+    {
+      "term": "Ceos",
+      "gloss": "A Greek island near Athens, home of Prodicus.",
+      "kind": "place"
+    },
+    {
+      "term": "Elis",
+      "gloss": "A region of southwestern Greece, home of Hippias.",
+      "kind": "place"
+    },
+    {
+      "term": "Clazomenae",
+      "gloss": "A Greek city on the coast of Asia Minor, home of Anaxagoras.",
+      "kind": "place",
+      "aliases": [
+        "Clazomenian"
+      ]
+    },
+    {
+      "term": "Sphettus",
+      "gloss": "One of the local districts of Athenian territory.",
+      "kind": "place"
+    },
+    {
+      "term": "Paeania",
+      "gloss": "One of the local districts of Athenian territory.",
+      "kind": "place"
+    },
+    {
+      "term": "Boeotian",
+      "gloss": "The dialect of Boeotia, the region around Thebes.",
+      "kind": "place"
+    },
+    {
+      "term": "philosophy",
+      "gloss": "Literally love of wisdom. For Socrates it is a way of life spent questioning oneself and others, and in the Phaedo it is training for death.",
+      "kind": "concept",
+      "aliases": [
+        "philosopher",
+        "philosophers"
+      ]
+    },
+    {
+      "term": "unexamined life",
+      "gloss": "A life lived without questioning what is good and true, which Socrates says is not worth living for a human being.",
+      "kind": "concept",
+      "aliases": [
+        "unexamined"
+      ]
+    },
+    {
+      "term": "human wisdom",
+      "gloss": "The limited wisdom Socrates claims, which consists mainly in not thinking he knows what he does not know.",
+      "kind": "concept"
+    },
+    {
+      "term": "oracle",
+      "gloss": "A message from a god, or the place and priestess that deliver it. In the older translation it can also mean the inner sign that warns Socrates.",
+      "kind": "concept",
+      "aliases": [
+        "oracles"
+      ]
+    },
+    {
+      "term": "divine sign",
+      "gloss": "The inner voice or signal Socrates says has come to him since childhood, which only warns him against actions and never urges him on.",
+      "kind": "concept",
+      "aliases": [
+        "familiar sign",
+        "customary sign",
+        "divine faculty",
+        "internal oracle",
+        "a divine thing",
+        "sign"
+      ]
+    },
+    {
+      "term": "impiety",
+      "gloss": "The crime of failing to show proper respect for the gods, one of the charges against Socrates.",
+      "kind": "concept"
+    },
+    {
+      "term": "corrupting the young",
+      "gloss": "The charge that Socrates led young people astray by his teaching and example.",
+      "kind": "concept",
+      "aliases": [
+        "corrupting the youth",
+        "corrupts the young",
+        "corrupts the youth",
+        "corrupt the young",
+        "corrupt the youth",
+        "corrupt",
+        "corrupts",
+        "corrupting",
+        "corrupter"
+      ]
+    },
+    {
+      "term": "new divine things",
+      "gloss": "The unfamiliar divine beings or powers that Socrates is accused of bringing in instead of the city's gods.",
+      "kind": "concept",
+      "aliases": [
+        "new divinities",
+        "divinities"
+      ]
+    },
+    {
+      "term": "weaker argument the stronger",
+      "gloss": "The trick of making a bad case look like the better one, a common complaint against clever teachers.",
+      "kind": "concept",
+      "aliases": [
+        "worse appear the better cause"
+      ]
+    },
+    {
+      "term": "soul",
+      "gloss": "The part of a person that thinks and gives the body life, and whose survival after death is the subject of the whole conversation.",
+      "kind": "concept",
+      "aliases": [
+        "souls"
+      ]
+    },
+    {
+      "term": "virtue",
+      "gloss": "Goodness or excellence of character, including justice, courage, self-control and wisdom.",
+      "kind": "concept"
+    },
+    {
+      "term": "Laws",
+      "gloss": "The laws of Athens, imagined in the Crito as persons who speak to Socrates and argue that he must not escape.",
+      "kind": "concept",
+      "aliases": [
+        "the Laws"
+      ]
+    },
+    {
+      "term": "the many",
+      "gloss": "Ordinary majority opinion, which Socrates says should carry less weight than the judgment of one who truly understands.",
+      "kind": "concept",
+      "aliases": [
+        "multitude"
+      ]
+    },
+    {
+      "term": "the just itself",
+      "gloss": "Justice as such, a reality grasped by thought and not by the senses. It points to what are often called Plato's Forms.",
+      "kind": "concept",
+      "aliases": [
+        "absolute justice"
+      ]
+    },
+    {
+      "term": "the being",
+      "gloss": "What a thing really and essentially is, as distinct from how it appears to the senses.",
+      "kind": "concept",
+      "aliases": [
+        "essence",
+        "true being",
+        "true existence",
+        "what is"
+      ]
+    },
+    {
+      "term": "purification",
+      "gloss": "The cleansing of the soul by keeping it as free as possible from the body's pleasures and confusions, mainly through philosophy.",
+      "kind": "concept",
+      "aliases": [
+        "purified",
+        "purifying rite",
+        "purgation"
+      ]
+    },
+    {
+      "term": "practicing dying",
+      "gloss": "The idea that philosophy prepares for death by training the soul to live apart from bodily concerns.",
+      "kind": "concept",
+      "aliases": [
+        "dying and being dead"
+      ]
+    },
+    {
+      "term": "mysteries",
+      "gloss": "Secret religious rites that promised initiates a better fate after death.",
+      "kind": "concept",
+      "aliases": [
+        "secret teachings",
+        "mystery"
+      ]
+    },
+    {
+      "term": "self-command",
+      "gloss": "Mastery over one's desires and pleasures.",
+      "kind": "concept",
+      "aliases": [
+        "self-commanded"
+      ]
+    },
+    {
+      "term": "Prytaneum",
+      "gloss": "The town hall of Athens, where honored citizens such as Olympic victors were given free meals at public expense.",
+      "kind": "thing"
+    },
+    {
+      "term": "mina",
+      "gloss": "A large unit of money equal to a hundred drachmas.",
+      "kind": "thing",
+      "aliases": [
+        "minas",
+        "minæ"
+      ]
+    },
+    {
+      "term": "drachma",
+      "gloss": "A silver coin, roughly a day's pay for a skilled worker in this period.",
+      "kind": "thing",
+      "aliases": [
+        "drachmas",
+        "drachmae"
+      ]
+    },
+    {
+      "term": "poison",
+      "gloss": "The drink made from hemlock, a poisonous plant, which Athens used for executions. It brings a numbness that creeps upward from the legs.",
+      "kind": "thing"
+    },
+    {
+      "term": "Council",
+      "gloss": "The body of five hundred citizens that prepared business for the Assembly and ran daily affairs.",
+      "kind": "thing",
+      "aliases": [
+        "senators",
+        "senator"
+      ]
+    },
+    {
+      "term": "Assembly",
+      "gloss": "The meeting of all adult male citizens that made the major decisions of Athens.",
+      "kind": "thing"
+    },
+    {
+      "term": "Antiochis",
+      "gloss": "One of the ten tribes into which Athenian citizens were divided, and the one Socrates belonged to.",
+      "kind": "thing"
+    },
+    {
+      "term": "deme",
+      "gloss": "A local district of Athenian territory, which served as a citizen's home unit.",
+      "kind": "thing"
+    },
+    {
+      "term": "Rotunda",
+      "gloss": "The round building where the presiding officials met and ate, used by the Thirty as their headquarters.",
+      "kind": "thing"
+    },
+    {
+      "term": "sea battle",
+      "gloss": "The battle of Arginusae in 406 BC, after which the Athenian generals were condemned for failing to rescue the shipwrecked men.",
+      "kind": "thing",
+      "aliases": [
+        "Arginusae"
+      ]
+    },
+    {
+      "term": "agora",
+      "gloss": "The marketplace and public square of Athens, the center of daily life.",
+      "kind": "thing",
+      "aliases": [
+        "marketplace"
+      ]
+    },
+    {
+      "term": "orchestra",
+      "gloss": "Apparently a spot in Athens where books could be bought. It is sometimes taken to mean part of the theater, as the older translation does.",
+      "kind": "thing"
+    },
+    {
+      "term": "sworn statement",
+      "gloss": "The formal written charge that an accuser confirmed by oath before a trial.",
+      "kind": "thing",
+      "aliases": [
+        "affidavit",
+        "indictment"
+      ]
+    },
+    {
+      "term": "dithyrambs",
+      "gloss": "Lively choral hymns, originally sung in honor of the god Dionysus.",
+      "kind": "thing",
+      "aliases": [
+        "dithyrambic"
+      ]
+    },
+    {
+      "term": "sacred ship",
+      "gloss": "The sacred ship Athens sent each year to honor Apollo. No execution could take place until it returned.",
+      "kind": "thing",
+      "aliases": [
+        "mission to Delos"
+      ]
+    },
+    {
+      "term": "wand",
+      "gloss": "The thyrsus, a stalk tipped with a pine cone, carried by worshippers of Dionysus.",
+      "kind": "thing",
+      "aliases": [
+        "thyrsus-bearers"
+      ]
+    },
+    {
+      "term": "Bacchants",
+      "gloss": "Worshippers of Dionysus who were truly caught up by the god. The saying contrasts them with those who only carry the wand.",
+      "kind": "thing",
+      "aliases": [
+        "mystics"
+      ]
+    },
+    {
+      "term": "Corybantic",
+      "gloss": "Relating to the Corybants, whose wild worship with flutes and dancing left people hearing the music in their heads.",
+      "kind": "thing"
+    },
+    {
+      "term": "gymnastic",
+      "gloss": "Physical training, one of the two main parts of a Greek boy's education.",
+      "kind": "thing",
+      "aliases": [
+        "gymnastics",
+        "physical training"
+      ]
+    },
+    {
+      "term": "music",
+      "gloss": "In Greek use, all the arts inspired by the Muses, including poetry. Socrates wonders whether philosophy is the highest form of it.",
+      "kind": "concept"
+    },
+    {
+      "term": "gadfly",
+      "gloss": "A biting fly that torments horses and cattle. Socrates compares himself to one that keeps the city awake.",
+      "kind": "thing"
+    },
+    {
+      "term": "impressible",
+      "gloss": "Easily influenced.",
+      "kind": "word"
+    },
+    {
+      "term": "by default",
+      "gloss": "Decided against one side because no one appeared to answer.",
+      "kind": "word",
+      "aliases": [
+        "went by default",
+        "default"
+      ]
+    },
+    {
+      "term": "extravagant",
+      "gloss": "Going beyond what is reasonable or believable.",
+      "kind": "word"
+    },
+    {
+      "term": "impetuous",
+      "gloss": "Acting quickly and eagerly without stopping to think.",
+      "kind": "word"
+    },
+    {
+      "term": "Pythian",
+      "gloss": "Belonging to Delphi, whose old name was Pytho. The Pythian priestess voiced the answers of Apollo.",
+      "kind": "word",
+      "aliases": [
+        "Pythian priestess",
+        "Pythian prophetess"
+      ]
+    },
+    {
+      "term": "seers",
+      "gloss": "People believed to see hidden or future things.",
+      "kind": "word",
+      "aliases": [
+        "diviners",
+        "soothsayers"
+      ]
+    },
+    {
+      "term": "inquisition",
+      "gloss": "A searching examination or questioning, without the later religious sense.",
+      "kind": "word"
+    },
+    {
+      "term": "calumnies",
+      "gloss": "False statements made to damage someone's reputation.",
+      "kind": "word",
+      "aliases": [
+        "calumny"
+      ]
+    },
+    {
+      "term": "inveterate",
+      "gloss": "Long established and hard to remove.",
+      "kind": "word"
+    },
+    {
+      "term": "dissembled",
+      "gloss": "Hid the truth behind a false appearance.",
+      "kind": "word"
+    },
+    {
+      "term": "cognizance",
+      "gloss": "Legal notice or authority to deal with a matter.",
+      "kind": "word"
+    },
+    {
+      "term": "forsooth",
+      "gloss": "An old word meaning truly or indeed, here said with sarcasm.",
+      "kind": "word"
+    },
+    {
+      "term": "wantonness",
+      "gloss": "Reckless disregard, done without any good reason.",
+      "kind": "word"
+    },
+    {
+      "term": "facetious",
+      "gloss": "Joking, often about something serious.",
+      "kind": "word"
+    },
+    {
+      "term": "forthwith",
+      "gloss": "At once.",
+      "kind": "word"
+    },
+    {
+      "term": "beaked ships",
+      "gloss": "Homer's phrase for warships with curved, pointed ends.",
+      "kind": "word",
+      "aliases": [
+        "curved ships",
+        "beaked"
+      ]
+    },
+    {
+      "term": "arraigned",
+      "gloss": "Brought before a court to answer a charge.",
+      "kind": "word"
+    },
+    {
+      "term": "impeach",
+      "gloss": "To bring a formal accusation against an official.",
+      "kind": "word"
+    },
+    {
+      "term": "doleful",
+      "gloss": "Mournful and pitiful.",
+      "kind": "word"
+    },
+    {
+      "term": "fain",
+      "gloss": "Gladly or willingly.",
+      "kind": "word"
+    },
+    {
+      "term": "sureties",
+      "gloss": "People who guarantee that a debt will be paid and will pay it if the debtor cannot.",
+      "kind": "word"
+    },
+    {
+      "term": "Wherefore",
+      "gloss": "For which reason, or therefore.",
+      "kind": "word"
+    },
+    {
+      "term": "repining",
+      "gloss": "Fretting or complaining unhappily.",
+      "kind": "word",
+      "aliases": [
+        "repine",
+        "repined"
+      ]
+    },
+    {
+      "term": "raiment",
+      "gloss": "Clothing.",
+      "kind": "word"
+    },
+    {
+      "term": "comely",
+      "gloss": "Good looking.",
+      "kind": "word"
+    },
+    {
+      "term": "exorbitant",
+      "gloss": "Far too high in price.",
+      "kind": "word"
+    },
+    {
+      "term": "scruple",
+      "gloss": "A doubt or uneasiness of conscience.",
+      "kind": "word"
+    },
+    {
+      "term": "repudiate",
+      "gloss": "To reject or disown.",
+      "kind": "word"
+    },
+    {
+      "term": "hobgoblin",
+      "gloss": "A frightening imaginary creature, a bogey used to scare children.",
+      "kind": "word",
+      "aliases": [
+        "bogeymen"
+      ]
+    },
+    {
+      "term": "premisses",
+      "gloss": "Statements taken as the starting points of an argument.",
+      "kind": "word",
+      "aliases": [
+        "premiss"
+      ]
+    },
+    {
+      "term": "play truant",
+      "gloss": "To run off without permission.",
+      "kind": "word",
+      "aliases": [
+        "truant"
+      ]
+    },
+    {
+      "term": "revile",
+      "gloss": "To insult or speak of with contempt.",
+      "kind": "word",
+      "aliases": [
+        "reviled",
+        "abusing"
+      ]
+    },
+    {
+      "term": "stripes",
+      "gloss": "Lashes or blows from a whip.",
+      "kind": "word"
+    },
+    {
+      "term": "subverter",
+      "gloss": "One who undermines or overthrows something.",
+      "kind": "word"
+    },
+    {
+      "term": "wreathed",
+      "gloss": "Decorated with a garland, as a sacred sign.",
+      "kind": "word",
+      "aliases": [
+        "wreathes",
+        "crowned",
+        "crowns"
+      ]
+    },
+    {
+      "term": "slough",
+      "gloss": "A swamp or deep patch of mud.",
+      "kind": "word",
+      "aliases": [
+        "mire"
+      ]
+    },
+    {
+      "term": "votary",
+      "gloss": "A devoted follower.",
+      "kind": "word"
+    },
+    {
+      "term": "Aeschylus",
+      "gloss": "An Athenian writer of tragedies, whose lost play Telephus spoke of the road to the world of the dead.",
+      "kind": "person"
+    },
+    {
+      "term": "Telephus",
+      "gloss": "A mythic hero and the title of a lost play by Aeschylus, in which the way to the world of the dead is called a single simple path.",
+      "kind": "person"
+    },
+    {
+      "term": "Milton",
+      "gloss": "The seventeenth-century English poet, whose lines about souls haunting graves are quoted in a note added by the translator.",
+      "kind": "person"
+    },
+    {
+      "term": "Comus",
+      "gloss": "A masque, or staged poem, by John Milton, quoted here in a translator's note.",
+      "kind": "word"
+    },
+    {
+      "term": "Meno",
+      "gloss": "Another dialogue by Plato, in which a boy is led by questions and diagrams to work out a point of geometry.",
+      "kind": "word"
+    },
+    {
+      "term": "Republic",
+      "gloss": "Plato's long dialogue on justice, which the translator's notes point to for comparison.",
+      "kind": "word"
+    },
+    {
+      "term": "Glaucus",
+      "gloss": "A figure proverbial for great skill. Saying a task needs or does not need the art of Glaucus was a way of saying how hard it was.",
+      "kind": "person",
+      "aliases": [
+        "art of Glaucus",
+        "skill of Glaucus"
+      ]
+    },
+    {
+      "term": "Penelope",
+      "gloss": "The wife of Odysseus, who put off her suitors by weaving by day and unraveling the work at night. Socrates pictures a soul that does the reverse of freeing itself.",
+      "kind": "person",
+      "aliases": [
+        "Penelope's web"
+      ]
+    },
+    {
+      "term": "Odyssey",
+      "gloss": "Homer's epic poem about the long journey home of Odysseus.",
+      "kind": "word",
+      "aliases": [
+        "Odyssee"
+      ]
+    },
+    {
+      "term": "Endymion",
+      "gloss": "A young man in myth who was put into an endless sleep. If nothing ever woke, his sleep would be nothing remarkable.",
+      "kind": "person"
+    },
+    {
+      "term": "Heracles",
+      "gloss": "The greatest of the Greek heroes, famous for his strength. A proverb held that even he could not fight two at once.",
+      "kind": "person"
+    },
+    {
+      "term": "Iolaus",
+      "gloss": "The nephew and helper of Heracles, who came to his aid in hard fights.",
+      "kind": "person"
+    },
+    {
+      "term": "Harmonia",
+      "gloss": "In legend, the wife of Cadmus, founder of Thebes. Socrates jokingly uses her name, which also means harmony, for Simmias' argument.",
+      "kind": "person",
+      "aliases": [
+        "Harmonia of Thebes"
+      ]
+    },
+    {
+      "term": "Cadmus",
+      "gloss": "The legendary founder of Thebes and husband of Harmonia. Socrates jokingly gives his name to Cebes' argument, the next one to be answered.",
+      "kind": "person"
+    },
+    {
+      "term": "Atlas",
+      "gloss": "The Titan of myth who holds up the sky. Socrates uses the name for whatever physical support people imagine holds the world together.",
+      "kind": "god"
+    },
+    {
+      "term": "Asclepius",
+      "gloss": "The god of healing. People offered him a rooster in thanks for a cure, and Socrates' last words ask that one be paid.",
+      "kind": "god"
+    },
+    {
+      "term": "world below",
+      "gloss": "The realm of the dead, imagined as lying beneath the earth.",
+      "kind": "place",
+      "aliases": [
+        "other world"
+      ]
+    },
+    {
+      "term": "Tartarus",
+      "gloss": "The deepest chasm in the earth, into which all the underworld rivers flow. The worst wrongdoers are thrown there for good.",
+      "kind": "place"
+    },
+    {
+      "term": "Oceanus",
+      "gloss": "The great river that flows in a circle around the outside of the earth.",
+      "kind": "place"
+    },
+    {
+      "term": "Acheron",
+      "gloss": "A river of the underworld that runs to the Acherusian lake, where those who lived middling lives are purified.",
+      "kind": "place"
+    },
+    {
+      "term": "Acherusian lake",
+      "gloss": "A lake under the earth where most souls of the dead gather and wait before being sent back to be born again.",
+      "kind": "place",
+      "aliases": [
+        "Acherusian"
+      ]
+    },
+    {
+      "term": "Pyriphlegethon",
+      "gloss": "The underworld river of fire, which throws up lava at places on the earth's surface.",
+      "kind": "place"
+    },
+    {
+      "term": "Styx",
+      "gloss": "The underworld lake formed by the fourth river, whose waters take on terrible powers.",
+      "kind": "place",
+      "aliases": [
+        "Lake Styx"
+      ]
+    },
+    {
+      "term": "Stygian",
+      "gloss": "Belonging to the Styx, the dark underworld river and its wild, deep-blue region.",
+      "kind": "place",
+      "aliases": [
+        "Stygian river",
+        "Stygian region"
+      ]
+    },
+    {
+      "term": "Cocytus",
+      "gloss": "The fourth of the great underworld rivers, which carries killers out of Tartarus toward the Acherusian lake.",
+      "kind": "place"
+    },
+    {
+      "term": "Euripus",
+      "gloss": "A narrow strait between Euboea and mainland Greece, known for currents that keep reversing direction.",
+      "kind": "place"
+    },
+    {
+      "term": "Phasis",
+      "gloss": "A river at the eastern end of the Black Sea, which the Greeks treated as the far eastern edge of their world.",
+      "kind": "place",
+      "aliases": [
+        "river Phasis"
+      ]
+    },
+    {
+      "term": "Pillars of Heracles",
+      "gloss": "The headlands at the Strait of Gibraltar, which the Greeks treated as the western edge of their world.",
+      "kind": "place"
+    },
+    {
+      "term": "Boeotia",
+      "gloss": "The region of Greece north of Athens whose chief city was Thebes, another place Socrates might have fled.",
+      "kind": "place"
+    },
+    {
+      "term": "Boeotians",
+      "gloss": "The people of Boeotia, the region north of Athens, among whom Socrates could have taken refuge.",
+      "kind": "people"
+    },
+    {
+      "term": "Theban",
+      "gloss": "A person or thing from Thebes, the city Simmias and Cebes come from.",
+      "kind": "people"
+    },
+    {
+      "term": "Argives",
+      "gloss": "The people of Argos, who in an old story swore not to wear their hair long until they had won back what they lost in war.",
+      "kind": "people"
+    },
+    {
+      "term": "Hellas",
+      "gloss": "The Greeks' own name for Greece and the Greek world.",
+      "kind": "place"
+    },
+    {
+      "term": "Sicily",
+      "gloss": "The large island off southern Italy, known for Mount Etna and its flows of mud and lava.",
+      "kind": "place"
+    },
+    {
+      "term": "Egypt",
+      "gloss": "The land on the Nile, mentioned for its practice of embalming the dead.",
+      "kind": "place"
+    },
+    {
+      "term": "Comic poets",
+      "gloss": "Writers of comedy, some of whom mocked Socrates on stage as an idle talker.",
+      "kind": "people",
+      "aliases": [
+        "comic poet"
+      ]
+    },
+    {
+      "term": "Eristics",
+      "gloss": "People who argue to win or to trap an opponent rather than to find the truth.",
+      "kind": "people",
+      "aliases": [
+        "disputers",
+        "arguments for contradiction"
+      ]
+    },
+    {
+      "term": "initiated",
+      "gloss": "Those admitted into secret religious rites, who were said to be promised a happy life with the gods after death.",
+      "kind": "people"
+    },
+    {
+      "term": "recollection",
+      "gloss": "The idea that learning is remembering. The soul knew the true realities before birth, forgot them, and is reminded of them by what the senses show.",
+      "kind": "concept",
+      "aliases": [
+        "recollect",
+        "recollecting",
+        "recollects",
+        "reminded"
+      ]
+    },
+    {
+      "term": "opposites",
+      "gloss": "Paired contraries such as large and small or life and death. Socrates first argues that things come to be from their opposites, and later that an opposite itself can never turn into its opposite.",
+      "kind": "concept",
+      "aliases": [
+        "opposite"
+      ]
+    },
+    {
+      "term": "intermediate processes",
+      "gloss": "The changes that lead from one opposite to the other, such as growing and shrinking, or falling asleep and waking up.",
+      "kind": "concept"
+    },
+    {
+      "term": "generation",
+      "gloss": "Coming into being. Socrates asks how things and living creatures come to exist and pass away.",
+      "kind": "concept",
+      "aliases": [
+        "coming to be",
+        "comings to be"
+      ]
+    },
+    {
+      "term": "corruption",
+      "gloss": "In discussions of nature, decay or passing out of existence, the reverse of coming into being.",
+      "kind": "concept"
+    },
+    {
+      "term": "absolute essence",
+      "gloss": "What a thing truly is in itself, such as equality itself, unchanging and grasped only by the mind.",
+      "kind": "concept",
+      "aliases": [
+        "essences",
+        "reality itself"
+      ]
+    },
+    {
+      "term": "absolute equality",
+      "gloss": "Equality itself, perfect and unchanging, which equal sticks and stones only fall short of. We judge them by it, so we must have known it already.",
+      "kind": "concept",
+      "aliases": [
+        "the equal itself"
+      ]
+    },
+    {
+      "term": "absolute beauty",
+      "gloss": "Beauty itself, the one unchanging reality that makes all beautiful things beautiful.",
+      "kind": "concept",
+      "aliases": [
+        "beautiful itself",
+        "the beautiful itself"
+      ]
+    },
+    {
+      "term": "form",
+      "gloss": "One of the unchanging realities, such as beauty, equality or largeness, that exist on their own and give ordinary things their character. Elsewhere the word can simply mean shape.",
+      "kind": "concept",
+      "aliases": [
+        "forms",
+        "idea",
+        "ideas"
+      ]
+    },
+    {
+      "term": "participation",
+      "gloss": "The way an ordinary thing gets its character by sharing in a Form, as a beautiful thing is beautiful by sharing in beauty itself.",
+      "kind": "concept",
+      "aliases": [
+        "partakes",
+        "participate",
+        "shares in",
+        "share in"
+      ]
+    },
+    {
+      "term": "second best mode",
+      "gloss": "Socrates' fallback method after failing to find how all things are arranged for the best: test things through reasoning, starting from the strongest assumption.",
+      "kind": "concept",
+      "aliases": [
+        "second voyage"
+      ]
+    },
+    {
+      "term": "hypothesis",
+      "gloss": "A starting assumption taken as true for the sake of argument, which is then tested by what follows from it and, if needed, backed by a higher one.",
+      "kind": "concept"
+    },
+    {
+      "term": "principle",
+      "gloss": "A starting point or general rule that an argument rests on. In the last proof it also means whatever brings a quality with it, as the odd does to three.",
+      "kind": "concept",
+      "aliases": [
+        "first principles"
+      ]
+    },
+    {
+      "term": "dialectical process",
+      "gloss": "Inquiry by question and answer, aimed at what each thing really is.",
+      "kind": "concept",
+      "aliases": [
+        "dialectics"
+      ]
+    },
+    {
+      "term": "sensible things",
+      "gloss": "Things perceived by the senses, as opposed to those grasped only by the mind.",
+      "kind": "concept",
+      "aliases": [
+        "material things"
+      ]
+    },
+    {
+      "term": "intelligible",
+      "gloss": "Able to be grasped by the mind alone, not by the eyes or the other senses.",
+      "kind": "concept"
+    },
+    {
+      "term": "harmony",
+      "gloss": "The tuning of an instrument's strings. Simmias suggests the soul may be a tuning of the body's parts, which would perish when the body is damaged.",
+      "kind": "concept",
+      "aliases": [
+        "attunement",
+        "harmonized",
+        "tuned"
+      ]
+    },
+    {
+      "term": "weaver",
+      "gloss": "Cebes' picture for his objection: a weaver outlasts many cloaks but dies before the last one, so a soul might outlast many bodies and still perish.",
+      "kind": "concept",
+      "aliases": [
+        "old weaver"
+      ]
+    },
+    {
+      "term": "misologists",
+      "gloss": "People who come to hate argument itself after trusting bad arguments that later failed them.",
+      "kind": "concept",
+      "aliases": [
+        "haters of ideas",
+        "haters of argument",
+        "Hatred of argument"
+      ]
+    },
+    {
+      "term": "misanthropists",
+      "gloss": "People who hate or distrust humankind.",
+      "kind": "word",
+      "aliases": [
+        "haters of men"
+      ]
+    },
+    {
+      "term": "Misanthropy",
+      "gloss": "Hatred or distrust of people in general.",
+      "kind": "word",
+      "aliases": [
+        "Hatred of people"
+      ]
+    },
+    {
+      "term": "immortal",
+      "gloss": "Not able to die. Socrates argues that the soul brings life with it and so can never admit death.",
+      "kind": "concept",
+      "aliases": [
+        "immortality"
+      ]
+    },
+    {
+      "term": "imperishable",
+      "gloss": "Not able to be destroyed. The last step of the proof is that what is deathless also cannot perish.",
+      "kind": "concept",
+      "aliases": [
+        "indestructible",
+        "imperishableness"
+      ]
+    },
+    {
+      "term": "indissoluble",
+      "gloss": "Not able to be broken up or taken apart.",
+      "kind": "word"
+    },
+    {
+      "term": "dissoluble",
+      "gloss": "Able to be broken up into parts.",
+      "kind": "word"
+    },
+    {
+      "term": "uncompounded",
+      "gloss": "Not put together out of parts, and so not able to come apart.",
+      "kind": "word"
+    },
+    {
+      "term": "composite",
+      "gloss": "Made up of parts put together, and so able to come apart.",
+      "kind": "word",
+      "aliases": [
+        "compound",
+        "compounded"
+      ]
+    },
+    {
+      "term": "dispersion",
+      "gloss": "Scattering in all directions, the fate people fear for the soul at death.",
+      "kind": "word",
+      "aliases": [
+        "dispersed"
+      ]
+    },
+    {
+      "term": "practice of dying",
+      "gloss": "Socrates' description of philosophy: a lifelong training in separating the soul from the body, which is what death does.",
+      "kind": "concept",
+      "aliases": [
+        "practice of death",
+        "practicing to die"
+      ]
+    },
+    {
+      "term": "earthy",
+      "gloss": "Heavy and bodily, weighed down with physical matter.",
+      "kind": "word"
+    },
+    {
+      "term": "corporeal",
+      "gloss": "Bodily or physical.",
+      "kind": "word",
+      "aliases": [
+        "bodily"
+      ]
+    },
+    {
+      "term": "incorporeal",
+      "gloss": "Without a body or physical matter.",
+      "kind": "word",
+      "aliases": [
+        "bodiless"
+      ]
+    },
+    {
+      "term": "multiform",
+      "gloss": "Having many shapes or kinds.",
+      "kind": "word"
+    },
+    {
+      "term": "uniform",
+      "gloss": "Of a single form, the same all through, with no parts that differ.",
+      "kind": "word",
+      "aliases": [
+        "of one form"
+      ]
+    },
+    {
+      "term": "akin",
+      "gloss": "Related to or of the same family as something.",
+      "kind": "word",
+      "aliases": [
+        "kindred"
+      ]
+    },
+    {
+      "term": "temperance",
+      "gloss": "Self-control, especially over bodily appetites.",
+      "kind": "word",
+      "aliases": [
+        "temperate"
+      ]
+    },
+    {
+      "term": "votaries",
+      "gloss": "Devoted followers.",
+      "kind": "word"
+    },
+    {
+      "term": "propensities",
+      "gloss": "Natural leanings or tendencies.",
+      "kind": "word"
+    },
+    {
+      "term": "kites",
+      "gloss": "Birds of prey related to hawks.",
+      "kind": "thing"
+    },
+    {
+      "term": "sepulchres",
+      "gloss": "Tombs or burial places.",
+      "kind": "word"
+    },
+    {
+      "term": "apparitions",
+      "gloss": "Ghostly shapes or appearances.",
+      "kind": "word"
+    },
+    {
+      "term": "charmer",
+      "gloss": "Someone who sings or speaks spells to soothe. Socrates means someone who can talk away the fear of death.",
+      "kind": "word"
+    },
+    {
+      "term": "charm",
+      "gloss": "A spell that is sung or chanted to soothe or protect. Socrates means soothing words repeated until the fear goes.",
+      "kind": "word",
+      "aliases": [
+        "spell"
+      ]
+    },
+    {
+      "term": "lyre",
+      "gloss": "A small stringed instrument of ancient Greece, played by plucking.",
+      "kind": "thing"
+    },
+    {
+      "term": "hoopoe",
+      "gloss": "A crested bird with a distinctive call, linked in myth with grief.",
+      "kind": "thing"
+    },
+    {
+      "term": "nightingale",
+      "gloss": "A small bird famous for its song, which myth treated as a lament.",
+      "kind": "thing"
+    },
+    {
+      "term": "swans",
+      "gloss": "Birds sacred to Apollo, which were said to sing most beautifully just before dying. Socrates takes the song as joy, not grief.",
+      "kind": "thing"
+    },
+    {
+      "term": "lay of sorrow",
+      "gloss": "A sad song or lament.",
+      "kind": "word"
+    },
+    {
+      "term": "importunity",
+      "gloss": "Pestering someone by asking at a bad time or too insistently.",
+      "kind": "word"
+    },
+    {
+      "term": "irrefragable",
+      "gloss": "Impossible to disprove.",
+      "kind": "word",
+      "aliases": [
+        "hardest to refute"
+      ]
+    },
+    {
+      "term": "assented",
+      "gloss": "Agreed.",
+      "kind": "word",
+      "aliases": [
+        "assent",
+        "assenting"
+      ]
+    },
+    {
+      "term": "admixture",
+      "gloss": "A mixture or blending.",
+      "kind": "word",
+      "aliases": [
+        "blending"
+      ]
+    },
+    {
+      "term": "deliquesces",
+      "gloss": "Melts away or wastes into a fluid state.",
+      "kind": "word"
+    },
+    {
+      "term": "knavish",
+      "gloss": "Dishonest and deceitful.",
+      "kind": "word"
+    },
+    {
+      "term": "partisan",
+      "gloss": "Someone who argues only to win for a side, without caring what is true.",
+      "kind": "word",
+      "aliases": [
+        "lover of victory"
+      ]
+    },
+    {
+      "term": "vulgar",
+      "gloss": "The common, uneducated run of people.",
+      "kind": "word"
+    },
+    {
+      "term": "to wit",
+      "gloss": "That is to say; namely.",
+      "kind": "word"
+    },
+    {
+      "term": "wit",
+      "gloss": "Good sense or cleverness.",
+      "kind": "word"
+    },
+    {
+      "term": "propitiating",
+      "gloss": "Calming someone's anger or winning their goodwill.",
+      "kind": "word",
+      "aliases": [
+        "appeased",
+        "appease"
+      ]
+    },
+    {
+      "term": "evil eye",
+      "gloss": "The belief that envy or boasting could draw a harmful glance that spoils one's luck.",
+      "kind": "concept"
+    },
+    {
+      "term": "mettle",
+      "gloss": "Quality or strength, shown when put to the test.",
+      "kind": "word"
+    },
+    {
+      "term": "prodigious",
+      "gloss": "Enormous.",
+      "kind": "word",
+      "aliases": [
+        "astonishing"
+      ]
+    },
+    {
+      "term": "aggregation",
+      "gloss": "A gathering together into one mass.",
+      "kind": "word"
+    },
+    {
+      "term": "juxtaposition",
+      "gloss": "Placing two things side by side.",
+      "kind": "word"
+    },
+    {
+      "term": "cubits",
+      "gloss": "An ancient unit of length, about the distance from the elbow to the fingertips.",
+      "kind": "thing",
+      "aliases": [
+        "cubit",
+        "two-cubit",
+        "one-cubit"
+      ]
+    },
+    {
+      "term": "ether",
+      "gloss": "The pure bright upper air, imagined as lying above the ordinary air we breathe.",
+      "kind": "thing",
+      "aliases": [
+        "ethers"
+      ]
+    },
+    {
+      "term": "vortex",
+      "gloss": "A whirl. Some early thinkers held that a great whirling motion kept the earth in place.",
+      "kind": "thing",
+      "aliases": [
+        "whirl"
+      ]
+    },
+    {
+      "term": "kneading trough",
+      "gloss": "A broad, shallow vessel for working dough. Some early thinkers pictured the earth as that shape, resting on air.",
+      "kind": "thing",
+      "aliases": [
+        "broad trough",
+        "trough"
+      ]
+    },
+    {
+      "term": "by the dog",
+      "gloss": "A mild oath that Socrates often uses, swearing by a dog instead of naming a god.",
+      "kind": "word"
+    },
+    {
+      "term": "playing truant",
+      "gloss": "Running away from where one is supposed to be.",
+      "kind": "word"
+    },
+    {
+      "term": "asseverate",
+      "gloss": "To declare firmly and solemnly.",
+      "kind": "word"
+    },
+    {
+      "term": "assails",
+      "gloss": "Attacks or challenges.",
+      "kind": "word",
+      "aliases": [
+        "assailed",
+        "fastened on"
+      ]
+    },
+    {
+      "term": "monad",
+      "gloss": "The unit or oneness, which Socrates names as what makes a number odd.",
+      "kind": "concept",
+      "aliases": [
+        "oneness"
+      ]
+    },
+    {
+      "term": "triad",
+      "gloss": "A group of three; here, the number three itself.",
+      "kind": "word"
+    },
+    {
+      "term": "duality",
+      "gloss": "Twoness, the Form that things share in when they are two.",
+      "kind": "concept",
+      "aliases": [
+        "twoness"
+      ]
+    },
+    {
+      "term": "inherent",
+      "gloss": "Belonging to something as part of its very nature.",
+      "kind": "word"
+    },
+    {
+      "term": "inherence",
+      "gloss": "The presence of something within a thing as part of what makes it what it is.",
+      "kind": "word"
+    },
+    {
+      "term": "predicate",
+      "gloss": "To say that a quality belongs to something.",
+      "kind": "word"
+    },
+    {
+      "term": "recapitulate",
+      "gloss": "To go back over the main points.",
+      "kind": "word"
+    },
+    {
+      "term": "impress",
+      "gloss": "A mark or stamp. Here, the character that the number three or the odd leaves on whatever it takes hold of.",
+      "kind": "word"
+    },
+    {
+      "term": "uncooling",
+      "gloss": "A coined term for something that cannot be made cold.",
+      "kind": "word",
+      "aliases": [
+        "uncoolable"
+      ]
+    },
+    {
+      "term": "unhot",
+      "gloss": "A coined term for something that cannot take on heat.",
+      "kind": "word"
+    },
+    {
+      "term": "parricides",
+      "gloss": "People who have killed their fathers.",
+      "kind": "word"
+    },
+    {
+      "term": "matricides",
+      "gloss": "People who have killed their mothers.",
+      "kind": "word"
+    },
+    {
+      "term": "absolved",
+      "gloss": "Set free from guilt and further penalty.",
+      "kind": "word"
+    },
+    {
+      "term": "extenuating",
+      "gloss": "Making a wrong less blameworthy.",
+      "kind": "word"
+    },
+    {
+      "term": "genius",
+      "gloss": "A guardian spirit assigned to a person in life, who leads the soul to judgment after death.",
+      "kind": "god",
+      "aliases": [
+        "guardian spirit",
+        "attendant genius"
+      ]
+    },
+    {
+      "term": "rites",
+      "gloss": "Religious ceremonies and customs.",
+      "kind": "word"
+    },
+    {
+      "term": "thither",
+      "gloss": "To that place.",
+      "kind": "word"
+    },
+    {
+      "term": "hither",
+      "gloss": "To this place.",
+      "kind": "word"
+    },
+    {
+      "term": "whither",
+      "gloss": "To which place, or where.",
+      "kind": "word"
+    },
+    {
+      "term": "hence",
+      "gloss": "From here; in an argument, therefore.",
+      "kind": "word"
+    },
+    {
+      "term": "whence",
+      "gloss": "From where, or from which.",
+      "kind": "word"
+    },
+    {
+      "term": "divers",
+      "gloss": "Various; several different.",
+      "kind": "word"
+    },
+    {
+      "term": "equipoise",
+      "gloss": "Perfect balance, with no pull one way more than another.",
+      "kind": "word",
+      "aliases": [
+        "even balance"
+      ]
+    },
+    {
+      "term": "equability",
+      "gloss": "Sameness in every direction.",
+      "kind": "word"
+    },
+    {
+      "term": "equably",
+      "gloss": "Evenly, alike on all sides.",
+      "kind": "word"
+    },
+    {
+      "term": "brine",
+      "gloss": "Salt water.",
+      "kind": "thing",
+      "aliases": [
+        "briny"
+      ]
+    },
+    {
+      "term": "lustre",
+      "gloss": "Shine or glow.",
+      "kind": "word"
+    },
+    {
+      "term": "sardonyxes",
+      "gloss": "Gemstones with bands of reddish brown and white.",
+      "kind": "thing"
+    },
+    {
+      "term": "jaspers",
+      "gloss": "Opaque coloured stones, often red, used as gems.",
+      "kind": "thing"
+    },
+    {
+      "term": "carnelians",
+      "gloss": "Reddish semi-precious stones.",
+      "kind": "thing"
+    },
+    {
+      "term": "lapis lazuli",
+      "gloss": "A deep blue semi-precious stone.",
+      "kind": "thing"
+    },
+    {
+      "term": "coagulate",
+      "gloss": "To clot or thicken into a mass.",
+      "kind": "word"
+    },
+    {
+      "term": "turbid",
+      "gloss": "Cloudy and thick with stirred-up mud.",
+      "kind": "word"
+    },
+    {
+      "term": "irremediable",
+      "gloss": "Beyond cure or repair.",
+      "kind": "word",
+      "aliases": [
+        "incurable"
+      ]
+    },
+    {
+      "term": "pre-eminent",
+      "gloss": "Standing out above others.",
+      "kind": "word",
+      "aliases": [
+        "outstanding"
+      ]
+    },
+    {
+      "term": "mansions",
+      "gloss": "Dwelling places; here, the homes of souls after death.",
+      "kind": "word"
+    },
+    {
+      "term": "repair",
+      "gloss": "In the phrase about going to the bath, to go or make one's way. Elsewhere it means to mend.",
+      "kind": "word"
+    },
+    {
+      "term": "surety",
+      "gloss": "A person who gives a guarantee for someone else and answers for it. Crito had offered this at the trial to assure the judges Socrates would not flee.",
+      "kind": "concept"
+    },
+    {
+      "term": "bereaved",
+      "gloss": "Deprived of someone by death.",
+      "kind": "word"
+    },
+    {
+      "term": "jailer",
+      "gloss": "The keeper of the prison, here the officer who works for the Eleven.",
+      "kind": "word"
+    },
+    {
+      "term": "impute",
+      "gloss": "To attribute a fault or bad feeling to someone.",
+      "kind": "word"
+    },
+    {
+      "term": "draught",
+      "gloss": "A drink, here the dose of poison.",
+      "kind": "word"
+    },
+    {
+      "term": "libation",
+      "gloss": "A little drink poured out as an offering to a god.",
+      "kind": "thing"
+    },
+    {
+      "term": "forbear",
+      "gloss": "To hold back.",
+      "kind": "word"
+    },
+    {
+      "term": "cock",
+      "gloss": "A rooster, a customary thank offering to Asclepius for healing. Socrates may mean that death is a kind of cure, though the text does not explain.",
+      "kind": "thing"
+    },
+    {
+      "term": "let or hindered",
+      "gloss": "Blocked or held back. Here \"let\" has its old meaning of hinder.",
+      "kind": "word"
+    },
+    {
+      "term": "wax",
+      "gloss": "To grow or increase.",
+      "kind": "word"
+    },
+    {
+      "term": "wane",
+      "gloss": "To shrink or decrease.",
+      "kind": "word"
+    },
+    {
+      "term": "quit",
+      "gloss": "Rid of or freed from. In some places it simply means to leave.",
+      "kind": "word",
+      "aliases": [
+        "quitting"
+      ]
+    },
+    {
+      "term": "thraldom",
+      "gloss": "Slavery or bondage.",
+      "kind": "word"
+    },
+    {
+      "term": "enthralled",
+      "gloss": "Held captive, as if enslaved.",
+      "kind": "word"
+    },
+    {
+      "term": "rejoined",
+      "gloss": "Replied.",
+      "kind": "word"
+    },
+    {
+      "term": "hitherto",
+      "gloss": "Until now.",
+      "kind": "word"
+    },
+    {
+      "term": "windfall",
+      "gloss": "An unexpected piece of good luck.",
+      "kind": "word"
+    },
+    {
+      "term": "severally",
+      "gloss": "Separately, each one individually.",
+      "kind": "word"
+    },
+    {
+      "term": "avail",
+      "gloss": "To be of use or help.",
+      "kind": "word"
+    }
+  ]
+}

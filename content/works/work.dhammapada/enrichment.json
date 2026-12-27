@@ -1,0 +1,858 @@
+{
+  "workId": "work.dhammapada",
+  "glossary": [
+    {
+      "term": "Buddha",
+      "gloss": "The Awakened One, the teacher whose path the verses set out. The text also speaks of Buddhas in the plural, others who have reached the same full awakening.",
+      "kind": "person",
+      "aliases": [
+        "Buddhas",
+        "Awakened One",
+        "Awakened Ones",
+        "the Awakened",
+        "Buddhahood",
+        "Well-awakened"
+      ]
+    },
+    {
+      "term": "Gotama",
+      "gloss": "The family name of the historical Buddha. His followers are called the disciples or followers of Gotama.",
+      "kind": "person"
+    },
+    {
+      "term": "Sugata",
+      "gloss": "A title of the Buddha meaning one who has gone well, or gone the happy way.",
+      "kind": "person",
+      "aliases": [
+        "welfaring",
+        "gone the happy way"
+      ]
+    },
+    {
+      "term": "Tathagatas",
+      "gloss": "A title for the Buddhas, usually understood as those who have thus come or thus gone. The text says they are free of what holds others back, and that they only point the way.",
+      "kind": "people"
+    },
+    {
+      "term": "Mara",
+      "gloss": "The tempter, a being who stands for desire, delusion and death and tries to keep people bound to them. The verses urge the reader's mind to fight and escape him.",
+      "kind": "god",
+      "aliases": [
+        "tempter"
+      ]
+    },
+    {
+      "term": "Yama",
+      "gloss": "The lord of the dead, who rules the realm of the departed. His messengers come when a life is ending.",
+      "kind": "god"
+    },
+    {
+      "term": "King of Death",
+      "gloss": "Death pictured as a ruler whose sight and reach a wise person can pass beyond.",
+      "kind": "god"
+    },
+    {
+      "term": "Indra",
+      "gloss": "Chief of the gods in ancient Indian belief. Muller identifies Maghavan with him, and also mentions his bolt, or pillar, as an image of firmness.",
+      "kind": "god"
+    },
+    {
+      "term": "Maghavan",
+      "gloss": "A name of Indra, said here to have become lord of the gods through heedfulness, or earnestness.",
+      "kind": "god"
+    },
+    {
+      "term": "Brahma",
+      "gloss": "A high god of ancient India. The text says that even he praises the truly wise, and that he cannot undo the victory of one who has mastered himself.",
+      "kind": "god",
+      "aliases": [
+        "Brahman"
+      ]
+    },
+    {
+      "term": "Agni",
+      "gloss": "The Vedic god of fire, worshipped with offerings; here the sacred fire tended in the forest.",
+      "kind": "god"
+    },
+    {
+      "term": "Gandharva",
+      "gloss": "One of a class of heavenly beings, known in Indian tradition as celestial musicians.",
+      "kind": "god",
+      "aliases": [
+        "Gandharvas"
+      ]
+    },
+    {
+      "term": "gods",
+      "gloss": "Heavenly beings who live in a happier realm than humans. In this book they are not all-powerful, and they admire or envy people who have mastered themselves.",
+      "kind": "god"
+    },
+    {
+      "term": "Atula",
+      "gloss": "The person addressed in one saying about how everyone gets blamed. The text tells nothing more about him.",
+      "kind": "person"
+    },
+    {
+      "term": "Brahmana",
+      "gloss": "A member of the priestly class of India. The book redefines the word to mean anyone who is truly pure and free, whatever their birth.",
+      "kind": "concept",
+      "aliases": [
+        "Brahmin",
+        "Brahmins"
+      ]
+    },
+    {
+      "term": "Bhikshu",
+      "gloss": "A Buddhist monk who has left home life and lives on alms.",
+      "kind": "people",
+      "aliases": [
+        "Bhikshus",
+        "mendicant",
+        "mendicants",
+        "monk",
+        "monks",
+        "friar"
+      ]
+    },
+    {
+      "term": "Samana",
+      "gloss": "A wandering ascetic or holy seeker. The text links the word with being quiet and having stilled all evil.",
+      "kind": "people",
+      "aliases": [
+        "sramana",
+        "ascetic",
+        "ascetics"
+      ]
+    },
+    {
+      "term": "Pravragita",
+      "gloss": "A word for one who has gone forth, leaving home to live a religious life. Pabbajita is the Pali form.",
+      "kind": "concept",
+      "aliases": [
+        "Pabbajita",
+        "Pabbagita",
+        "gone forth"
+      ]
+    },
+    {
+      "term": "Muni",
+      "gloss": "A sage. The text says silence alone does not make one; wise judgment between good and evil does.",
+      "kind": "concept",
+      "aliases": [
+        "sage",
+        "sages"
+      ]
+    },
+    {
+      "term": "Arhat",
+      "gloss": "One who has completed the path, ended craving and will not be born again. The title means worthy or venerable.",
+      "kind": "concept",
+      "aliases": [
+        "Arhats",
+        "Arahat",
+        "Arhanta",
+        "venerable"
+      ]
+    },
+    {
+      "term": "Ariyas",
+      "gloss": "The noble or elect ones, those who have advanced far on the Buddhist path.",
+      "kind": "people",
+      "aliases": [
+        "Ariya",
+        "Arya",
+        "Noble Ones",
+        "the elect",
+        "the Noble"
+      ]
+    },
+    {
+      "term": "elder",
+      "gloss": "A senior, respected member of the community. The text says truth and self-restraint make one, not gray hair.",
+      "kind": "concept",
+      "aliases": [
+        "elders"
+      ]
+    },
+    {
+      "term": "householders",
+      "gloss": "People who live ordinary home and family life, as opposed to those who have left home to follow a religious life.",
+      "kind": "people",
+      "aliases": [
+        "layman",
+        "laymen",
+        "layfolk"
+      ]
+    },
+    {
+      "term": "Order",
+      "gloss": "The community of the Buddha's followers, especially the monks, called the Sangha. It is one of the three refuges.",
+      "kind": "concept",
+      "aliases": [
+        "Church"
+      ]
+    },
+    {
+      "term": "Nirvana",
+      "gloss": "The goal of the path: the end of craving, suffering and rebirth, described as the highest peace and happiness.",
+      "kind": "concept"
+    },
+    {
+      "term": "deathless",
+      "gloss": "A name for Nirvana as the state beyond death and rebirth.",
+      "kind": "concept",
+      "aliases": [
+        "immortality",
+        "the immortal",
+        "immortal place"
+      ]
+    },
+    {
+      "term": "Uncreated",
+      "gloss": "That which was not made or put together, unlike everything that arises and passes away; a way of speaking about Nirvana.",
+      "kind": "concept",
+      "aliases": [
+        "that which was not made"
+      ]
+    },
+    {
+      "term": "unconditioned",
+      "gloss": "Not produced by causes and not subject to change; a description of Nirvana.",
+      "kind": "concept"
+    },
+    {
+      "term": "visankhara",
+      "gloss": "A Pali word for the unmade or unconditioned, which Muller explains here as Nirvana.",
+      "kind": "concept"
+    },
+    {
+      "term": "Ineffable",
+      "gloss": "That which cannot be put into words; here it points to Nirvana.",
+      "kind": "concept"
+    },
+    {
+      "term": "other shore",
+      "gloss": "An image for Nirvana, reached by crossing the flood of craving and rebirth. The near bank is ordinary worldly life.",
+      "kind": "concept",
+      "aliases": [
+        "far shore"
+      ]
+    },
+    {
+      "term": "Four Noble Truths",
+      "gloss": "The Buddha's basic teaching: there is suffering, it has a cause, it can be ended, and a path leads to its end.",
+      "kind": "concept",
+      "aliases": [
+        "four holy truths",
+        "four words"
+      ]
+    },
+    {
+      "term": "Eightfold Path",
+      "gloss": "The Buddha's way to end suffering: right view, intention, speech, action, livelihood, effort, mindfulness and concentration.",
+      "kind": "concept",
+      "aliases": [
+        "Noble Eightfold Path",
+        "eightfold holy way",
+        "eightfold"
+      ]
+    },
+    {
+      "term": "the Way",
+      "gloss": "The Buddha's path of practice that leads to the end of suffering.",
+      "kind": "concept"
+    },
+    {
+      "term": "the law",
+      "gloss": "The Buddha's teaching and the truth it describes, called Dharma in Sanskrit and Dhamma in Pali. In a few places it means a general rule or principle.",
+      "kind": "concept",
+      "aliases": [
+        "True Law",
+        "the teaching",
+        "doctrine"
+      ]
+    },
+    {
+      "term": "refuge",
+      "gloss": "A place of safety. To take refuge in the Buddha, the teaching and the community is to commit oneself to them.",
+      "kind": "concept"
+    },
+    {
+      "term": "craving",
+      "gloss": "The restless wanting that the text names as a root of suffering and rebirth. It is often pictured as thirst, a creeper or a stream.",
+      "kind": "concept",
+      "aliases": [
+        "thirst",
+        "cravings"
+      ]
+    },
+    {
+      "term": "attachment",
+      "gloss": "Holding on to people, things or pleasures, which the text says brings grief and fear.",
+      "kind": "concept",
+      "aliases": [
+        "attachments",
+        "clinging"
+      ]
+    },
+    {
+      "term": "heedfulness",
+      "gloss": "Careful, wakeful attention to one's thoughts and actions. Muller translates it as earnestness.",
+      "kind": "concept",
+      "aliases": [
+        "heedful",
+        "earnestness",
+        "earnest"
+      ]
+    },
+    {
+      "term": "heedlessness",
+      "gloss": "Careless living without attention to what one thinks and does, which the text calls the path to death.",
+      "kind": "concept",
+      "aliases": [
+        "heedless",
+        "thoughtlessness",
+        "thoughtless"
+      ]
+    },
+    {
+      "term": "mindful",
+      "gloss": "Keeping steady, clear attention on what one is doing, especially on the body and mind.",
+      "kind": "concept"
+    },
+    {
+      "term": "meditation",
+      "gloss": "Disciplined training of attention and calm, central to the path.",
+      "kind": "concept",
+      "aliases": [
+        "meditative",
+        "meditates",
+        "meditate",
+        "meditators"
+      ]
+    },
+    {
+      "term": "trance",
+      "gloss": "A state of deep meditative absorption.",
+      "kind": "concept"
+    },
+    {
+      "term": "rebirth",
+      "gloss": "Being born again into another life after death, which goes on as long as craving remains.",
+      "kind": "concept",
+      "aliases": [
+        "born again"
+      ]
+    },
+    {
+      "term": "merit",
+      "gloss": "The good that builds up from good deeds and brings good results in this life or later ones.",
+      "kind": "concept"
+    },
+    {
+      "term": "hell",
+      "gloss": "A realm of punishment where those who do evil are reborn. It is a stage of suffering that follows from one's own deeds.",
+      "kind": "place",
+      "aliases": [
+        "hells"
+      ]
+    },
+    {
+      "term": "world of the gods",
+      "gloss": "The heavenly realm where the gods live.",
+      "kind": "place"
+    },
+    {
+      "term": "first step into the stream",
+      "gloss": "The first stage of awakening, when a person enters the current that leads surely to Nirvana.",
+      "kind": "concept",
+      "aliases": [
+        "first step in holiness"
+      ]
+    },
+    {
+      "term": "swimmer against the stream",
+      "gloss": "One who moves against the pull of sense desire toward Nirvana.",
+      "kind": "concept"
+    },
+    {
+      "term": "urdhvamsrotas",
+      "gloss": "A Sanskrit term meaning one whose stream flows upward, someone carried toward Nirvana and away from worldly desire.",
+      "kind": "word"
+    },
+    {
+      "term": "name and form",
+      "gloss": "A Buddhist expression for the mind and body that make up a person.",
+      "kind": "concept"
+    },
+    {
+      "term": "factors of awakening",
+      "gloss": "Seven qualities that lead to awakening, such as mindfulness, energy, joy, calm and concentration.",
+      "kind": "concept",
+      "aliases": [
+        "elements of knowledge"
+      ]
+    },
+    {
+      "term": "khandha",
+      "gloss": "The Pali word for the groups of body and mind that together make up what is called a person.",
+      "kind": "concept",
+      "aliases": [
+        "elements of body and mind"
+      ]
+    },
+    {
+      "term": "without a self",
+      "gloss": "The teaching that nothing contains a permanent, independent self.",
+      "kind": "concept"
+    },
+    {
+      "term": "impermanent",
+      "gloss": "Not lasting. The teaching holds that everything made of causes and conditions changes and passes away.",
+      "kind": "concept"
+    },
+    {
+      "term": "conditioned",
+      "gloss": "Made up of and dependent on causes, and therefore subject to change and passing away.",
+      "kind": "concept"
+    },
+    {
+      "term": "five attachments",
+      "gloss": "Ties that keep a person bound, which the monk is told to rise above.",
+      "kind": "concept",
+      "aliases": [
+        "five fetters"
+      ]
+    },
+    {
+      "term": "thirty-six",
+      "gloss": "The number of channels or streams through which craving runs; Buddhist tradition counts thirty-six forms of craving.",
+      "kind": "concept"
+    },
+    {
+      "term": "Oghatinna",
+      "gloss": "A Pali title meaning one who has crossed the flood.",
+      "kind": "word"
+    },
+    {
+      "term": "fetter",
+      "gloss": "A chain or shackle. Here it means a tie such as desire or pride that keeps a person bound to rebirth.",
+      "kind": "word",
+      "aliases": [
+        "fetters"
+      ]
+    },
+    {
+      "term": "bonds",
+      "gloss": "Ties or chains that hold someone captive, used for the attachments that bind the mind.",
+      "kind": "word",
+      "aliases": [
+        "bondage"
+      ]
+    },
+    {
+      "term": "taint",
+      "gloss": "A stain or corruption that spoils something; here a fault that clouds the mind.",
+      "kind": "word",
+      "aliases": [
+        "taints",
+        "tainted",
+        "taintless"
+      ]
+    },
+    {
+      "term": "impurities",
+      "gloss": "Stains in the mind, such as greed and hatred, to be removed as dross is removed from metal.",
+      "kind": "word",
+      "aliases": [
+        "impurity"
+      ]
+    },
+    {
+      "term": "austerity",
+      "gloss": "Strict self-denial practiced as religious discipline.",
+      "kind": "word",
+      "aliases": [
+        "penance"
+      ]
+    },
+    {
+      "term": "asceticism",
+      "gloss": "Harsh self-denial such as fasting or lying on bare ground, which the text says cannot purify anyone by itself.",
+      "kind": "concept"
+    },
+    {
+      "term": "sacrifice",
+      "gloss": "A religious offering to the gods, a central rite in the India of the time. The text ranks honoring a truly wise person far above it.",
+      "kind": "thing",
+      "aliases": [
+        "sacrifices"
+      ]
+    },
+    {
+      "term": "sacred fire",
+      "gloss": "A ritual fire kept burning and fed with offerings, tended especially by Brahmins.",
+      "kind": "thing",
+      "aliases": [
+        "sacrificial fire"
+      ]
+    },
+    {
+      "term": "oblation",
+      "gloss": "Something offered to a god in worship.",
+      "kind": "word"
+    },
+    {
+      "term": "homage",
+      "gloss": "Public respect or honor paid to someone.",
+      "kind": "word"
+    },
+    {
+      "term": "saffron robe",
+      "gloss": "The dyed yellow or orange robe worn by Buddhist monks.",
+      "kind": "thing",
+      "aliases": [
+        "yellow dress",
+        "yellow robe",
+        "yellow gown"
+      ]
+    },
+    {
+      "term": "matted hair",
+      "gloss": "Hair left uncombed and twisted together, a mark of some Indian ascetics.",
+      "kind": "thing",
+      "aliases": [
+        "platted hair"
+      ]
+    },
+    {
+      "term": "goatskins",
+      "gloss": "Animal hides worn as a garment by some ascetics.",
+      "kind": "thing",
+      "aliases": [
+        "goat-skins"
+      ]
+    },
+    {
+      "term": "alms",
+      "gloss": "Food or gifts given to monks and others who live on what people offer.",
+      "kind": "thing"
+    },
+    {
+      "term": "convents",
+      "gloss": "Here, monasteries where monks live.",
+      "kind": "word",
+      "aliases": [
+        "monasteries"
+      ]
+    },
+    {
+      "term": "lotus",
+      "gloss": "A water flower that rises clean from mud; its leaves shed water, so it serves as an image of purity and freedom from clinging.",
+      "kind": "thing",
+      "aliases": [
+        "lotus-flower"
+      ]
+    },
+    {
+      "term": "sandalwood",
+      "gloss": "A fragrant wood used for perfume and incense.",
+      "kind": "thing",
+      "aliases": [
+        "sandal-wood"
+      ]
+    },
+    {
+      "term": "tagara",
+      "gloss": "A fragrant plant of India used to make perfume.",
+      "kind": "thing"
+    },
+    {
+      "term": "Mallika",
+      "gloss": "A kind of jasmine.",
+      "kind": "thing",
+      "aliases": [
+        "jasmine"
+      ]
+    },
+    {
+      "term": "Vassiki",
+      "gloss": "A sweet-scented kind of jasmine.",
+      "kind": "thing",
+      "aliases": [
+        "Vassika"
+      ]
+    },
+    {
+      "term": "kusa grass",
+      "gloss": "A stiff, sharp-edged grass considered sacred in India. Ascetics might take tiny amounts of food from the tip of a blade.",
+      "kind": "thing"
+    },
+    {
+      "term": "Birana grass",
+      "gloss": "A fast-spreading Indian grass with a fragrant root.",
+      "kind": "thing"
+    },
+    {
+      "term": "Usira",
+      "gloss": "The sweet-scented root of Birana grass, known today as vetiver.",
+      "kind": "thing"
+    },
+    {
+      "term": "Katthaka reed",
+      "gloss": "A reed that dies once it has borne fruit.",
+      "kind": "thing"
+    },
+    {
+      "term": "Jambu river",
+      "gloss": "A river of Indian legend known for its especially fine gold.",
+      "kind": "place",
+      "aliases": [
+        "Gambu river"
+      ]
+    },
+    {
+      "term": "Sindh",
+      "gloss": "A region along the lower Indus River, known for fine horses.",
+      "kind": "place",
+      "aliases": [
+        "Sindhu"
+      ]
+    },
+    {
+      "term": "Himalayas",
+      "gloss": "The great snow-covered mountain range north of India.",
+      "kind": "place",
+      "aliases": [
+        "snowy mountains"
+      ]
+    },
+    {
+      "term": "Dhanapalaka",
+      "gloss": "The name of a tusked elephant in rut who refuses food when tied up because it longs for its forest.",
+      "kind": "thing"
+    },
+    {
+      "term": "Matanga",
+      "gloss": "A great elephant of the forest, used as an image of someone content to roam alone.",
+      "kind": "thing"
+    },
+    {
+      "term": "rut",
+      "gloss": "A recurring period of sexual excitement in male animals, when an elephant becomes hard to control.",
+      "kind": "word"
+    },
+    {
+      "term": "temples streaming",
+      "gloss": "A bull elephant in rut oozes fluid from glands on the sides of its head.",
+      "kind": "thing",
+      "aliases": [
+        "temples running with sap"
+      ]
+    },
+    {
+      "term": "gong",
+      "gloss": "A metal disc struck to make a ringing sound; a cracked one gives no ring.",
+      "kind": "thing"
+    },
+    {
+      "term": "threshold-pillar",
+      "gloss": "A heavy post set at a city gate, used as an image of something that cannot be moved.",
+      "kind": "thing"
+    },
+    {
+      "term": "three watches",
+      "gloss": "The night was divided into three periods of guard duty; they are also read as the three stages of life.",
+      "kind": "thing"
+    },
+    {
+      "term": "fletcher",
+      "gloss": "A maker of arrows.",
+      "kind": "word",
+      "aliases": [
+        "fletchers",
+        "arrow-maker",
+        "arrow-makers"
+      ]
+    },
+    {
+      "term": "Well-makers",
+      "gloss": "Muller's term for those who dig and manage wells and channels to direct water.",
+      "kind": "word"
+    },
+    {
+      "term": "tabernacle",
+      "gloss": "An old word for a temporary dwelling. Here it is an image for the body, whose builder is craving.",
+      "kind": "word"
+    },
+    {
+      "term": "ridgepole",
+      "gloss": "The long beam along the top of a roof that holds the rafters.",
+      "kind": "word",
+      "aliases": [
+        "ridge-pole"
+      ]
+    },
+    {
+      "term": "sundered",
+      "gloss": "Broken apart.",
+      "kind": "word"
+    },
+    {
+      "term": "thatched",
+      "gloss": "Roofed with bundled straw or reeds.",
+      "kind": "word",
+      "aliases": [
+        "well-thatched",
+        "ill-thatched"
+      ]
+    },
+    {
+      "term": "winnow",
+      "gloss": "To toss grain in the wind so the light husks blow away from it.",
+      "kind": "word",
+      "aliases": [
+        "winnows"
+      ]
+    },
+    {
+      "term": "chaff",
+      "gloss": "The dry husks separated from grain and thrown away.",
+      "kind": "word"
+    },
+    {
+      "term": "dross",
+      "gloss": "The waste that separates from metal when it is heated and worked.",
+      "kind": "word"
+    },
+    {
+      "term": "ether",
+      "gloss": "An old word for the upper air or sky.",
+      "kind": "word"
+    },
+    {
+      "term": "satiated",
+      "gloss": "Fully satisfied, having had more than enough.",
+      "kind": "word"
+    },
+    {
+      "term": "slothfully",
+      "gloss": "Lazily and without energy.",
+      "kind": "word",
+      "aliases": [
+        "slothful",
+        "sloth"
+      ]
+    },
+    {
+      "term": "perversities",
+      "gloss": "Stubbornly wrong behavior.",
+      "kind": "word"
+    },
+    {
+      "term": "commission or omission",
+      "gloss": "Wrongs done by acting, and wrongs done by failing to act.",
+      "kind": "word"
+    },
+    {
+      "term": "admonish",
+      "gloss": "To warn or correct someone firmly but kindly.",
+      "kind": "word"
+    },
+    {
+      "term": "reproofs",
+      "gloss": "Words that point out a fault.",
+      "kind": "word",
+      "aliases": [
+        "reproof",
+        "reproves"
+      ]
+    },
+    {
+      "term": "concupiscence",
+      "gloss": "Strong desire, especially sexual desire.",
+      "kind": "word"
+    },
+    {
+      "term": "covetousness",
+      "gloss": "Greedy longing for what one does not have, especially what belongs to others.",
+      "kind": "word",
+      "aliases": [
+        "covets"
+      ]
+    },
+    {
+      "term": "liberality",
+      "gloss": "Generosity in giving.",
+      "kind": "word"
+    },
+    {
+      "term": "disinterested",
+      "gloss": "Acting without selfish motives.",
+      "kind": "word"
+    },
+    {
+      "term": "worldling",
+      "gloss": "A person absorbed in ordinary worldly life and not advanced on the path.",
+      "kind": "word"
+    },
+    {
+      "term": "credulity",
+      "gloss": "A readiness to believe things without good reason.",
+      "kind": "word"
+    },
+    {
+      "term": "anchorite",
+      "gloss": "A person who withdraws from the world to live a religious life.",
+      "kind": "word"
+    },
+    {
+      "term": "scatheless",
+      "gloss": "Unharmed and unpunished.",
+      "kind": "word"
+    },
+    {
+      "term": "raiment",
+      "gloss": "Clothing.",
+      "kind": "word",
+      "aliases": [
+        "raiments"
+      ]
+    },
+    {
+      "term": "ravening",
+      "gloss": "Fierce, greedy hunger like that of a wild animal.",
+      "kind": "word"
+    },
+    {
+      "term": "emaciated",
+      "gloss": "Very thin from lack of food.",
+      "kind": "word"
+    },
+    {
+      "term": "stripes",
+      "gloss": "Here, the marks or blows of a whipping.",
+      "kind": "word"
+    },
+    {
+      "term": "impassible",
+      "gloss": "Not moved or shaken by pain or passion; in one verse Muller uses it of a road that is nearly impossible to cross.",
+      "kind": "word"
+    },
+    {
+      "term": "listeth",
+      "gloss": "An old word meaning wishes or pleases.",
+      "kind": "word"
+    },
+    {
+      "term": "sear",
+      "gloss": "Dry and withered.",
+      "kind": "word"
+    },
+    {
+      "term": "crow hero",
+      "gloss": "Muller's phrase for a shameless person who is bold and pushy like a crow.",
+      "kind": "word"
+    }
+  ]
+}

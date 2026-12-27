@@ -1,0 +1,825 @@
+{
+  "workId": "work.sun-tzu.the-art-of-war",
+  "glossary": [
+    {
+      "term": "Sun Tzŭ",
+      "gloss": "The Chinese strategist to whom this book is credited, traditionally placed around the sixth century BC. Each chapter opens with his words.",
+      "kind": "person",
+      "aliases": [
+        "Master Sun"
+      ]
+    },
+    {
+      "term": "Yellow Emperor",
+      "gloss": "A legendary early ruler of China, remembered as a founder of its civilization. The book says his use of terrain let him defeat four rival rulers.",
+      "kind": "person"
+    },
+    {
+      "term": "four several sovereigns",
+      "gloss": "The four rival rulers the Yellow Emperor is said to have defeated; \"several\" here means separate.",
+      "kind": "people",
+      "aliases": [
+        "four emperors"
+      ]
+    },
+    {
+      "term": "Wu",
+      "gloss": "A state on China's southeast coast, long at war with its neighbor Yüeh. Sun Tzu is traditionally said to have served its king.",
+      "kind": "place",
+      "aliases": [
+        "men of Wu"
+      ]
+    },
+    {
+      "term": "Yüeh",
+      "gloss": "A southern state and bitter enemy of Wu.",
+      "kind": "place",
+      "aliases": [
+        "men of Yüeh",
+        "soldiers of Yüeh"
+      ]
+    },
+    {
+      "term": "Chu",
+      "gloss": "Chuan Chu, a man famous for reckless courage, who assassinated a king of Wu knowing he would die for it.",
+      "kind": "person"
+    },
+    {
+      "term": "Kuei",
+      "gloss": "Ts'ao Kuei, a man famous for daring, said to have seized a powerful duke at knife point to force him to return conquered land.",
+      "kind": "person"
+    },
+    {
+      "term": "shuai-jan",
+      "gloss": "A legendary snake whose head, tail and middle all come to each other's defense; the model for an army that acts as one body.",
+      "kind": "thing"
+    },
+    {
+      "term": "Ch‘ang mountains",
+      "gloss": "A mountain range in northern China, given as the home of the shuai-jan snake.",
+      "kind": "place",
+      "aliases": [
+        "Mount Ch'ang"
+      ]
+    },
+    {
+      "term": "Yin",
+      "gloss": "The later name of the Shang dynasty, an early ruling house of China.",
+      "kind": "people",
+      "aliases": [
+        "Yin dynasty"
+      ]
+    },
+    {
+      "term": "Hsia",
+      "gloss": "The dynasty that by tradition came before the Yin.",
+      "kind": "people"
+    },
+    {
+      "term": "Chau",
+      "gloss": "The Chou (Zhou) dynasty, which overthrew the Yin.",
+      "kind": "people"
+    },
+    {
+      "term": "I Chih",
+      "gloss": "A minister who had lived under the Hsia and helped the Yin come to power, cited as an example of valuable inside knowledge.",
+      "kind": "person"
+    },
+    {
+      "term": "Lü Ya",
+      "gloss": "An adviser who had lived under the Yin and helped the Chou overthrow them, cited as an example of valuable inside knowledge.",
+      "kind": "person"
+    },
+    {
+      "term": "Book of Army Management",
+      "gloss": "An older military handbook that the text quotes; it has not survived.",
+      "kind": "thing"
+    },
+    {
+      "term": "five constant factors",
+      "gloss": "The five things to weigh before any war: the Moral Law, Heaven, Earth, the Commander, and Method and discipline.",
+      "kind": "concept",
+      "aliases": [
+        "five things",
+        "five heads"
+      ]
+    },
+    {
+      "term": "seven considerations",
+      "gloss": "Seven questions that compare the two sides, such as which ruler has the people's support and which army is better trained.",
+      "kind": "concept",
+      "aliases": [
+        "seven calculations"
+      ]
+    },
+    {
+      "term": "Moral Law",
+      "gloss": "The bond that makes the people share their ruler's purpose, so that they will follow him into danger. Other translations call it the Way, or Tao.",
+      "kind": "concept",
+      "aliases": [
+        "the Way"
+      ]
+    },
+    {
+      "term": "Heaven",
+      "gloss": "As one of the five factors, the conditions of time and weather: night and day, cold and heat, and the seasons.",
+      "kind": "concept"
+    },
+    {
+      "term": "Earth",
+      "gloss": "As one of the five factors, the ground itself: distance, safety and danger, open country and narrow places.",
+      "kind": "concept"
+    },
+    {
+      "term": "Commander",
+      "gloss": "As one of the five factors, the general's personal qualities: wisdom, good faith, humanity, courage and strictness.",
+      "kind": "concept"
+    },
+    {
+      "term": "Method and discipline",
+      "gloss": "How an army is organized and run: its units, officer ranks, supply routes and spending.",
+      "kind": "concept"
+    },
+    {
+      "term": "deception",
+      "gloss": "Misleading the enemy about strength, position and intentions, which the book treats as the basis of all warfare.",
+      "kind": "concept",
+      "aliases": [
+        "deceit",
+        "dissimulation"
+      ]
+    },
+    {
+      "term": "calculations",
+      "gloss": "The reckoning of each side's advantages made before a war; the side with more points in its favor is expected to win.",
+      "kind": "concept",
+      "aliases": [
+        "calculation"
+      ]
+    },
+    {
+      "term": "temple",
+      "gloss": "The ancestral temple, where rulers and generals met to plan and weigh a war before it began.",
+      "kind": "place",
+      "aliases": [
+        "temple hall",
+        "council-chamber"
+      ]
+    },
+    {
+      "term": "direct and indirect",
+      "gloss": "The two kinds of action in battle: the expected, head-on move that holds the enemy, and the unexpected move that wins.",
+      "kind": "concept",
+      "aliases": [
+        "indirect",
+        "direct method",
+        "indirect methods",
+        "Indirect tactics",
+        "surprise and the straight",
+        "the straight"
+      ]
+    },
+    {
+      "term": "Energy",
+      "gloss": "The stored force and momentum of an army, released at the right moment, like a drawn crossbow or a stone rolling down a mountain.",
+      "kind": "concept",
+      "aliases": [
+        "momentum",
+        "combined energy"
+      ]
+    },
+    {
+      "term": "decision",
+      "gloss": "The exact timing of a strike, compared to a falcon's swoop or the release of a trigger.",
+      "kind": "concept",
+      "aliases": [
+        "timing"
+      ]
+    },
+    {
+      "term": "weak points and strong",
+      "gloss": "The principle of striking where the enemy is thin or unready and avoiding where he is strong.",
+      "kind": "concept",
+      "aliases": [
+        "weak points",
+        "hollow and the solid",
+        "hollows"
+      ]
+    },
+    {
+      "term": "dispositions",
+      "gloss": "The way an army is arranged and positioned, especially as the enemy can see it.",
+      "kind": "concept",
+      "aliases": [
+        "tactical dispositions"
+      ]
+    },
+    {
+      "term": "five elements",
+      "gloss": "Water, fire, wood, metal and earth, which Chinese thought saw as taking turns in overcoming one another.",
+      "kind": "concept"
+    },
+    {
+      "term": "deviation",
+      "gloss": "Taking a roundabout route on purpose, so as to mislead the enemy and still arrive first.",
+      "kind": "concept",
+      "aliases": [
+        "roundabout",
+        "devious"
+      ]
+    },
+    {
+      "term": "stratagem",
+      "gloss": "A clever plan or trick that gains the end without relying on direct force.",
+      "kind": "concept"
+    },
+    {
+      "term": "Five Advantages",
+      "gloss": "The advantages that come from knowing when not to do the obvious thing, such as taking a road, attacking a town or obeying an order.",
+      "kind": "concept"
+    },
+    {
+      "term": "nine changes",
+      "gloss": "The ways a general must vary the usual practice to suit the ground and circumstances.",
+      "kind": "concept",
+      "aliases": [
+        "variation of tactics",
+        "varying his plans"
+      ]
+    },
+    {
+      "term": "five dangerous faults",
+      "gloss": "Five flaws that can ruin a general: recklessness, cowardice, a quick temper, touchiness about honor, and too much concern for his men.",
+      "kind": "concept",
+      "aliases": [
+        "five dangers",
+        "besetting sins"
+      ]
+    },
+    {
+      "term": "six several calamities",
+      "gloss": "Six ways an army can fail through the general's own fault, from running away to total rout.",
+      "kind": "concept",
+      "aliases": [
+        "six ways of courting defeat"
+      ]
+    },
+    {
+      "term": "Measurement",
+      "gloss": "The first step of military method: gauging the ground, which leads on to estimating quantities and numbers, weighing chances, and victory.",
+      "kind": "concept",
+      "aliases": [
+        "measuring"
+      ]
+    },
+    {
+      "term": "nine varieties of ground",
+      "gloss": "Nine situations an army may be in, defined by where it is and how deep into enemy country, each calling for its own conduct.",
+      "kind": "concept",
+      "aliases": [
+        "nine grounds"
+      ]
+    },
+    {
+      "term": "Dispersive ground",
+      "gloss": "Fighting in one's own territory, where soldiers are near home and apt to drift away.",
+      "kind": "concept",
+      "aliases": [
+        "scattering ground"
+      ]
+    },
+    {
+      "term": "facile ground",
+      "gloss": "Enemy territory only a short way in, where it is still easy for soldiers to turn back.",
+      "kind": "concept",
+      "aliases": [
+        "light ground"
+      ]
+    },
+    {
+      "term": "contentious ground",
+      "gloss": "A position that gives a great advantage to whichever side holds it.",
+      "kind": "concept",
+      "aliases": [
+        "contested ground"
+      ]
+    },
+    {
+      "term": "open ground",
+      "gloss": "In the list of nine grounds, country where both sides can move freely.",
+      "kind": "concept",
+      "aliases": [
+        "meeting ground"
+      ]
+    },
+    {
+      "term": "intersecting highways",
+      "gloss": "Territory where several states meet, so that whoever takes it first can win allies and control.",
+      "kind": "concept",
+      "aliases": [
+        "ground of intersecting highways",
+        "crossroads ground"
+      ]
+    },
+    {
+      "term": "serious ground",
+      "gloss": "Deep inside enemy country, with fortified cities left behind the army.",
+      "kind": "concept",
+      "aliases": [
+        "heavy ground"
+      ]
+    },
+    {
+      "term": "difficult ground",
+      "gloss": "Country that is hard to cross, such as mountain forests and marshes.",
+      "kind": "concept",
+      "aliases": [
+        "rough ground",
+        "difficult country"
+      ]
+    },
+    {
+      "term": "hemmed-in ground",
+      "gloss": "A place with a narrow way in and a winding way out, where a small enemy force could crush a large one.",
+      "kind": "concept",
+      "aliases": [
+        "hemmed in ground",
+        "hemmed-in situations"
+      ]
+    },
+    {
+      "term": "desperate ground",
+      "gloss": "A position where the army will be destroyed unless it fights at once.",
+      "kind": "concept",
+      "aliases": [
+        "death ground",
+        "desperate position"
+      ]
+    },
+    {
+      "term": "critical ground",
+      "gloss": "Ground reached by leaving one's own country and crossing a neighbor's territory.",
+      "kind": "concept",
+      "aliases": [
+        "cut-off ground"
+      ]
+    },
+    {
+      "term": "Accessible ground",
+      "gloss": "Terrain that both sides can cross freely.",
+      "kind": "concept",
+      "aliases": [
+        "open terrain"
+      ]
+    },
+    {
+      "term": "entangling ground",
+      "gloss": "Terrain that is easy to leave but hard to get back to.",
+      "kind": "concept",
+      "aliases": [
+        "entangling",
+        "snaring"
+      ]
+    },
+    {
+      "term": "temporising ground",
+      "gloss": "Terrain where neither side gains by moving first, so both hold back.",
+      "kind": "concept",
+      "aliases": [
+        "temporising",
+        "standoff"
+      ]
+    },
+    {
+      "term": "precipitous heights",
+      "gloss": "Steep high ground, which should be occupied first or else left alone.",
+      "kind": "concept",
+      "aliases": [
+        "steep terrain"
+      ]
+    },
+    {
+      "term": "foreknowledge",
+      "gloss": "Advance knowledge of the enemy's condition, gained from people and not from spirits, omens or reasoning.",
+      "kind": "concept"
+    },
+    {
+      "term": "Local spies",
+      "gloss": "Inhabitants of the enemy's countryside who are used as sources.",
+      "kind": "concept"
+    },
+    {
+      "term": "inward spies",
+      "gloss": "Enemy officials who are used as sources.",
+      "kind": "concept",
+      "aliases": [
+        "inside spies"
+      ]
+    },
+    {
+      "term": "converted spies",
+      "gloss": "Enemy spies who have been won over to work for one's own side.",
+      "kind": "concept",
+      "aliases": [
+        "converted spy",
+        "turned spies",
+        "turned spy"
+      ]
+    },
+    {
+      "term": "doomed spies",
+      "gloss": "One's own agents who are fed false information to pass to the enemy, and are likely to die when the lie is found out.",
+      "kind": "concept",
+      "aliases": [
+        "doomed spy",
+        "dead spies",
+        "dead spy"
+      ]
+    },
+    {
+      "term": "Surviving spies",
+      "gloss": "Agents who go into the enemy's camp and come back alive with news.",
+      "kind": "concept",
+      "aliases": [
+        "surviving spy",
+        "living spies",
+        "living spy"
+      ]
+    },
+    {
+      "term": "divine manipulation of the threads",
+      "gloss": "The secret web formed when all five kinds of spy work at once and no one can trace it.",
+      "kind": "concept",
+      "aliases": [
+        "godlike thread"
+      ]
+    },
+    {
+      "term": "chariots",
+      "gloss": "Horse-drawn war vehicles, the main striking arm of armies in ancient China.",
+      "kind": "thing",
+      "aliases": [
+        "chariot",
+        "swift chariots",
+        "light chariots"
+      ]
+    },
+    {
+      "term": "heavy chariots",
+      "gloss": "Large covered wagons that carried gear and supplies and supported the fighting chariots.",
+      "kind": "thing",
+      "aliases": [
+        "leather-covered wagons"
+      ]
+    },
+    {
+      "term": "li",
+      "gloss": "A Chinese measure of distance, roughly a third of a mile.",
+      "kind": "thing"
+    },
+    {
+      "term": "ounces of silver",
+      "gloss": "Money reckoned by weight of metal, used to show how costly war is.",
+      "kind": "thing",
+      "aliases": [
+        "pieces of gold"
+      ]
+    },
+    {
+      "term": "picul",
+      "gloss": "A Chinese unit of weight, about as much as one man can carry on a pole.",
+      "kind": "thing"
+    },
+    {
+      "term": "mantlets",
+      "gloss": "Large movable shields that protected soldiers as they approached city walls.",
+      "kind": "thing",
+      "aliases": [
+        "siege screens",
+        "great shields"
+      ]
+    },
+    {
+      "term": "movable shelters",
+      "gloss": "Covered wheeled structures that protected men working close to enemy walls.",
+      "kind": "thing",
+      "aliases": [
+        "covered assault wagons"
+      ]
+    },
+    {
+      "term": "crossbow",
+      "gloss": "A bow mounted on a stock and released by a trigger, a major Chinese weapon of the period.",
+      "kind": "thing",
+      "aliases": [
+        "crossbows"
+      ]
+    },
+    {
+      "term": "halberds",
+      "gloss": "Long-handled weapons with a blade for chopping and a point for thrusting.",
+      "kind": "thing"
+    },
+    {
+      "term": "buff-coats",
+      "gloss": "Coats of thick leather worn as armor; here they are rolled up so the men can march faster.",
+      "kind": "thing"
+    },
+    {
+      "term": "gongs",
+      "gloss": "Metal discs struck to send signals across the battlefield, used along with drums.",
+      "kind": "thing",
+      "aliases": [
+        "Gongs and drums"
+      ]
+    },
+    {
+      "term": "banners",
+      "gloss": "Flags used to mark units and to signal movements that voices could not carry.",
+      "kind": "thing",
+      "aliases": [
+        "banners and flags"
+      ]
+    },
+    {
+      "term": "tallies",
+      "gloss": "Split tokens used as passes and proof of authority; breaking them closes the frontier to travel.",
+      "kind": "thing",
+      "aliases": [
+        "official tallies"
+      ]
+    },
+    {
+      "term": "baggage-train",
+      "gloss": "The wagons and animals carrying an army's equipment and supplies.",
+      "kind": "thing",
+      "aliases": [
+        "baggage train",
+        "baggage-trains",
+        "baggage"
+      ]
+    },
+    {
+      "term": "fathoms",
+      "gloss": "A fathom is about six feet, used for measuring depth.",
+      "kind": "thing"
+    },
+    {
+      "term": "autumn hair",
+      "gloss": "The very fine fur an animal grows in autumn, a proverbial example of something that weighs almost nothing.",
+      "kind": "thing",
+      "aliases": [
+        "hair of autumn fur"
+      ]
+    },
+    {
+      "term": "Sieve",
+      "gloss": "One of the star groups marking the moon's monthly path, associated here with rising wind.",
+      "kind": "thing",
+      "aliases": [
+        "Winnowing Basket"
+      ]
+    },
+    {
+      "term": "Cross-bar",
+      "gloss": "One of the star groups marking the moon's monthly path, associated here with rising wind.",
+      "kind": "thing",
+      "aliases": [
+        "Chariot Board"
+      ]
+    },
+    {
+      "term": "heaven's wells",
+      "gloss": "Names for natural traps in the landscape, such as deep hollows, enclosed pockets, thickets, bogs and clefts.",
+      "kind": "thing",
+      "aliases": [
+        "heaven's prisons",
+        "heaven's nets",
+        "heaven's pits",
+        "heaven's cracks"
+      ]
+    },
+    {
+      "term": "sovereign",
+      "gloss": "The supreme ruler of a state, who gives the general his commission.",
+      "kind": "word",
+      "aliases": [
+        "sovereigns"
+      ]
+    },
+    {
+      "term": "feudal princes",
+      "gloss": "The rulers of the other states, ready to take advantage of any weakness.",
+      "kind": "people",
+      "aliases": [
+        "chieftains",
+        "other princes",
+        "neighbouring princes"
+      ]
+    },
+    {
+      "term": "warlike prince",
+      "gloss": "A ruler strong enough in arms to dominate other states.",
+      "kind": "word",
+      "aliases": [
+        "overlord"
+      ]
+    },
+    {
+      "term": "levy",
+      "gloss": "A raising of troops; also, in the plural, taxes or goods forcibly collected from the people.",
+      "kind": "word",
+      "aliases": [
+        "levies"
+      ]
+    },
+    {
+      "term": "exactions",
+      "gloss": "Heavy taxes and demands for goods forced out of the people.",
+      "kind": "word"
+    },
+    {
+      "term": "exchequer",
+      "gloss": "The government's treasury.",
+      "kind": "word"
+    },
+    {
+      "term": "forage",
+      "gloss": "To gather food and supplies from the surrounding country, especially from the enemy.",
+      "kind": "word",
+      "aliases": [
+        "foraging"
+      ]
+    },
+    {
+      "term": "provender",
+      "gloss": "Food for animals, and supplies generally.",
+      "kind": "word",
+      "aliases": [
+        "fodder"
+      ]
+    },
+    {
+      "term": "ardour",
+      "gloss": "Eagerness and fighting spirit.",
+      "kind": "word"
+    },
+    {
+      "term": "baulk",
+      "gloss": "To block or frustrate.",
+      "kind": "word"
+    },
+    {
+      "term": "bulwark",
+      "gloss": "A defensive wall; here the general is the state's chief protection and support.",
+      "kind": "word",
+      "aliases": [
+        "brace"
+      ]
+    },
+    {
+      "term": "hobbling",
+      "gloss": "Crippling or tying down, as one ties a horse's legs to keep it from moving freely.",
+      "kind": "word"
+    },
+    {
+      "term": "acme",
+      "gloss": "The highest point of excellence.",
+      "kind": "word"
+    },
+    {
+      "term": "ken",
+      "gloss": "The range of what a person can see or understand.",
+      "kind": "word"
+    },
+    {
+      "term": "van",
+      "gloss": "The front part of an army.",
+      "kind": "word"
+    },
+    {
+      "term": "succour",
+      "gloss": "To bring help to someone in difficulty.",
+      "kind": "word"
+    },
+    {
+      "term": "machinations",
+      "gloss": "Secret schemes and plots.",
+      "kind": "word"
+    },
+    {
+      "term": "flying column",
+      "gloss": "A small, lightly equipped force sent ahead to move fast.",
+      "kind": "word"
+    },
+    {
+      "term": "specious allurements",
+      "gloss": "Attractive offers that look good but are false.",
+      "kind": "word"
+    },
+    {
+      "term": "over-solicitude",
+      "gloss": "Too much anxious concern.",
+      "kind": "word"
+    },
+    {
+      "term": "ambuscade",
+      "gloss": "An ambush.",
+      "kind": "word"
+    },
+    {
+      "term": "betokens",
+      "gloss": "Is a sign of.",
+      "kind": "word"
+    },
+    {
+      "term": "circumspection",
+      "gloss": "Caution and careful watching from all sides.",
+      "kind": "word"
+    },
+    {
+      "term": "sedition",
+      "gloss": "Stirrings of revolt against authority.",
+      "kind": "word"
+    },
+    {
+      "term": "disaffection",
+      "gloss": "Discontent and loss of loyalty among the troops.",
+      "kind": "word"
+    },
+    {
+      "term": "sally forth",
+      "gloss": "To rush out from a position to attack.",
+      "kind": "word"
+    },
+    {
+      "term": "forestall",
+      "gloss": "To get there or act first, so as to block someone.",
+      "kind": "word"
+    },
+    {
+      "term": "tortuous",
+      "gloss": "Full of twists and turns.",
+      "kind": "word"
+    },
+    {
+      "term": "forays",
+      "gloss": "Quick raids into enemy country.",
+      "kind": "word"
+    },
+    {
+      "term": "qui vive",
+      "gloss": "On the qui vive means alert and watchful; the phrase comes from a French sentry's challenge.",
+      "kind": "word"
+    },
+    {
+      "term": "brought to bay",
+      "gloss": "Cornered with no escape, like a hunted animal forced to turn and fight.",
+      "kind": "word"
+    },
+    {
+      "term": "windward",
+      "gloss": "The side the wind is blowing from.",
+      "kind": "word",
+      "aliases": [
+        "upwind"
+      ]
+    },
+    {
+      "term": "leeward",
+      "gloss": "The side the wind is blowing toward.",
+      "kind": "word",
+      "aliases": [
+        "downwind"
+      ]
+    },
+    {
+      "term": "magazines",
+      "gloss": "Storehouses for weapons and military supplies.",
+      "kind": "word",
+      "aliases": [
+        "arsenals"
+      ]
+    },
+    {
+      "term": "emoluments",
+      "gloss": "Pay and other rewards for service.",
+      "kind": "word"
+    },
+    {
+      "term": "aides-de- camp",
+      "gloss": "Officers who serve as a general's personal assistants.",
+      "kind": "word"
+    },
+    {
+      "term": "sagacity",
+      "gloss": "Keen judgment and insight.",
+      "kind": "word"
+    },
+    {
+      "term": "choleric",
+      "gloss": "Quick to anger.",
+      "kind": "word"
+    }
+  ]
+}

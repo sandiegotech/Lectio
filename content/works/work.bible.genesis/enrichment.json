@@ -1,0 +1,4210 @@
+{
+  "workId": "work.bible.genesis",
+  "glossary": [
+    {
+      "term": "God",
+      "gloss": "The one creator of heaven and earth, who makes the world, judges it, and makes promises to Noah, Abraham and their descendants.",
+      "kind": "god"
+    },
+    {
+      "term": "LORD",
+      "gloss": "The printed form that stands for Yahweh, the personal name of God in Hebrew. In lower case, \"lord\" is instead a respectful address to a master or husband.",
+      "kind": "god",
+      "aliases": [
+        "Lord GOD"
+      ]
+    },
+    {
+      "term": "Spirit of God",
+      "gloss": "The presence of God moving over the waters before creation; the Hebrew word can mean spirit, breath or wind.",
+      "kind": "god",
+      "aliases": [
+        "breath of God"
+      ]
+    },
+    {
+      "term": "most high God",
+      "gloss": "The title for God used by Melchizedek and Abram, meaning God above all others, maker or owner of heaven and earth.",
+      "kind": "god",
+      "aliases": [
+        "God Most High"
+      ]
+    },
+    {
+      "term": "Almighty God",
+      "gloss": "A name God gives himself to Abram (El Shaddai in Hebrew), usually understood to mean God the all-powerful.",
+      "kind": "god",
+      "aliases": [
+        "El Shaddai"
+      ]
+    },
+    {
+      "term": "everlasting God",
+      "gloss": "The title under which Abraham calls on God at Beersheba, meaning the God who endures forever.",
+      "kind": "god"
+    },
+    {
+      "term": "El-roi",
+      "gloss": "Hagar's name for God after his messenger finds her in the wilderness, meaning the God who sees me.",
+      "kind": "god"
+    },
+    {
+      "term": "Judge of all the earth",
+      "gloss": "Abraham's title for God as he pleads that the righteous in Sodom not be destroyed with the wicked.",
+      "kind": "god"
+    },
+    {
+      "term": "Adam",
+      "gloss": "The first man, formed from the dust of the ground and placed in the garden of Eden. His name is related to Hebrew words for humankind and ground.",
+      "kind": "person"
+    },
+    {
+      "term": "Eve",
+      "gloss": "The first woman and Adam's wife, named as the mother of all the living.",
+      "kind": "person"
+    },
+    {
+      "term": "Cain",
+      "gloss": "The first son of Adam and Eve, a farmer who kills his brother Abel and is sent away as a wanderer.",
+      "kind": "person"
+    },
+    {
+      "term": "Abel",
+      "gloss": "The second son of Adam and Eve, a shepherd whose offering God accepts and who is killed by Cain.",
+      "kind": "person"
+    },
+    {
+      "term": "Enoch",
+      "gloss": "The name of Cain's son, after whom Cain names a city, and of a later descendant of Seth who walked with God and was taken by him.",
+      "kind": "person"
+    },
+    {
+      "term": "Irad",
+      "gloss": "Son of Enoch and grandson of Cain.",
+      "kind": "person"
+    },
+    {
+      "term": "Mehujael",
+      "gloss": "Son of Irad in Cain's line.",
+      "kind": "person"
+    },
+    {
+      "term": "Methusael",
+      "gloss": "Descendant of Cain and father of Lamech.",
+      "kind": "person",
+      "aliases": [
+        "Methushael"
+      ]
+    },
+    {
+      "term": "Lamech",
+      "gloss": "A descendant of Cain who took two wives and boasted of killing; also the name of Noah's father in the line of Seth.",
+      "kind": "person"
+    },
+    {
+      "term": "Adah",
+      "gloss": "One of the two wives of Cain's descendant Lamech, mother of Jabal and Jubal.",
+      "kind": "person"
+    },
+    {
+      "term": "Zillah",
+      "gloss": "One of the two wives of Cain's descendant Lamech, mother of Tubalcain and Naamah.",
+      "kind": "person"
+    },
+    {
+      "term": "Jabal",
+      "gloss": "Son of Lamech and Adah, the forefather of tent-dwelling herdsmen.",
+      "kind": "person"
+    },
+    {
+      "term": "Jubal",
+      "gloss": "Son of Lamech and Adah, the forefather of those who play stringed and wind instruments.",
+      "kind": "person"
+    },
+    {
+      "term": "Tubalcain",
+      "gloss": "Son of Lamech and Zillah, a worker in bronze and iron.",
+      "kind": "person",
+      "aliases": [
+        "Tubal-cain"
+      ]
+    },
+    {
+      "term": "Naamah",
+      "gloss": "Sister of Tubalcain and daughter of Lamech.",
+      "kind": "person"
+    },
+    {
+      "term": "Seth",
+      "gloss": "The son born to Adam and Eve after Abel's death, through whom the line to Noah runs.",
+      "kind": "person"
+    },
+    {
+      "term": "Enos",
+      "gloss": "Son of Seth, in whose time people began to call on the name of the LORD.",
+      "kind": "person",
+      "aliases": [
+        "Enosh"
+      ]
+    },
+    {
+      "term": "Cainan",
+      "gloss": "Son of Enos in the line from Adam to Noah.",
+      "kind": "person",
+      "aliases": [
+        "Kenan"
+      ]
+    },
+    {
+      "term": "Mahalaleel",
+      "gloss": "Son of Cainan in the line from Adam to Noah.",
+      "kind": "person",
+      "aliases": [
+        "Mahalalel"
+      ]
+    },
+    {
+      "term": "Jared",
+      "gloss": "Son of Mahalaleel and father of Enoch.",
+      "kind": "person"
+    },
+    {
+      "term": "Methuselah",
+      "gloss": "Son of Enoch and grandfather of Noah, who lived 969 years, the longest life recorded here.",
+      "kind": "person"
+    },
+    {
+      "term": "Noah",
+      "gloss": "The righteous man who builds the ark at God's command and survives the flood with his family and the animals.",
+      "kind": "person"
+    },
+    {
+      "term": "Shem",
+      "gloss": "Noah's son, ancestor of Abram and of the peoples counted as his descendants in chapter 10.",
+      "kind": "person"
+    },
+    {
+      "term": "Ham",
+      "gloss": "Noah's son and father of Canaan. In chapter 14 the same spelling names a place where the Zuzim are defeated.",
+      "kind": "person"
+    },
+    {
+      "term": "Japheth",
+      "gloss": "Noah's son, ancestor of peoples who spread to the coastlands.",
+      "kind": "person"
+    },
+    {
+      "term": "Gomer",
+      "gloss": "A son of Japheth.",
+      "kind": "person"
+    },
+    {
+      "term": "Magog",
+      "gloss": "A son of Japheth.",
+      "kind": "person"
+    },
+    {
+      "term": "Madai",
+      "gloss": "A son of Japheth, usually linked with the Medes.",
+      "kind": "person"
+    },
+    {
+      "term": "Javan",
+      "gloss": "A son of Japheth, whose name is the Hebrew word for the Greeks.",
+      "kind": "person"
+    },
+    {
+      "term": "Tubal",
+      "gloss": "A son of Japheth.",
+      "kind": "person"
+    },
+    {
+      "term": "Meshech",
+      "gloss": "A son of Japheth.",
+      "kind": "person"
+    },
+    {
+      "term": "Tiras",
+      "gloss": "A son of Japheth.",
+      "kind": "person"
+    },
+    {
+      "term": "Ashkenaz",
+      "gloss": "A son of Gomer.",
+      "kind": "person"
+    },
+    {
+      "term": "Riphath",
+      "gloss": "A son of Gomer.",
+      "kind": "person"
+    },
+    {
+      "term": "Togarmah",
+      "gloss": "A son of Gomer.",
+      "kind": "person"
+    },
+    {
+      "term": "Elishah",
+      "gloss": "A son of Javan.",
+      "kind": "person"
+    },
+    {
+      "term": "Tarshish",
+      "gloss": "A son of Javan in the list of nations.",
+      "kind": "person"
+    },
+    {
+      "term": "Kittim",
+      "gloss": "Descendants of Javan, a name the Bible elsewhere links with Cyprus and the lands to the west.",
+      "kind": "people"
+    },
+    {
+      "term": "Dodanim",
+      "gloss": "Descendants of Javan; the name appears in two spellings, Dodanim and Rodanim.",
+      "kind": "people",
+      "aliases": [
+        "Rodanim"
+      ]
+    },
+    {
+      "term": "Gentiles",
+      "gloss": "A King James word for the nations descended from Japheth, peoples outside the line later called Israel.",
+      "kind": "people"
+    },
+    {
+      "term": "Cush",
+      "gloss": "A son of Ham and father of Nimrod. The land named Cush, which the river Gihon winds through, is called Ethiopia in the King James.",
+      "kind": "person"
+    },
+    {
+      "term": "Mizraim",
+      "gloss": "A son of Ham whose name is the Hebrew word for Egypt.",
+      "kind": "person"
+    },
+    {
+      "term": "Phut",
+      "gloss": "A son of Ham, called Put in modern translations.",
+      "kind": "person"
+    },
+    {
+      "term": "Canaan",
+      "gloss": "The land promised to Abraham, Isaac, and Jacob, roughly the region between the Jordan and the Mediterranean.",
+      "kind": "place"
+    },
+    {
+      "term": "Seba",
+      "gloss": "A son of Cush.",
+      "kind": "person"
+    },
+    {
+      "term": "Sabtah",
+      "gloss": "A son of Cush.",
+      "kind": "person"
+    },
+    {
+      "term": "Raamah",
+      "gloss": "A son of Cush and father of Sheba and Dedan.",
+      "kind": "person"
+    },
+    {
+      "term": "Sabtechah",
+      "gloss": "A son of Cush.",
+      "kind": "person",
+      "aliases": [
+        "Sabteca"
+      ]
+    },
+    {
+      "term": "Sheba",
+      "gloss": "A name borne by more than one man in these family lists: a son of Raamah, of Joktan and of Jokshan.",
+      "kind": "person"
+    },
+    {
+      "term": "Dedan",
+      "gloss": "A name in these family lists for a son of Raamah and later for a son of Jokshan.",
+      "kind": "person"
+    },
+    {
+      "term": "Nimrod",
+      "gloss": "Son of Cush, remembered as the first mighty man on earth, a great hunter and the founder of a kingdom.",
+      "kind": "person"
+    },
+    {
+      "term": "Babel",
+      "gloss": "The city with the great tower, where the LORD confuses human language; it is the Hebrew name for Babylon.",
+      "kind": "place"
+    },
+    {
+      "term": "Erech",
+      "gloss": "A city in Nimrod's kingdom, known to historians as Uruk in Mesopotamia.",
+      "kind": "place"
+    },
+    {
+      "term": "Accad",
+      "gloss": "A city in Nimrod's kingdom in Mesopotamia.",
+      "kind": "place",
+      "aliases": [
+        "Akkad"
+      ]
+    },
+    {
+      "term": "Calneh",
+      "gloss": "A city in Nimrod's kingdom.",
+      "kind": "place"
+    },
+    {
+      "term": "Shinar",
+      "gloss": "The plain in Mesopotamia, the region of Babylon, where the tower of Babel is built.",
+      "kind": "place"
+    },
+    {
+      "term": "Asshur",
+      "gloss": "A name tied to Assyria: one who goes out to build Nineveh, and a son of Shem.",
+      "kind": "person"
+    },
+    {
+      "term": "Nineveh",
+      "gloss": "A city built in Assyria, later the capital of the Assyrian empire.",
+      "kind": "place"
+    },
+    {
+      "term": "Rehoboth",
+      "gloss": "A well Isaac names for the room God has made, since no one quarrels over it. A town of the same name appears in the list of Edom's kings.",
+      "kind": "place",
+      "aliases": [
+        "Rehoboth-Ir",
+        "Rehoboth-on-the-River"
+      ]
+    },
+    {
+      "term": "Calah",
+      "gloss": "A city built in Assyria.",
+      "kind": "place"
+    },
+    {
+      "term": "Resen",
+      "gloss": "A city built between Nineveh and Calah.",
+      "kind": "place"
+    },
+    {
+      "term": "Ludim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Ludites"
+      ]
+    },
+    {
+      "term": "Anamim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Anamites"
+      ]
+    },
+    {
+      "term": "Lehabim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Lehabites"
+      ]
+    },
+    {
+      "term": "Naphtuhim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Naphtuhites"
+      ]
+    },
+    {
+      "term": "Pathrusim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Pathrusites"
+      ]
+    },
+    {
+      "term": "Casluhim",
+      "gloss": "A people descended from Mizraim, from whom the text says the Philistines came.",
+      "kind": "people",
+      "aliases": [
+        "Casluhites"
+      ]
+    },
+    {
+      "term": "Philistim",
+      "gloss": "A people living on the southern coast of Canaan, whose king in Abraham's story is Abimelech.",
+      "kind": "people"
+    },
+    {
+      "term": "Caphtorim",
+      "gloss": "A people descended from Mizraim (Egypt).",
+      "kind": "people",
+      "aliases": [
+        "Caphtorites"
+      ]
+    },
+    {
+      "term": "Sidon",
+      "gloss": "Canaan's firstborn son, and the coastal city of that name marking the Canaanite border.",
+      "kind": "place"
+    },
+    {
+      "term": "Heth",
+      "gloss": "The ancestor of the Hittites. The daughters of Heth are the local Hittite women, and the children of Heth are the Hittites.",
+      "kind": "people"
+    },
+    {
+      "term": "Jebusite",
+      "gloss": "A people of Canaan descended from Canaan, later associated with Jerusalem.",
+      "kind": "people",
+      "aliases": [
+        "Jebusites"
+      ]
+    },
+    {
+      "term": "Amorite",
+      "gloss": "A people of Canaan and the surrounding hills, among those whose land is promised to Abram.",
+      "kind": "people",
+      "aliases": [
+        "Amorites"
+      ]
+    },
+    {
+      "term": "Girgasite",
+      "gloss": "A people of Canaan among those whose land is promised to Abram.",
+      "kind": "people",
+      "aliases": [
+        "Girgashites"
+      ]
+    },
+    {
+      "term": "Hivite",
+      "gloss": "A member of one of the peoples living in Canaan, such as Hamor of Shechem.",
+      "kind": "people",
+      "aliases": [
+        "Hivites"
+      ]
+    },
+    {
+      "term": "Arkite",
+      "gloss": "A people descended from Canaan.",
+      "kind": "people",
+      "aliases": [
+        "Arkites"
+      ]
+    },
+    {
+      "term": "Sinite",
+      "gloss": "A people descended from Canaan.",
+      "kind": "people",
+      "aliases": [
+        "Sinites"
+      ]
+    },
+    {
+      "term": "Arvadite",
+      "gloss": "A people descended from Canaan.",
+      "kind": "people",
+      "aliases": [
+        "Arvadites"
+      ]
+    },
+    {
+      "term": "Zemarite",
+      "gloss": "A people descended from Canaan.",
+      "kind": "people",
+      "aliases": [
+        "Zemarites"
+      ]
+    },
+    {
+      "term": "Hamathite",
+      "gloss": "A people descended from Canaan.",
+      "kind": "people",
+      "aliases": [
+        "Hamathites"
+      ]
+    },
+    {
+      "term": "Canaanites",
+      "gloss": "The people already living in Canaan. The family of Abraham avoids marrying among them.",
+      "kind": "people",
+      "aliases": [
+        "Canaanite",
+        "Canaanitish"
+      ]
+    },
+    {
+      "term": "Gerar",
+      "gloss": "A town and valley in the south of Canaan ruled by Abimelech, where Isaac lives during a famine.",
+      "kind": "place"
+    },
+    {
+      "term": "Gaza",
+      "gloss": "A city near the coast marking the southern edge of Canaanite territory.",
+      "kind": "place"
+    },
+    {
+      "term": "Sodom",
+      "gloss": "A city of the Jordan plain where Lot settles, destroyed by fire from heaven for its wickedness.",
+      "kind": "place"
+    },
+    {
+      "term": "Gomorrah",
+      "gloss": "A city of the Jordan plain destroyed along with Sodom.",
+      "kind": "place"
+    },
+    {
+      "term": "Admah",
+      "gloss": "A city of the plain, allied with Sodom.",
+      "kind": "place"
+    },
+    {
+      "term": "Zeboim",
+      "gloss": "A city of the plain, allied with Sodom.",
+      "kind": "place",
+      "aliases": [
+        "Zeboiim"
+      ]
+    },
+    {
+      "term": "Lasha",
+      "gloss": "A place marking the edge of Canaanite territory.",
+      "kind": "place"
+    },
+    {
+      "term": "Eber",
+      "gloss": "A descendant of Shem and ancestor of Abram; the word Hebrew is often connected with his name.",
+      "kind": "person"
+    },
+    {
+      "term": "Elam",
+      "gloss": "A son of Shem, and the land east of Mesopotamia ruled by King Chedorlaomer.",
+      "kind": "person"
+    },
+    {
+      "term": "Arphaxad",
+      "gloss": "A son of Shem in the line leading to Abram.",
+      "kind": "person",
+      "aliases": [
+        "Arpachshad"
+      ]
+    },
+    {
+      "term": "Lud",
+      "gloss": "A son of Shem.",
+      "kind": "person"
+    },
+    {
+      "term": "Aram",
+      "gloss": "A son of Shem, linked with the Arameans of Syria; also the name of a grandson of Nahor.",
+      "kind": "person"
+    },
+    {
+      "term": "Uz",
+      "gloss": "A name borne by a son of Aram and by Nahor's firstborn son.",
+      "kind": "person",
+      "aliases": [
+        "Huz"
+      ]
+    },
+    {
+      "term": "Hul",
+      "gloss": "A son of Aram.",
+      "kind": "person"
+    },
+    {
+      "term": "Gether",
+      "gloss": "A son of Aram.",
+      "kind": "person"
+    },
+    {
+      "term": "Mash",
+      "gloss": "A son of Aram.",
+      "kind": "person"
+    },
+    {
+      "term": "Salah",
+      "gloss": "Son of Arphaxad and father of Eber.",
+      "kind": "person"
+    },
+    {
+      "term": "Peleg",
+      "gloss": "Son of Eber, in whose days the earth was divided; his name sounds like the Hebrew for division.",
+      "kind": "person"
+    },
+    {
+      "term": "Joktan",
+      "gloss": "Son of Eber and brother of Peleg.",
+      "kind": "person"
+    },
+    {
+      "term": "Almodad",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Sheleph",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Hazarmaveth",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Jerah",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Hadoram",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Uzal",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Diklah",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Obal",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Abimael",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Ophir",
+      "gloss": "A son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Havilah",
+      "gloss": "A land with good gold near Eden, and also a name in the family lists for a son of Cush and a son of Joktan.",
+      "kind": "person"
+    },
+    {
+      "term": "Jobab",
+      "gloss": "A king of Edom, from Bozrah.",
+      "kind": "person"
+    },
+    {
+      "term": "Mesha",
+      "gloss": "One end of the territory where Joktan's sons lived.",
+      "kind": "place"
+    },
+    {
+      "term": "Sephar",
+      "gloss": "A place in the eastern hill country at one end of the territory of Joktan's sons.",
+      "kind": "place"
+    },
+    {
+      "term": "Reu",
+      "gloss": "Son of Peleg in the line from Shem to Abram.",
+      "kind": "person"
+    },
+    {
+      "term": "Serug",
+      "gloss": "Son of Reu and great-grandfather of Abram.",
+      "kind": "person"
+    },
+    {
+      "term": "Nahor",
+      "gloss": "The name of Abram's grandfather and also of Abram's brother, Milcah's husband; a city is named for him too.",
+      "kind": "person"
+    },
+    {
+      "term": "Terah",
+      "gloss": "Father of Abram, who leads the family out of Ur and dies in Haran.",
+      "kind": "person"
+    },
+    {
+      "term": "Abram",
+      "gloss": "Terah's son, called by God to leave his country for Canaan; God later renames him Abraham.",
+      "kind": "person"
+    },
+    {
+      "term": "Abraham",
+      "gloss": "Father of Isaac and the first to receive God's promise of land, many descendants, and blessing for the nations. He has died before these chapters.",
+      "kind": "person"
+    },
+    {
+      "term": "Haran",
+      "gloss": "Abram's brother, who is Lot's father and dies in Ur; also the city in upper Mesopotamia where Terah's family settles.",
+      "kind": "person"
+    },
+    {
+      "term": "Lot",
+      "gloss": "Abram's nephew, who travels with him, settles in Sodom and escapes its destruction.",
+      "kind": "person"
+    },
+    {
+      "term": "Sarai",
+      "gloss": "Abram's wife, unable to have children for many years, later renamed Sarah.",
+      "kind": "person"
+    },
+    {
+      "term": "Sarah",
+      "gloss": "The new name of Sarai, Abraham's wife, who gives birth to Isaac in old age.",
+      "kind": "person"
+    },
+    {
+      "term": "Milcah",
+      "gloss": "Daughter of Haran and wife of Nahor, grandmother of Rebekah.",
+      "kind": "person"
+    },
+    {
+      "term": "Iscah",
+      "gloss": "Daughter of Haran and sister of Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Ur of the Chaldees",
+      "gloss": "The Mesopotamian city where Abram's family began before setting out for Canaan.",
+      "kind": "place",
+      "aliases": [
+        "Ur of the Chaldeans"
+      ]
+    },
+    {
+      "term": "Chaldees",
+      "gloss": "A people of southern Mesopotamia, named here to identify the city of Ur.",
+      "kind": "people",
+      "aliases": [
+        "Chaldeans"
+      ]
+    },
+    {
+      "term": "Sichem",
+      "gloss": "A place in the middle of Canaan where the LORD appears to Abram and he builds an altar.",
+      "kind": "place"
+    },
+    {
+      "term": "plain of Moreh",
+      "gloss": "A landmark near Shechem, a great tree in modern translations, where Abram first stops in Canaan.",
+      "kind": "place",
+      "aliases": [
+        "oak of Moreh"
+      ]
+    },
+    {
+      "term": "Bethel",
+      "gloss": "Meaning house of God, the name Jacob gives the place where he dreams of the ladder, and where he later builds an altar.",
+      "kind": "place"
+    },
+    {
+      "term": "Hai",
+      "gloss": "A town just east of Bethel.",
+      "kind": "place",
+      "aliases": [
+        "Ai"
+      ]
+    },
+    {
+      "term": "Negev",
+      "gloss": "The dry country in the south of Canaan.",
+      "kind": "place"
+    },
+    {
+      "term": "Egypt",
+      "gloss": "The great kingdom on the Nile, where Joseph is taken as a slave and where Jacob's family settles during the famine.",
+      "kind": "place"
+    },
+    {
+      "term": "Egyptians",
+      "gloss": "The people of Egypt, where Joseph rises to power and Jacob's family settles.",
+      "kind": "people",
+      "aliases": [
+        "Egyptian"
+      ]
+    },
+    {
+      "term": "Pharaoh",
+      "gloss": "The title of the king of Egypt. The one in this story raises Joseph from prison to govern the country.",
+      "kind": "person"
+    },
+    {
+      "term": "Perizzite",
+      "gloss": "A people living in Canaan in Abram's time.",
+      "kind": "people"
+    },
+    {
+      "term": "Jordan",
+      "gloss": "The river of the eastern side of Canaan, whose well-watered plain Lot chooses.",
+      "kind": "place"
+    },
+    {
+      "term": "Zoar",
+      "gloss": "A small town of the plain, also called Bela, where Lot flees from Sodom.",
+      "kind": "place"
+    },
+    {
+      "term": "Mamre",
+      "gloss": "A place near Hebron, known for its great trees, where Abraham lives; also the name of an Amorite ally of Abram.",
+      "kind": "place"
+    },
+    {
+      "term": "Hebron",
+      "gloss": "A town in the hills of southern Canaan where Isaac dies and from which Joseph is sent to find his brothers.",
+      "kind": "place"
+    },
+    {
+      "term": "Amraphel",
+      "gloss": "King of Shinar, one of the four kings who make war on the cities of the plain.",
+      "kind": "person"
+    },
+    {
+      "term": "Arioch",
+      "gloss": "King of Ellasar, one of the four invading kings.",
+      "kind": "person"
+    },
+    {
+      "term": "Ellasar",
+      "gloss": "The kingdom ruled by Arioch.",
+      "kind": "place"
+    },
+    {
+      "term": "Chedorlaomer",
+      "gloss": "King of Elam and leader of the four kings, defeated by Abram after he carries off Lot.",
+      "kind": "person"
+    },
+    {
+      "term": "Tidal",
+      "gloss": "A king who fights alongside Chedorlaomer, called king of nations or of Goiim.",
+      "kind": "person"
+    },
+    {
+      "term": "Goiim",
+      "gloss": "The people ruled by King Tidal; the Hebrew word means nations.",
+      "kind": "people"
+    },
+    {
+      "term": "Bera",
+      "gloss": "King of Sodom.",
+      "kind": "person"
+    },
+    {
+      "term": "Birsha",
+      "gloss": "King of Gomorrah.",
+      "kind": "person"
+    },
+    {
+      "term": "Shinab",
+      "gloss": "King of Admah.",
+      "kind": "person"
+    },
+    {
+      "term": "Shemeber",
+      "gloss": "King of Zeboiim.",
+      "kind": "person"
+    },
+    {
+      "term": "vale of Siddim",
+      "gloss": "The valley full of tar pits where the battle of the kings is fought, identified with the Salt Sea.",
+      "kind": "place",
+      "aliases": [
+        "Valley of Siddim"
+      ]
+    },
+    {
+      "term": "salt sea",
+      "gloss": "The very salty lake at the south end of the Jordan, now called the Dead Sea.",
+      "kind": "place"
+    },
+    {
+      "term": "Rephaims",
+      "gloss": "An early people of the region, remembered elsewhere in the Bible as giants.",
+      "kind": "people",
+      "aliases": [
+        "Rephaim"
+      ]
+    },
+    {
+      "term": "Ashteroth Karnaim",
+      "gloss": "The place where the invading kings defeat the Rephaim.",
+      "kind": "place",
+      "aliases": [
+        "Ashteroth-karnaim"
+      ]
+    },
+    {
+      "term": "Zuzims",
+      "gloss": "An early people defeated by Chedorlaomer and his allies.",
+      "kind": "people",
+      "aliases": [
+        "Zuzim"
+      ]
+    },
+    {
+      "term": "Emins",
+      "gloss": "An early people defeated by Chedorlaomer and his allies.",
+      "kind": "people",
+      "aliases": [
+        "Emim"
+      ]
+    },
+    {
+      "term": "Shaveh Kiriathaim",
+      "gloss": "The place where the invading kings defeat the Emim.",
+      "kind": "place",
+      "aliases": [
+        "Shaveh-kiriathaim"
+      ]
+    },
+    {
+      "term": "Horites",
+      "gloss": "The people who lived in the hill country of Seir before Esau's descendants.",
+      "kind": "people",
+      "aliases": [
+        "Horite"
+      ]
+    },
+    {
+      "term": "Seir",
+      "gloss": "The Horite ancestor whose sons lived in the land later taken by Edom. The same name is given to that hill country.",
+      "kind": "person"
+    },
+    {
+      "term": "Elparan",
+      "gloss": "A place at the edge of the wilderness reached by the invading kings.",
+      "kind": "place",
+      "aliases": [
+        "El-paran"
+      ]
+    },
+    {
+      "term": "Enmishpat",
+      "gloss": "Another name for Kadesh.",
+      "kind": "place",
+      "aliases": [
+        "En-mishpat"
+      ]
+    },
+    {
+      "term": "Kadesh",
+      "gloss": "An oasis in the wilderness south of Canaan.",
+      "kind": "place"
+    },
+    {
+      "term": "Amalekites",
+      "gloss": "A desert people whose country the invading kings attack.",
+      "kind": "people"
+    },
+    {
+      "term": "Hazezontamar",
+      "gloss": "A settlement of Amorites attacked by the invading kings.",
+      "kind": "place",
+      "aliases": [
+        "Hazazon-tamar"
+      ]
+    },
+    {
+      "term": "Eshcol",
+      "gloss": "An Amorite ally of Abram, brother of Mamre.",
+      "kind": "person"
+    },
+    {
+      "term": "Aner",
+      "gloss": "An Amorite ally of Abram, brother of Mamre.",
+      "kind": "person"
+    },
+    {
+      "term": "Hebrew",
+      "gloss": "The description given to Abram, marking him as an outsider in Canaan; often connected with his ancestor Eber.",
+      "kind": "people",
+      "aliases": [
+        "Hebrews"
+      ]
+    },
+    {
+      "term": "Dan",
+      "gloss": "Jacob's son by Bilhah, whose name Rachel links to God judging her case.",
+      "kind": "person"
+    },
+    {
+      "term": "Hobah",
+      "gloss": "A place north of Damascus where Abram's pursuit ends.",
+      "kind": "place"
+    },
+    {
+      "term": "Damascus",
+      "gloss": "An ancient city in Syria, also the home of Abram's steward Eliezer.",
+      "kind": "place"
+    },
+    {
+      "term": "valley of Shaveh",
+      "gloss": "The valley, also called the King's Valley, where the king of Sodom meets Abram.",
+      "kind": "place"
+    },
+    {
+      "term": "king’s dale",
+      "gloss": "Another name for the valley of Shaveh.",
+      "kind": "place",
+      "aliases": [
+        "King's Valley"
+      ]
+    },
+    {
+      "term": "Melchizedek",
+      "gloss": "King of Salem and priest of the most high God, who brings bread and wine, blesses Abram and receives a tenth from him.",
+      "kind": "person"
+    },
+    {
+      "term": "Salem",
+      "gloss": "The city of King Melchizedek, traditionally identified with Jerusalem.",
+      "kind": "place"
+    },
+    {
+      "term": "Eliezer",
+      "gloss": "Abram's steward from Damascus, who stands to inherit if Abram has no child.",
+      "kind": "person"
+    },
+    {
+      "term": "Kenites",
+      "gloss": "A people whose land is promised to Abram's descendants.",
+      "kind": "people"
+    },
+    {
+      "term": "Kenizzites",
+      "gloss": "A people whose land is promised to Abram's descendants.",
+      "kind": "people"
+    },
+    {
+      "term": "Kadmonites",
+      "gloss": "A people whose land is promised to Abram's descendants; the name suggests easterners.",
+      "kind": "people"
+    },
+    {
+      "term": "Hittites",
+      "gloss": "In Abraham's story, the descendants of Heth living around Hebron, from whom he buys a burial cave.",
+      "kind": "people"
+    },
+    {
+      "term": "Hagar",
+      "gloss": "Sarai's Egyptian servant, who bears Ishmael to Abram and is later sent into the wilderness.",
+      "kind": "person"
+    },
+    {
+      "term": "Ishmael",
+      "gloss": "Abram's son by Hagar, promised to become a great nation; his name means God hears.",
+      "kind": "person"
+    },
+    {
+      "term": "Shur",
+      "gloss": "A wilderness region on the way toward Egypt.",
+      "kind": "place"
+    },
+    {
+      "term": "Beerlahairoi",
+      "gloss": "The well where God's messenger found Hagar, named for the God who sees; Isaac later lives nearby.",
+      "kind": "place",
+      "aliases": [
+        "Beer-lahai-roi",
+        "Lahairoi"
+      ]
+    },
+    {
+      "term": "Bered",
+      "gloss": "A place near the well where Hagar is found.",
+      "kind": "place"
+    },
+    {
+      "term": "Isaac",
+      "gloss": "Son of Abraham and father of Esau and Jacob. Now old and nearly blind, he passes on the family blessing and dies at Hebron.",
+      "kind": "person"
+    },
+    {
+      "term": "Abimelech",
+      "gloss": "The king of the Philistines at Gerar, who first orders that Isaac be left alone, then sends him away, and later makes a treaty with him.",
+      "kind": "person"
+    },
+    {
+      "term": "Beersheba",
+      "gloss": "A place in the far south of Canaan where Isaac settles and where God speaks to Jacob on the way to Egypt.",
+      "kind": "place"
+    },
+    {
+      "term": "Paran",
+      "gloss": "A wilderness south of Canaan where Ishmael grows up.",
+      "kind": "place"
+    },
+    {
+      "term": "Phichol",
+      "gloss": "The commander of Abimelech's army.",
+      "kind": "person",
+      "aliases": [
+        "Phicol"
+      ]
+    },
+    {
+      "term": "Moab",
+      "gloss": "Son of Lot and his older daughter, forefather of the Moabites.",
+      "kind": "people"
+    },
+    {
+      "term": "Moabites",
+      "gloss": "A people east of the Dead Sea, traced here to Lot's son Moab.",
+      "kind": "people"
+    },
+    {
+      "term": "Benammi",
+      "gloss": "Son of Lot and his younger daughter, forefather of the Ammonites.",
+      "kind": "person",
+      "aliases": [
+        "Ben-ammi"
+      ]
+    },
+    {
+      "term": "Ammon",
+      "gloss": "A people east of the Jordan, traced here to Lot's son Ben-ammi.",
+      "kind": "people",
+      "aliases": [
+        "Ammonites"
+      ]
+    },
+    {
+      "term": "Moriah",
+      "gloss": "The land with the mountain where God tells Abraham to offer Isaac.",
+      "kind": "place"
+    },
+    {
+      "term": "Jehovahjireh",
+      "gloss": "Abraham's name for the place where God supplied a ram instead of Isaac, meaning the LORD will see to it or provide.",
+      "kind": "place",
+      "aliases": [
+        "The LORD Will See"
+      ]
+    },
+    {
+      "term": "Buz",
+      "gloss": "A son of Nahor and Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Kemuel",
+      "gloss": "A son of Nahor and Milcah, father of Aram.",
+      "kind": "person"
+    },
+    {
+      "term": "Chesed",
+      "gloss": "A son of Nahor and Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Hazo",
+      "gloss": "A son of Nahor and Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Pildash",
+      "gloss": "A son of Nahor and Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Jidlaph",
+      "gloss": "A son of Nahor and Milcah.",
+      "kind": "person"
+    },
+    {
+      "term": "Bethuel",
+      "gloss": "Son of Nahor and Milcah, father of Rebekah and Laban.",
+      "kind": "person"
+    },
+    {
+      "term": "Rebekah",
+      "gloss": "Isaac's wife and mother of Esau and Jacob. She favors Jacob and arranges for him to receive his father's blessing.",
+      "kind": "person"
+    },
+    {
+      "term": "Reumah",
+      "gloss": "Nahor's concubine.",
+      "kind": "person"
+    },
+    {
+      "term": "Tebah",
+      "gloss": "A son of Nahor by Reumah.",
+      "kind": "person"
+    },
+    {
+      "term": "Gaham",
+      "gloss": "A son of Nahor by Reumah.",
+      "kind": "person"
+    },
+    {
+      "term": "Thahash",
+      "gloss": "A child of Nahor by Reumah.",
+      "kind": "person",
+      "aliases": [
+        "Tahash"
+      ]
+    },
+    {
+      "term": "Maachah",
+      "gloss": "A child of Nahor by Reumah.",
+      "kind": "person",
+      "aliases": [
+        "Maacah"
+      ]
+    },
+    {
+      "term": "Kirjatharba",
+      "gloss": "An older name for Hebron, where Sarah dies.",
+      "kind": "place",
+      "aliases": [
+        "Kiriath-arba"
+      ]
+    },
+    {
+      "term": "Ephron",
+      "gloss": "The Hittite who sold Abraham the field and cave used as the family tomb.",
+      "kind": "person"
+    },
+    {
+      "term": "Zohar",
+      "gloss": "Father of Ephron the Hittite.",
+      "kind": "person"
+    },
+    {
+      "term": "Machpelah",
+      "gloss": "The field with a cave near Mamre that Abraham bought as the family burial place.",
+      "kind": "place"
+    },
+    {
+      "term": "Mesopotamia",
+      "gloss": "The land between the great rivers, where Abraham's relatives live and his servant goes to find Isaac a wife.",
+      "kind": "place",
+      "aliases": [
+        "Aram-naharaim"
+      ]
+    },
+    {
+      "term": "Laban",
+      "gloss": "Rebekah's brother in Haran, father of Leah and Rachel. He employs Jacob for twenty years and repeatedly changes the terms.",
+      "kind": "person"
+    },
+    {
+      "term": "Keturah",
+      "gloss": "The wife Abraham takes late in life, mother of six of his sons.",
+      "kind": "person"
+    },
+    {
+      "term": "Zimran",
+      "gloss": "A son of Abraham and Keturah.",
+      "kind": "person"
+    },
+    {
+      "term": "Jokshan",
+      "gloss": "A son of Abraham and Keturah.",
+      "kind": "person"
+    },
+    {
+      "term": "Medan",
+      "gloss": "A son of Abraham and Keturah.",
+      "kind": "person"
+    },
+    {
+      "term": "Midian",
+      "gloss": "A desert region or people south and east of Canaan, defeated by an Edomite king.",
+      "kind": "place"
+    },
+    {
+      "term": "Ishbak",
+      "gloss": "A son of Abraham and Keturah.",
+      "kind": "person"
+    },
+    {
+      "term": "Shuah",
+      "gloss": "A Canaanite connected with Judah's wife: the modern English edition makes Shua her father, while the King James wording can be read either way.",
+      "kind": "person",
+      "aliases": [
+        "Shua"
+      ]
+    },
+    {
+      "term": "Asshurim",
+      "gloss": "A people descended from Dedan.",
+      "kind": "people"
+    },
+    {
+      "term": "Letushim",
+      "gloss": "A people descended from Dedan.",
+      "kind": "people"
+    },
+    {
+      "term": "Leummim",
+      "gloss": "A people descended from Dedan.",
+      "kind": "people"
+    },
+    {
+      "term": "Ephah",
+      "gloss": "A son of Midian.",
+      "kind": "person"
+    },
+    {
+      "term": "Epher",
+      "gloss": "A son of Midian.",
+      "kind": "person"
+    },
+    {
+      "term": "Hanoch",
+      "gloss": "A son of Midian.",
+      "kind": "person"
+    },
+    {
+      "term": "Abidah",
+      "gloss": "A son of Midian.",
+      "kind": "person",
+      "aliases": [
+        "Abida"
+      ]
+    },
+    {
+      "term": "Eldaah",
+      "gloss": "A son of Midian.",
+      "kind": "person"
+    },
+    {
+      "term": "Nebajoth",
+      "gloss": "Ishmael's son, brother of Esau's Ishmaelite wife.",
+      "kind": "person",
+      "aliases": [
+        "Nebaioth"
+      ]
+    },
+    {
+      "term": "Kedar",
+      "gloss": "A son of Ishmael, whose name later stands for a desert people.",
+      "kind": "person"
+    },
+    {
+      "term": "Adbeel",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Mibsam",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Mishma",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Dumah",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Massa",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Hadar",
+      "gloss": "The last king named in the list of Edom's rulers.",
+      "kind": "person"
+    },
+    {
+      "term": "Tema",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Jetur",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Naphish",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Kedemah",
+      "gloss": "A son of Ishmael.",
+      "kind": "person"
+    },
+    {
+      "term": "Padanaram",
+      "gloss": "The region of upper Mesopotamia where Bethuel and Laban live.",
+      "kind": "place",
+      "aliases": [
+        "Paddan-aram",
+        "Padan",
+        "Paddan"
+      ]
+    },
+    {
+      "term": "Syrian",
+      "gloss": "The King James word for an Aramean, a people of the region northeast of Canaan. Laban and his family are called this.",
+      "kind": "people",
+      "aliases": [
+        "Aramean"
+      ]
+    },
+    {
+      "term": "Esau",
+      "gloss": "Jacob's older twin, a hunter, who loses the birthright and blessing to his brother. He becomes the ancestor of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Jacob",
+      "gloss": "Isaac's younger son, who gains Esau's birthright and blessing, works for Laban, and fathers the sons who become the tribes of Israel.",
+      "kind": "person"
+    },
+    {
+      "term": "Edom",
+      "gloss": "Another name for Esau, and also the land and nation that come from him, southeast of Canaan.",
+      "kind": "person"
+    },
+    {
+      "term": "Eden",
+      "gloss": "The region in the east where God plants the garden for the first people.",
+      "kind": "place"
+    },
+    {
+      "term": "Pison",
+      "gloss": "One of the four rivers flowing from Eden, winding around the land of Havilah.",
+      "kind": "place",
+      "aliases": [
+        "Pishon"
+      ]
+    },
+    {
+      "term": "Gihon",
+      "gloss": "One of the four rivers flowing from Eden, winding around the land of Cush.",
+      "kind": "place"
+    },
+    {
+      "term": "Hiddekel",
+      "gloss": "The third river from Eden, the Tigris of Mesopotamia.",
+      "kind": "place",
+      "aliases": [
+        "Tigris"
+      ]
+    },
+    {
+      "term": "Euphrates",
+      "gloss": "The great river of Mesopotamia, the fourth river from Eden and a boundary of the promised land.",
+      "kind": "place"
+    },
+    {
+      "term": "Ethiopia",
+      "gloss": "The King James rendering of Cush, the land the river Gihon winds through.",
+      "kind": "place"
+    },
+    {
+      "term": "Assyria",
+      "gloss": "A land in northern Mesopotamia along the Tigris.",
+      "kind": "place"
+    },
+    {
+      "term": "Nod",
+      "gloss": "The land east of Eden where Cain settles; the name means wandering.",
+      "kind": "place"
+    },
+    {
+      "term": "Ararat",
+      "gloss": "The mountain region where the ark comes to rest, in the area of ancient Armenia.",
+      "kind": "place"
+    },
+    {
+      "term": "covenant",
+      "gloss": "A solemn, binding agreement sealed by oath, such as the treaties Isaac makes with Abimelech and Jacob with Laban.",
+      "kind": "concept"
+    },
+    {
+      "term": "blessing",
+      "gloss": "Words spoken to pass on God's favor, prosperity, and rank. Once given by a father, it cannot be taken back.",
+      "kind": "concept",
+      "aliases": [
+        "bless",
+        "blessed",
+        "blessings"
+      ]
+    },
+    {
+      "term": "curse",
+      "gloss": "A solemn pronouncement of harm or loss upon someone or something.",
+      "kind": "concept",
+      "aliases": [
+        "cursed",
+        "curseth"
+      ]
+    },
+    {
+      "term": "image",
+      "gloss": "The way humankind is made to resemble God and represent him on earth.",
+      "kind": "concept",
+      "aliases": [
+        "likeness"
+      ]
+    },
+    {
+      "term": "dominion",
+      "gloss": "Authority to rule over something, given to humankind over the other creatures.",
+      "kind": "concept",
+      "aliases": [
+        "hold sway"
+      ]
+    },
+    {
+      "term": "tree of life",
+      "gloss": "The tree in the middle of Eden whose fruit would let a person live forever.",
+      "kind": "concept"
+    },
+    {
+      "term": "knowledge of good and evil",
+      "gloss": "What the forbidden tree gives: the awareness and judgment that the first people reach for against God's command.",
+      "kind": "concept"
+    },
+    {
+      "term": "righteous",
+      "gloss": "Being in the right before God, living uprightly and keeping faith.",
+      "kind": "concept",
+      "aliases": [
+        "righteousness"
+      ]
+    },
+    {
+      "term": "iniquity",
+      "gloss": "Serious wrongdoing and the guilt that comes with it.",
+      "kind": "concept"
+    },
+    {
+      "term": "sin",
+      "gloss": "Wrongdoing against God. It is first named when God warns Cain.",
+      "kind": "concept",
+      "aliases": [
+        "sinners",
+        "sinning"
+      ]
+    },
+    {
+      "term": "grace",
+      "gloss": "Kindness and goodwill freely shown by a superior, as Noah finds with God.",
+      "kind": "concept",
+      "aliases": [
+        "favour",
+        "favor"
+      ]
+    },
+    {
+      "term": "sanctified",
+      "gloss": "Set apart as holy.",
+      "kind": "concept",
+      "aliases": [
+        "made it holy"
+      ]
+    },
+    {
+      "term": "birthright",
+      "gloss": "The privileges of the firstborn son, chiefly a larger inheritance and leadership of the family.",
+      "kind": "concept"
+    },
+    {
+      "term": "seed",
+      "gloss": "Seeds of plants, and also a person's children and descendants, the heart of God's promises here.",
+      "kind": "concept",
+      "aliases": [
+        "offspring"
+      ]
+    },
+    {
+      "term": "generations",
+      "gloss": "Family descent; the phrase \"these are the generations\" introduces each new stage of the story.",
+      "kind": "concept"
+    },
+    {
+      "term": "circumcised",
+      "gloss": "Having the foreskin cut away, the bodily sign of God's covenant with Abraham and his household.",
+      "kind": "concept",
+      "aliases": [
+        "circumcise",
+        "uncircumcised"
+      ]
+    },
+    {
+      "term": "burnt offering",
+      "gloss": "A sacrifice in which the whole animal is burned on an altar as a gift to God.",
+      "kind": "concept",
+      "aliases": [
+        "burnt offerings"
+      ]
+    },
+    {
+      "term": "offering",
+      "gloss": "A gift presented to God, such as crops or animals.",
+      "kind": "concept"
+    },
+    {
+      "term": "tithes",
+      "gloss": "A tenth part of one's goods given as a sacred due. In the flood story, \"tenth\" simply counts the month.",
+      "kind": "concept"
+    },
+    {
+      "term": "prophet",
+      "gloss": "Someone who speaks with God and can plead with him for others.",
+      "kind": "concept"
+    },
+    {
+      "term": "oath",
+      "gloss": "A solemn promise that calls on God as witness.",
+      "kind": "concept",
+      "aliases": [
+        "sware",
+        "swear",
+        "sworn"
+      ]
+    },
+    {
+      "term": "rested",
+      "gloss": "God's ceasing from work on the seventh day, which he blesses and makes holy.",
+      "kind": "concept"
+    },
+    {
+      "term": "altar",
+      "gloss": "A raised structure of stone or earth on which sacrifices are offered to God.",
+      "kind": "thing"
+    },
+    {
+      "term": "ark",
+      "gloss": "The huge covered wooden vessel Noah builds to survive the flood.",
+      "kind": "thing"
+    },
+    {
+      "term": "gopher wood",
+      "gloss": "The timber used for the ark; the exact kind of tree is unknown.",
+      "kind": "thing"
+    },
+    {
+      "term": "pitch",
+      "gloss": "A sticky black substance like tar, used to make the ark watertight.",
+      "kind": "thing"
+    },
+    {
+      "term": "cubits",
+      "gloss": "An old measure of length from elbow to fingertips, about a foot and a half.",
+      "kind": "thing",
+      "aliases": [
+        "cubit"
+      ]
+    },
+    {
+      "term": "shekels",
+      "gloss": "A unit of weight used for weighing silver and gold, roughly 11 grams.",
+      "kind": "thing",
+      "aliases": [
+        "shekel"
+      ]
+    },
+    {
+      "term": "measures",
+      "gloss": "Units for measuring dry goods; in the Hebrew each one here is a seah, a few gallons of flour.",
+      "kind": "thing"
+    },
+    {
+      "term": "bdellium",
+      "gloss": "Usually understood as a fragrant tree resin, listed among the treasures of Havilah.",
+      "kind": "thing"
+    },
+    {
+      "term": "onyx stone",
+      "gloss": "A precious stone found in Havilah; translators differ on which stone is meant.",
+      "kind": "thing",
+      "aliases": [
+        "lapis lazuli"
+      ]
+    },
+    {
+      "term": "bow",
+      "gloss": "In the flood story, the rainbow God sets in the cloud as the sign of his covenant. Elsewhere to bow is to bend low in respect.",
+      "kind": "thing"
+    },
+    {
+      "term": "serpent",
+      "gloss": "The cunning snake in Eden that persuades the woman to eat the forbidden fruit.",
+      "kind": "thing"
+    },
+    {
+      "term": "Cherubims",
+      "gloss": "Winged heavenly beings who guard the way back to the tree of life.",
+      "kind": "thing",
+      "aliases": [
+        "cherubim"
+      ]
+    },
+    {
+      "term": "harp",
+      "gloss": "A stringed instrument plucked with the fingers. The modern English edition reads lyre.",
+      "kind": "thing",
+      "aliases": [
+        "lyre"
+      ]
+    },
+    {
+      "term": "organ",
+      "gloss": "A simple wind instrument, a kind of pipe, unlike the modern church organ.",
+      "kind": "thing"
+    },
+    {
+      "term": "heifer",
+      "gloss": "A young cow that has not had a calf.",
+      "kind": "thing"
+    },
+    {
+      "term": "turtledove",
+      "gloss": "A small wild dove, used as a sacrifice.",
+      "kind": "thing"
+    },
+    {
+      "term": "raven",
+      "gloss": "A large black bird, the first creature Noah sends out from the ark.",
+      "kind": "thing"
+    },
+    {
+      "term": "firstlings",
+      "gloss": "The first young born to the animals of a flock, regarded as the most fitting gift to God.",
+      "kind": "thing",
+      "aliases": [
+        "firstborn of his flock"
+      ]
+    },
+    {
+      "term": "butter",
+      "gloss": "Curdled or churned milk, offered to guests as a rich food.",
+      "kind": "thing",
+      "aliases": [
+        "curds"
+      ]
+    },
+    {
+      "term": "unleavened bread",
+      "gloss": "Flat bread made without yeast, quick to prepare.",
+      "kind": "thing"
+    },
+    {
+      "term": "brimstone",
+      "gloss": "Sulfur, which burns fiercely.",
+      "kind": "thing",
+      "aliases": [
+        "sulfur"
+      ]
+    },
+    {
+      "term": "pillar of salt",
+      "gloss": "A column of salt, what Lot's wife becomes when she looks back.",
+      "kind": "thing"
+    },
+    {
+      "term": "concubine",
+      "gloss": "A woman joined to a man with a lower standing than a full wife.",
+      "kind": "thing",
+      "aliases": [
+        "concubines"
+      ]
+    },
+    {
+      "term": "sepulchres",
+      "gloss": "Tombs, often cut into rock or set in caves.",
+      "kind": "thing",
+      "aliases": [
+        "sepulchre",
+        "tombs"
+      ]
+    },
+    {
+      "term": "shoelatchet",
+      "gloss": "The thong that ties a sandal, meaning the smallest thing of no value.",
+      "kind": "thing",
+      "aliases": [
+        "sandal strap"
+      ]
+    },
+    {
+      "term": "camels",
+      "gloss": "Large pack and riding animals of dry country, a mark of wealth.",
+      "kind": "thing",
+      "aliases": [
+        "camel"
+      ]
+    },
+    {
+      "term": "bracelets",
+      "gloss": "In Judah's pledge, personal ornaments handed over with his seal. The modern English edition reads cord, the string on which a seal hung.",
+      "kind": "thing"
+    },
+    {
+      "term": "vail",
+      "gloss": "A veil, with which Rebekah covers herself before meeting Isaac.",
+      "kind": "thing",
+      "aliases": [
+        "veil"
+      ]
+    },
+    {
+      "term": "pottage",
+      "gloss": "A thick stew, here made of lentils.",
+      "kind": "thing",
+      "aliases": [
+        "stew"
+      ]
+    },
+    {
+      "term": "lentiles",
+      "gloss": "Lentils, small flat seeds cooked as food.",
+      "kind": "thing",
+      "aliases": [
+        "lentil"
+      ]
+    },
+    {
+      "term": "venison",
+      "gloss": "Meat from hunted game, not only deer.",
+      "kind": "thing",
+      "aliases": [
+        "wild game"
+      ]
+    },
+    {
+      "term": "pitcher",
+      "gloss": "A large jar, usually of clay, for carrying water.",
+      "kind": "thing",
+      "aliases": [
+        "jar"
+      ]
+    },
+    {
+      "term": "provender",
+      "gloss": "Dry food for animals.",
+      "kind": "thing",
+      "aliases": [
+        "feed",
+        "fodder"
+      ]
+    },
+    {
+      "term": "firmament",
+      "gloss": "The dome of the sky, pictured as a solid expanse holding back the waters above.",
+      "kind": "word",
+      "aliases": [
+        "vault"
+      ]
+    },
+    {
+      "term": "void",
+      "gloss": "Empty, with nothing yet formed or living in it.",
+      "kind": "word",
+      "aliases": [
+        "shapeless waste"
+      ]
+    },
+    {
+      "term": "the deep",
+      "gloss": "The vast primeval waters, later the source of the flood from below.",
+      "kind": "word",
+      "aliases": [
+        "great deep"
+      ]
+    },
+    {
+      "term": "herb",
+      "gloss": "Any green, soft-stemmed plant, including those grown for food.",
+      "kind": "word"
+    },
+    {
+      "term": "meat",
+      "gloss": "Food of any kind, not only animal flesh.",
+      "kind": "word"
+    },
+    {
+      "term": "fowl",
+      "gloss": "Birds of any kind.",
+      "kind": "word",
+      "aliases": [
+        "fowls"
+      ]
+    },
+    {
+      "term": "cattle",
+      "gloss": "Domestic animals in general, not only cows.",
+      "kind": "word"
+    },
+    {
+      "term": "creepeth",
+      "gloss": "Crawls or moves close to the ground, as small animals and reptiles do.",
+      "kind": "word",
+      "aliases": [
+        "creeping"
+      ]
+    },
+    {
+      "term": "replenish",
+      "gloss": "To fill; the word here does not mean to fill again.",
+      "kind": "word"
+    },
+    {
+      "term": "till",
+      "gloss": "To work the soil in order to grow crops. In the phrase about returning to the ground, \"till\" means until.",
+      "kind": "word",
+      "aliases": [
+        "tiller",
+        "tillest"
+      ]
+    },
+    {
+      "term": "help meet",
+      "gloss": "A helper suited to him, a fitting partner.",
+      "kind": "word"
+    },
+    {
+      "term": "cleave",
+      "gloss": "To cling or hold fast to someone. In the story of Isaac, \"clave\" also means split wood.",
+      "kind": "word"
+    },
+    {
+      "term": "subtil",
+      "gloss": "Crafty and clever. Said of Esau, \"cunning\" means skilled.",
+      "kind": "word",
+      "aliases": [
+        "cunning"
+      ]
+    },
+    {
+      "term": "beguiled",
+      "gloss": "Deceived or tricked.",
+      "kind": "word"
+    },
+    {
+      "term": "enmity",
+      "gloss": "Deep, lasting hostility.",
+      "kind": "word"
+    },
+    {
+      "term": "wroth",
+      "gloss": "Very angry.",
+      "kind": "word"
+    },
+    {
+      "term": "countenance",
+      "gloss": "The face and the expression on it.",
+      "kind": "word"
+    },
+    {
+      "term": "vagabond",
+      "gloss": "A homeless wanderer.",
+      "kind": "word"
+    },
+    {
+      "term": "begat",
+      "gloss": "Became the father of.",
+      "kind": "word",
+      "aliases": [
+        "beget",
+        "begotten",
+        "fathered"
+      ]
+    },
+    {
+      "term": "bare",
+      "gloss": "Usually gave birth to; of the flood, carried or lifted up.",
+      "kind": "word"
+    },
+    {
+      "term": "artificer",
+      "gloss": "A skilled craftsman.",
+      "kind": "word"
+    },
+    {
+      "term": "husbandman",
+      "gloss": "A farmer who works the land.",
+      "kind": "word"
+    },
+    {
+      "term": "brethren",
+      "gloss": "Brothers, and more widely relatives.",
+      "kind": "word"
+    },
+    {
+      "term": "kindred",
+      "gloss": "A person's relatives and clan.",
+      "kind": "word",
+      "aliases": [
+        "kin",
+        "clan"
+      ]
+    },
+    {
+      "term": "sojourn",
+      "gloss": "To live for a time in a place as a foreigner without settled rights.",
+      "kind": "word",
+      "aliases": [
+        "sojourned",
+        "sojourner"
+      ]
+    },
+    {
+      "term": "stranger",
+      "gloss": "A foreigner living in a land that is not his own.",
+      "kind": "word",
+      "aliases": [
+        "strangers"
+      ]
+    },
+    {
+      "term": "substance",
+      "gloss": "Possessions and wealth.",
+      "kind": "word"
+    },
+    {
+      "term": "famine",
+      "gloss": "A severe and widespread shortage of food.",
+      "kind": "word"
+    },
+    {
+      "term": "entreated",
+      "gloss": "In Egypt, treated; elsewhere, pleaded with or asked earnestly.",
+      "kind": "word",
+      "aliases": [
+        "intreated",
+        "intreat"
+      ]
+    },
+    {
+      "term": "confederate",
+      "gloss": "Joined in alliance.",
+      "kind": "word",
+      "aliases": [
+        "allies"
+      ]
+    },
+    {
+      "term": "victuals",
+      "gloss": "Food supplies.",
+      "kind": "word"
+    },
+    {
+      "term": "steward",
+      "gloss": "The servant in charge of a household and its affairs.",
+      "kind": "word"
+    },
+    {
+      "term": "heir",
+      "gloss": "The person who will inherit another's property and place.",
+      "kind": "word"
+    },
+    {
+      "term": "handmaid",
+      "gloss": "A female servant who belonged to a woman of the household and could be given to the husband to bear children.",
+      "kind": "word",
+      "aliases": [
+        "maid",
+        "bondwoman",
+        "handmaids",
+        "handmaidens",
+        "maidservants",
+        "womenservants"
+      ]
+    },
+    {
+      "term": "menservants",
+      "gloss": "Male or female slaves or servants belonging to a household.",
+      "kind": "word"
+    },
+    {
+      "term": "angel",
+      "gloss": "A messenger sent by God, sometimes appearing as a man.",
+      "kind": "word",
+      "aliases": [
+        "angels",
+        "messenger",
+        "messengers",
+        "messenger of God",
+        "messengers of God"
+      ]
+    },
+    {
+      "term": "Peradventure",
+      "gloss": "Perhaps, or suppose.",
+      "kind": "word"
+    },
+    {
+      "term": "waxed",
+      "gloss": "Grown or become.",
+      "kind": "word",
+      "aliases": [
+        "waxen"
+      ]
+    },
+    {
+      "term": "tarry",
+      "gloss": "To stay or wait.",
+      "kind": "word",
+      "aliases": [
+        "tarried"
+      ]
+    },
+    {
+      "term": "trained servants",
+      "gloss": "Men of Abram's own household who were trained to fight.",
+      "kind": "word",
+      "aliases": [
+        "trained men"
+      ]
+    },
+    {
+      "term": "raiment",
+      "gloss": "Clothing.",
+      "kind": "word"
+    },
+    {
+      "term": "damsel",
+      "gloss": "A young unmarried woman.",
+      "kind": "word",
+      "aliases": [
+        "damsels"
+      ]
+    },
+    {
+      "term": "asswaged",
+      "gloss": "Went down or subsided, said of the floodwaters.",
+      "kind": "word",
+      "aliases": [
+        "abated"
+      ]
+    },
+    {
+      "term": "savour",
+      "gloss": "A smell, here the pleasing smell of a sacrifice.",
+      "kind": "word"
+    },
+    {
+      "term": "imagination",
+      "gloss": "The bent or inclination of a person's thoughts and plans.",
+      "kind": "word"
+    },
+    {
+      "term": "confound",
+      "gloss": "To mix up and confuse.",
+      "kind": "word"
+    },
+    {
+      "term": "wot",
+      "gloss": "Know.",
+      "kind": "word"
+    },
+    {
+      "term": "to wit",
+      "gloss": "To learn or find out.",
+      "kind": "word"
+    },
+    {
+      "term": "eventide",
+      "gloss": "Evening, the time toward sunset.",
+      "kind": "word"
+    },
+    {
+      "term": "grove",
+      "gloss": "The King James word for the tree Abraham plants at Beersheba, a tamarisk.",
+      "kind": "word",
+      "aliases": [
+        "tamarisk tree"
+      ]
+    },
+    {
+      "term": "tempt",
+      "gloss": "To put to the test, not to lure into wrong.",
+      "kind": "word",
+      "aliases": [
+        "tested"
+      ]
+    },
+    {
+      "term": "gave up the ghost",
+      "gloss": "Died, breathing out the last breath.",
+      "kind": "word",
+      "aliases": [
+        "breathed his last",
+        "yielded up the ghost"
+      ]
+    },
+    {
+      "term": "sod",
+      "gloss": "Boiled.",
+      "kind": "word",
+      "aliases": [
+        "boiling"
+      ]
+    },
+    {
+      "term": "meditate",
+      "gloss": "To spend quiet time in thought; the exact sense of the Hebrew word here is uncertain.",
+      "kind": "word"
+    },
+    {
+      "term": "Nephilim",
+      "gloss": "Mighty beings or warriors on the earth before the flood; the King James calls them giants.",
+      "kind": "people",
+      "aliases": [
+        "giants"
+      ]
+    },
+    {
+      "term": "sons of God",
+      "gloss": "Mysterious figures who take human wives before the flood, often understood as heavenly beings, though interpreters differ.",
+      "kind": "concept"
+    },
+    {
+      "term": "slime",
+      "gloss": "Natural tar or bitumen, used as mortar and found in pits in the Valley of Siddim.",
+      "kind": "word",
+      "aliases": [
+        "slimepits",
+        "tar",
+        "tar pits"
+      ]
+    },
+    {
+      "term": "token",
+      "gloss": "A visible sign that serves as a reminder of a promise.",
+      "kind": "word",
+      "aliases": [
+        "sign"
+      ]
+    },
+    {
+      "term": "ass",
+      "gloss": "A donkey, used for riding and carrying loads.",
+      "kind": "thing",
+      "aliases": [
+        "asses",
+        "donkey",
+        "donkeys"
+      ]
+    },
+    {
+      "term": "compasseth",
+      "gloss": "Winds around or surrounds.",
+      "kind": "word",
+      "aliases": [
+        "compassed"
+      ]
+    },
+    {
+      "term": "sore",
+      "gloss": "Very much, or severely.",
+      "kind": "word"
+    },
+    {
+      "term": "selfsame",
+      "gloss": "The very same.",
+      "kind": "word"
+    },
+    {
+      "term": "abide",
+      "gloss": "To stay or remain.",
+      "kind": "word"
+    },
+    {
+      "term": "hearkened",
+      "gloss": "Listened to and heeded.",
+      "kind": "word",
+      "aliases": [
+        "hearken"
+      ]
+    },
+    {
+      "term": "reproved",
+      "gloss": "Corrected or rebuked. Said of Abraham to Abimelech, it means he made a complaint.",
+      "kind": "word"
+    },
+    {
+      "term": "communed",
+      "gloss": "Talked together.",
+      "kind": "word",
+      "aliases": [
+        "communing"
+      ]
+    },
+    {
+      "term": "destitute",
+      "gloss": "Left without or deprived of something.",
+      "kind": "word"
+    },
+    {
+      "term": "ungirded",
+      "gloss": "Unfastened the loads and straps from an animal.",
+      "kind": "word"
+    },
+    {
+      "term": "lighted off",
+      "gloss": "Got down from an animal.",
+      "kind": "word",
+      "aliases": [
+        "got down"
+      ]
+    },
+    {
+      "term": "stricken in age",
+      "gloss": "Advanced in years, very old.",
+      "kind": "word",
+      "aliases": [
+        "well along in years"
+      ]
+    },
+    {
+      "term": "God Almighty",
+      "gloss": "A title of God used when the promise of many descendants is given or when his help is asked. The modern English edition keeps the Hebrew form, El Shaddai.",
+      "kind": "god",
+      "aliases": [
+        "Shaddai",
+        "Almighty"
+      ]
+    },
+    {
+      "term": "the fear of Isaac",
+      "gloss": "A name Jacob uses for the God of his father, the God whom Isaac held in awe.",
+      "kind": "god",
+      "aliases": [
+        "Terror of Isaac",
+        "Terror of his father Isaac"
+      ]
+    },
+    {
+      "term": "mighty God of Jacob",
+      "gloss": "A title for God in Jacob's blessing of Joseph, praising him as the strength behind Joseph's steady bow.",
+      "kind": "god",
+      "aliases": [
+        "Mighty One of Jacob"
+      ]
+    },
+    {
+      "term": "Israel",
+      "gloss": "The new name given to Jacob after he wrestles through the night. It also comes to mean the people descended from him.",
+      "kind": "person"
+    },
+    {
+      "term": "Leah",
+      "gloss": "Laban's older daughter, given to Jacob by a trick on the wedding night. Though less loved, she bears six of his sons and a daughter.",
+      "kind": "person"
+    },
+    {
+      "term": "Rachel",
+      "gloss": "Laban's younger daughter and the wife Jacob loves. She is the mother of Joseph and dies giving birth to Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Zilpah",
+      "gloss": "Leah's servant, given to Jacob as a wife; the mother of Gad and Asher.",
+      "kind": "person"
+    },
+    {
+      "term": "Bilhah",
+      "gloss": "Rachel's servant, given to Jacob as a wife; the mother of Dan and Naphtali.",
+      "kind": "person"
+    },
+    {
+      "term": "Reuben",
+      "gloss": "Jacob's firstborn, son of Leah. He tries to save Joseph, but loses his standing for lying with Bilhah.",
+      "kind": "person"
+    },
+    {
+      "term": "Simeon",
+      "gloss": "Second son of Jacob and Leah. With Levi he massacres the men of Shechem, and he is later held hostage in Egypt.",
+      "kind": "person"
+    },
+    {
+      "term": "Levi",
+      "gloss": "Third son of Jacob and Leah. With Simeon he massacres the men of Shechem, and Jacob's last words rebuke them both.",
+      "kind": "person"
+    },
+    {
+      "term": "Judah",
+      "gloss": "Fourth son of Jacob and Leah. He proposes selling Joseph, later offers himself in place of Benjamin, and receives the promise of rule.",
+      "kind": "person"
+    },
+    {
+      "term": "Naphtali",
+      "gloss": "Jacob's second son by Bilhah, named for Rachel's struggle with her sister.",
+      "kind": "person"
+    },
+    {
+      "term": "Gad",
+      "gloss": "Jacob's son by Zilpah, named by Leah as a stroke of fortune.",
+      "kind": "person"
+    },
+    {
+      "term": "Asher",
+      "gloss": "Jacob's second son by Zilpah, whose name Leah links to happiness.",
+      "kind": "person"
+    },
+    {
+      "term": "Issachar",
+      "gloss": "Fifth son of Jacob and Leah. His father's blessing pictures him as a strong donkey bearing loads.",
+      "kind": "person"
+    },
+    {
+      "term": "Zebulun",
+      "gloss": "Sixth son of Jacob and Leah. His father's blessing places him by the sea.",
+      "kind": "person"
+    },
+    {
+      "term": "Dinah",
+      "gloss": "Daughter of Jacob and Leah. Shechem violates her, and her brothers Simeon and Levi take violent revenge.",
+      "kind": "person"
+    },
+    {
+      "term": "Joseph",
+      "gloss": "Jacob's favorite son, Rachel's firstborn. Sold by his brothers into slavery, he rises to govern Egypt and saves his family from famine.",
+      "kind": "person"
+    },
+    {
+      "term": "Benjamin",
+      "gloss": "Jacob's youngest son, whose mother Rachel dies giving birth to him. Joseph uses him to test the other brothers.",
+      "kind": "person"
+    },
+    {
+      "term": "Ben-oni",
+      "gloss": "The name the dying Rachel gives her newborn, meaning son of my sorrow. Jacob renames him Benjamin.",
+      "kind": "person",
+      "aliases": [
+        "Benoni"
+      ]
+    },
+    {
+      "term": "Manasseh",
+      "gloss": "Joseph's firstborn son, born in Egypt. Jacob adopts him and blesses him second, after his younger brother.",
+      "kind": "person"
+    },
+    {
+      "term": "Ephraim",
+      "gloss": "Joseph's younger son, born in Egypt. Jacob adopts him and deliberately gives him the greater blessing.",
+      "kind": "person"
+    },
+    {
+      "term": "Machir",
+      "gloss": "Son of Manasseh and Joseph's grandson.",
+      "kind": "person"
+    },
+    {
+      "term": "Ahuzzath",
+      "gloss": "A companion and adviser of King Abimelech who goes with him to make the treaty with Isaac.",
+      "kind": "person"
+    },
+    {
+      "term": "Judith",
+      "gloss": "A Hittite woman, daughter of Beeri, whom Esau marries to his parents' grief.",
+      "kind": "person"
+    },
+    {
+      "term": "Beeri",
+      "gloss": "A Hittite, father of Esau's wife Judith.",
+      "kind": "person"
+    },
+    {
+      "term": "Bashemath",
+      "gloss": "A wife of Esau, mother of Reuel. The lists call her the daughter of Elon in one place and of Ishmael in another.",
+      "kind": "person",
+      "aliases": [
+        "Basemath"
+      ]
+    },
+    {
+      "term": "Elon",
+      "gloss": "A Hittite whose daughter marries Esau. The same name belongs to a son of Zebulun.",
+      "kind": "person"
+    },
+    {
+      "term": "Mahalath",
+      "gloss": "Ishmael's daughter, whom Esau marries after seeing that Canaanite wives displease his father.",
+      "kind": "person"
+    },
+    {
+      "term": "Deborah",
+      "gloss": "Rebekah's nurse, who dies and is buried under an oak near Bethel.",
+      "kind": "person"
+    },
+    {
+      "term": "Hamor",
+      "gloss": "A Hivite, father of Shechem, who sells land to Jacob and later negotiates for Dinah. He is killed by Jacob's sons.",
+      "kind": "person"
+    },
+    {
+      "term": "Potiphar",
+      "gloss": "An Egyptian officer, captain of Pharaoh's guard, who buys Joseph as a slave and later imprisons him on his wife's accusation.",
+      "kind": "person"
+    },
+    {
+      "term": "Asenath",
+      "gloss": "Daughter of an Egyptian priest, given to Joseph as wife; the mother of Manasseh and Ephraim.",
+      "kind": "person"
+    },
+    {
+      "term": "Potipherah",
+      "gloss": "The priest of the city of On and father of Joseph's wife Asenath.",
+      "kind": "person",
+      "aliases": [
+        "Potiphera"
+      ]
+    },
+    {
+      "term": "Zaphnathpaaneah",
+      "gloss": "The Egyptian name Pharaoh gives Joseph.",
+      "kind": "person",
+      "aliases": [
+        "Zaphenath-paneah"
+      ]
+    },
+    {
+      "term": "Hirah",
+      "gloss": "A man from Adullam who is Judah's friend.",
+      "kind": "person"
+    },
+    {
+      "term": "Er",
+      "gloss": "Judah's firstborn and Tamar's husband, who dies because of his wickedness.",
+      "kind": "person"
+    },
+    {
+      "term": "Onan",
+      "gloss": "Judah's second son, who refuses to father a child for his dead brother and dies for it.",
+      "kind": "person"
+    },
+    {
+      "term": "Shelah",
+      "gloss": "Judah's third son, promised to Tamar but withheld from her.",
+      "kind": "person"
+    },
+    {
+      "term": "Tamar",
+      "gloss": "Judah's daughter-in-law. Left a childless widow, she disguises herself and conceives by Judah, who admits she was in the right.",
+      "kind": "person"
+    },
+    {
+      "term": "Pharez",
+      "gloss": "One of the twins Tamar bears to Judah, who pushes out first despite his brother's hand appearing before him.",
+      "kind": "person",
+      "aliases": [
+        "Perez"
+      ]
+    },
+    {
+      "term": "Zerah",
+      "gloss": "The name of Tamar's twin son marked with a scarlet thread. Others in Esau's family lists share the name.",
+      "kind": "person",
+      "aliases": [
+        "Zarah"
+      ]
+    },
+    {
+      "term": "Aholibamah",
+      "gloss": "A wife of Esau, daughter of Anah. A chief of Edom in the list also has this name.",
+      "kind": "person",
+      "aliases": [
+        "Oholibamah"
+      ]
+    },
+    {
+      "term": "Anah",
+      "gloss": "A name in Esau's and Seir's family lists: the parent of Esau's wife Aholibamah, and a Horite who made a discovery in the wilderness while tending donkeys.",
+      "kind": "person"
+    },
+    {
+      "term": "Zibeon",
+      "gloss": "A Hivite or Horite in Seir's family, the father of Anah.",
+      "kind": "person"
+    },
+    {
+      "term": "Eliphaz",
+      "gloss": "Esau's firstborn son, by Adah.",
+      "kind": "person"
+    },
+    {
+      "term": "Reuel",
+      "gloss": "Esau's son by Bashemath.",
+      "kind": "person"
+    },
+    {
+      "term": "Jeush",
+      "gloss": "A son of Esau by Aholibamah and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Jaalam",
+      "gloss": "A son of Esau by Aholibamah and a chief of Edom.",
+      "kind": "person",
+      "aliases": [
+        "Jalam"
+      ]
+    },
+    {
+      "term": "Korah",
+      "gloss": "A name among Esau's descendants, a son of Aholibamah and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Teman",
+      "gloss": "A son of Eliphaz and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Omar",
+      "gloss": "A son of Eliphaz and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Zepho",
+      "gloss": "A son of Eliphaz and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Gatam",
+      "gloss": "A son of Eliphaz and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Kenaz",
+      "gloss": "A son of Eliphaz and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Timna",
+      "gloss": "Lotan's sister and the concubine of Eliphaz, mother of Amalek. A chief of Edom also bears this name.",
+      "kind": "person"
+    },
+    {
+      "term": "Amalek",
+      "gloss": "Grandson of Esau, born to Eliphaz and Timna, and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Nahath",
+      "gloss": "A son of Reuel, grandson of Esau, and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Shammah",
+      "gloss": "A son of Reuel, grandson of Esau, and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Mizzah",
+      "gloss": "A son of Reuel, grandson of Esau, and a chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Lotan",
+      "gloss": "A son of Seir and a Horite chief.",
+      "kind": "person"
+    },
+    {
+      "term": "Shobal",
+      "gloss": "A son of Seir and a Horite chief.",
+      "kind": "person"
+    },
+    {
+      "term": "Dishon",
+      "gloss": "A Horite name: a son of Seir who was a chief, and also a son of Anah.",
+      "kind": "person"
+    },
+    {
+      "term": "Ezer",
+      "gloss": "A son of Seir and a Horite chief.",
+      "kind": "person"
+    },
+    {
+      "term": "Dishan",
+      "gloss": "A son of Seir and a Horite chief.",
+      "kind": "person"
+    },
+    {
+      "term": "Hori",
+      "gloss": "A son of Lotan in the list of Seir's family.",
+      "kind": "person"
+    },
+    {
+      "term": "Hemam",
+      "gloss": "A son of Lotan.",
+      "kind": "person"
+    },
+    {
+      "term": "Alvan",
+      "gloss": "A son of Shobal.",
+      "kind": "person"
+    },
+    {
+      "term": "Manahath",
+      "gloss": "A son of Shobal.",
+      "kind": "person"
+    },
+    {
+      "term": "Ebal",
+      "gloss": "A son of Shobal.",
+      "kind": "person"
+    },
+    {
+      "term": "Shepho",
+      "gloss": "A son of Shobal.",
+      "kind": "person"
+    },
+    {
+      "term": "Onam",
+      "gloss": "A son of Shobal.",
+      "kind": "person"
+    },
+    {
+      "term": "Ajah",
+      "gloss": "A son of Zibeon.",
+      "kind": "person",
+      "aliases": [
+        "Aiah"
+      ]
+    },
+    {
+      "term": "Hemdan",
+      "gloss": "A son of Dishon or Dishan in the Horite family list; the two editions differ.",
+      "kind": "person"
+    },
+    {
+      "term": "Eshban",
+      "gloss": "A name in the Horite family list.",
+      "kind": "person"
+    },
+    {
+      "term": "Ithran",
+      "gloss": "A name in the Horite family list.",
+      "kind": "person"
+    },
+    {
+      "term": "Cheran",
+      "gloss": "A name in the Horite family list.",
+      "kind": "person"
+    },
+    {
+      "term": "Bilhan",
+      "gloss": "A son of Ezer.",
+      "kind": "person"
+    },
+    {
+      "term": "Zaavan",
+      "gloss": "A son of Ezer.",
+      "kind": "person"
+    },
+    {
+      "term": "Akan",
+      "gloss": "A son of Ezer.",
+      "kind": "person"
+    },
+    {
+      "term": "Aran",
+      "gloss": "A son of Dishan.",
+      "kind": "person"
+    },
+    {
+      "term": "Bela",
+      "gloss": "The name of an early king of Edom, son of Beor, and also of a son of Benjamin.",
+      "kind": "person",
+      "aliases": [
+        "Belah"
+      ]
+    },
+    {
+      "term": "Beor",
+      "gloss": "Father of Bela, the king of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Husham",
+      "gloss": "A king of Edom from the land of the Temanites.",
+      "kind": "person"
+    },
+    {
+      "term": "Hadad",
+      "gloss": "A king of Edom who defeated Midian in the country of Moab.",
+      "kind": "person"
+    },
+    {
+      "term": "Bedad",
+      "gloss": "Father of Hadad, a king of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Samlah",
+      "gloss": "A king of Edom from Masrekah.",
+      "kind": "person"
+    },
+    {
+      "term": "Saul",
+      "gloss": "A king of Edom from Rehoboth by the river, not the later king of Israel. A son of Simeon shares the name in its other spelling.",
+      "kind": "person",
+      "aliases": [
+        "Shaul"
+      ]
+    },
+    {
+      "term": "Baalhanan",
+      "gloss": "A king of Edom, son of Achbor.",
+      "kind": "person",
+      "aliases": [
+        "Baal-hanan"
+      ]
+    },
+    {
+      "term": "Achbor",
+      "gloss": "Father of Baal-hanan, a king of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Mehetabel",
+      "gloss": "Wife of Hadar, king of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Matred",
+      "gloss": "A parent of Mehetabel in the list of Edom's kings.",
+      "kind": "person"
+    },
+    {
+      "term": "Mezahab",
+      "gloss": "A forebear of Mehetabel, wife of a king of Edom.",
+      "kind": "person",
+      "aliases": [
+        "Me-zahab"
+      ]
+    },
+    {
+      "term": "Alvah",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Jetheth",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Elah",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Pinon",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Mibzar",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Magdiel",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Iram",
+      "gloss": "A chief of Edom.",
+      "kind": "person"
+    },
+    {
+      "term": "Phallu",
+      "gloss": "A son of Reuben.",
+      "kind": "person",
+      "aliases": [
+        "Pallu"
+      ]
+    },
+    {
+      "term": "Hezron",
+      "gloss": "A name in Jacob's family list, borne by a son of Reuben and by a grandson of Judah.",
+      "kind": "person"
+    },
+    {
+      "term": "Carmi",
+      "gloss": "A son of Reuben.",
+      "kind": "person"
+    },
+    {
+      "term": "Jemuel",
+      "gloss": "A son of Simeon.",
+      "kind": "person"
+    },
+    {
+      "term": "Jamin",
+      "gloss": "A son of Simeon.",
+      "kind": "person"
+    },
+    {
+      "term": "Ohad",
+      "gloss": "A son of Simeon.",
+      "kind": "person"
+    },
+    {
+      "term": "Jachin",
+      "gloss": "A son of Simeon.",
+      "kind": "person"
+    },
+    {
+      "term": "Gershon",
+      "gloss": "A son of Levi.",
+      "kind": "person"
+    },
+    {
+      "term": "Kohath",
+      "gloss": "A son of Levi.",
+      "kind": "person"
+    },
+    {
+      "term": "Merari",
+      "gloss": "A son of Levi.",
+      "kind": "person"
+    },
+    {
+      "term": "Hamul",
+      "gloss": "A son of Perez and grandson of Judah.",
+      "kind": "person"
+    },
+    {
+      "term": "Tola",
+      "gloss": "A son of Issachar.",
+      "kind": "person"
+    },
+    {
+      "term": "Phuvah",
+      "gloss": "A son of Issachar.",
+      "kind": "person",
+      "aliases": [
+        "Puvah"
+      ]
+    },
+    {
+      "term": "Job",
+      "gloss": "A son of Issachar, not the Job of the book of that name.",
+      "kind": "person",
+      "aliases": [
+        "Iob"
+      ]
+    },
+    {
+      "term": "Shimron",
+      "gloss": "A son of Issachar.",
+      "kind": "person"
+    },
+    {
+      "term": "Sered",
+      "gloss": "A son of Zebulun.",
+      "kind": "person"
+    },
+    {
+      "term": "Jahleel",
+      "gloss": "A son of Zebulun.",
+      "kind": "person"
+    },
+    {
+      "term": "Ziphion",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Haggi",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Shuni",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Ezbon",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Eri",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Arodi",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Areli",
+      "gloss": "A son of Gad.",
+      "kind": "person"
+    },
+    {
+      "term": "Jimnah",
+      "gloss": "A son of Asher.",
+      "kind": "person",
+      "aliases": [
+        "Imnah"
+      ]
+    },
+    {
+      "term": "Ishuah",
+      "gloss": "A son of Asher.",
+      "kind": "person",
+      "aliases": [
+        "Ishvah"
+      ]
+    },
+    {
+      "term": "Isui",
+      "gloss": "A son of Asher.",
+      "kind": "person",
+      "aliases": [
+        "Ishvi"
+      ]
+    },
+    {
+      "term": "Beriah",
+      "gloss": "A son of Asher.",
+      "kind": "person"
+    },
+    {
+      "term": "Serah",
+      "gloss": "Asher's daughter, named among those who went to Egypt.",
+      "kind": "person"
+    },
+    {
+      "term": "Heber",
+      "gloss": "A son of Beriah and grandson of Asher.",
+      "kind": "person"
+    },
+    {
+      "term": "Malchiel",
+      "gloss": "A son of Beriah and grandson of Asher.",
+      "kind": "person"
+    },
+    {
+      "term": "Becher",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Ashbel",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Gera",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Naaman",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Ehi",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Rosh",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Muppim",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Huppim",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Ard",
+      "gloss": "A son of Benjamin.",
+      "kind": "person"
+    },
+    {
+      "term": "Hushim",
+      "gloss": "A son of Dan.",
+      "kind": "person"
+    },
+    {
+      "term": "Jahzeel",
+      "gloss": "A son of Naphtali.",
+      "kind": "person"
+    },
+    {
+      "term": "Guni",
+      "gloss": "A son of Naphtali.",
+      "kind": "person"
+    },
+    {
+      "term": "Jezer",
+      "gloss": "A son of Naphtali.",
+      "kind": "person"
+    },
+    {
+      "term": "Shillem",
+      "gloss": "A son of Naphtali.",
+      "kind": "person"
+    },
+    {
+      "term": "Philistines",
+      "gloss": "A people living on the southwestern coast of Canaan, ruled here by Abimelech at Gerar.",
+      "kind": "people"
+    },
+    {
+      "term": "Hittite",
+      "gloss": "A member of the people descended from Heth who lived in Canaan. Esau marries Hittite women, and Abraham bought the family tomb from a Hittite.",
+      "kind": "people",
+      "aliases": [
+        "Hittite women"
+      ]
+    },
+    {
+      "term": "Perizzites",
+      "gloss": "One of the peoples living in Canaan.",
+      "kind": "people"
+    },
+    {
+      "term": "Edomites",
+      "gloss": "The nation descended from Esau.",
+      "kind": "people"
+    },
+    {
+      "term": "Temani",
+      "gloss": "The region or people of Teman in Edom, home of King Husham.",
+      "kind": "people",
+      "aliases": [
+        "Temanites"
+      ]
+    },
+    {
+      "term": "Ishmeelites",
+      "gloss": "Traders descended from Ishmael, who buy Joseph from his brothers' pit and sell him in Egypt.",
+      "kind": "people",
+      "aliases": [
+        "Ishmaelites"
+      ]
+    },
+    {
+      "term": "Midianites",
+      "gloss": "A desert people linked here with the traders who carry Joseph to Egypt.",
+      "kind": "people",
+      "aliases": [
+        "Midianite"
+      ]
+    },
+    {
+      "term": "Medanites",
+      "gloss": "A desert people related to the Midianites, named in the modern English edition as the ones who sell Joseph in Egypt.",
+      "kind": "people"
+    },
+    {
+      "term": "Israelites",
+      "gloss": "The people descended from Jacob, who was renamed Israel.",
+      "kind": "people",
+      "aliases": [
+        "children of Israel",
+        "sons of Israel"
+      ]
+    },
+    {
+      "term": "Adullamite",
+      "gloss": "A person from the town of Adullam, as Judah's friend Hirah is.",
+      "kind": "people"
+    },
+    {
+      "term": "Esek",
+      "gloss": "The name of a well Isaac's men dug, meaning quarrel, because the herdsmen of Gerar fought over it.",
+      "kind": "place"
+    },
+    {
+      "term": "Sitnah",
+      "gloss": "The name of a second disputed well, meaning hostility.",
+      "kind": "place"
+    },
+    {
+      "term": "Shebah",
+      "gloss": "The name Isaac gives a well, linked to the oath sworn there and to the name Beersheba.",
+      "kind": "place",
+      "aliases": [
+        "Shibah"
+      ]
+    },
+    {
+      "term": "Luz",
+      "gloss": "The earlier name of the town Jacob calls Bethel.",
+      "kind": "place"
+    },
+    {
+      "term": "Mahanaim",
+      "gloss": "Meaning two camps, the place where Jacob meets the angels of God on his way home.",
+      "kind": "place"
+    },
+    {
+      "term": "Jabbok",
+      "gloss": "A stream east of the Jordan. Jacob wrestles through the night after sending his family across its ford.",
+      "kind": "place"
+    },
+    {
+      "term": "Peniel",
+      "gloss": "Meaning face of God, the name Jacob gives the place where he wrestled.",
+      "kind": "place",
+      "aliases": [
+        "Penuel"
+      ]
+    },
+    {
+      "term": "Gilead",
+      "gloss": "A hill country east of the Jordan, where Laban catches up with Jacob.",
+      "kind": "place"
+    },
+    {
+      "term": "Galeed",
+      "gloss": "Meaning heap of witness, Jacob's name for the stone heap marking his agreement with Laban.",
+      "kind": "place"
+    },
+    {
+      "term": "Jegarsahadutha",
+      "gloss": "Laban's Aramaic name for the witness heap, the same in meaning as Galeed.",
+      "kind": "place",
+      "aliases": [
+        "Jegar-sahadutha"
+      ]
+    },
+    {
+      "term": "Mizpah",
+      "gloss": "Meaning watchtower, another name for the heap, where Laban asks God to keep watch between him and Jacob.",
+      "kind": "place"
+    },
+    {
+      "term": "Succoth",
+      "gloss": "A place east of the Jordan where Jacob builds shelters for his animals; the name means shelters.",
+      "kind": "place"
+    },
+    {
+      "term": "Shalem",
+      "gloss": "In the King James reading, the city of Shechem where Jacob arrives. The modern English edition reads the word as meaning safely.",
+      "kind": "place"
+    },
+    {
+      "term": "Shechem",
+      "gloss": "A town in central Canaan where Jacob buys land. It is also the name of the local ruler's son who violates Dinah.",
+      "kind": "place"
+    },
+    {
+      "term": "EleloheIsrael",
+      "gloss": "The name of Jacob's altar at Shechem, meaning God, the God of Israel.",
+      "kind": "place",
+      "aliases": [
+        "El-elohe-Israel"
+      ]
+    },
+    {
+      "term": "Elbethel",
+      "gloss": "Meaning God of Bethel, the name Jacob gives the place of his altar there.",
+      "kind": "place",
+      "aliases": [
+        "El-bethel"
+      ]
+    },
+    {
+      "term": "Allonbachuth",
+      "gloss": "Meaning oak of weeping, the burial place of Rebekah's nurse.",
+      "kind": "place",
+      "aliases": [
+        "Allon-bacuth"
+      ]
+    },
+    {
+      "term": "Ephrath",
+      "gloss": "The place near which Rachel dies and is buried, identified with Bethlehem.",
+      "kind": "place"
+    },
+    {
+      "term": "Bethlehem",
+      "gloss": "A town south of where Jerusalem stands, near which Rachel is buried.",
+      "kind": "place"
+    },
+    {
+      "term": "Edar",
+      "gloss": "A tower beyond which Israel pitches camp after Rachel's death. The name means flock.",
+      "kind": "place",
+      "aliases": [
+        "Migdal-eder"
+      ]
+    },
+    {
+      "term": "Arbah",
+      "gloss": "An older name for Hebron.",
+      "kind": "place"
+    },
+    {
+      "term": "mount Seir",
+      "gloss": "The hill country south and east of the Dead Sea where Esau settles.",
+      "kind": "place",
+      "aliases": [
+        "hill country of Seir",
+        "land of Seir"
+      ]
+    },
+    {
+      "term": "Bozrah",
+      "gloss": "A city of Edom.",
+      "kind": "place"
+    },
+    {
+      "term": "Dinhabah",
+      "gloss": "The city of Bela, king of Edom.",
+      "kind": "place"
+    },
+    {
+      "term": "Avith",
+      "gloss": "The city of Hadad, king of Edom.",
+      "kind": "place"
+    },
+    {
+      "term": "Masrekah",
+      "gloss": "The home of Samlah, king of Edom.",
+      "kind": "place"
+    },
+    {
+      "term": "Pau",
+      "gloss": "The city of Hadar, king of Edom.",
+      "kind": "place"
+    },
+    {
+      "term": "Dothan",
+      "gloss": "A place north of Shechem where Joseph finds his brothers.",
+      "kind": "place"
+    },
+    {
+      "term": "Chezib",
+      "gloss": "The place where Judah's wife gives birth to Shelah.",
+      "kind": "place"
+    },
+    {
+      "term": "Timnah",
+      "gloss": "A hill town where Judah goes for the sheep shearing. In one edition it is also the name of an Edomite chief.",
+      "kind": "place",
+      "aliases": [
+        "Timnath"
+      ]
+    },
+    {
+      "term": "Enaim",
+      "gloss": "The spot on the road to Timnah where Tamar waits in disguise; the King James calls it an open place.",
+      "kind": "place"
+    },
+    {
+      "term": "priest of On",
+      "gloss": "On was an Egyptian city, a center of sun worship later called Heliopolis, home of Joseph's father-in-law.",
+      "kind": "place"
+    },
+    {
+      "term": "Nile",
+      "gloss": "The great river of Egypt, out of which the cows of Pharaoh's dream come.",
+      "kind": "place"
+    },
+    {
+      "term": "Goshen",
+      "gloss": "A fertile district in the eastern Nile delta where Joseph settles his family.",
+      "kind": "place"
+    },
+    {
+      "term": "Rameses",
+      "gloss": "A name for the part of Egypt where Jacob's family is given land.",
+      "kind": "place"
+    },
+    {
+      "term": "Zidon",
+      "gloss": "A Phoenician port city on the coast north of Canaan.",
+      "kind": "place"
+    },
+    {
+      "term": "Atad",
+      "gloss": "The site of a threshing floor beyond the Jordan where Joseph's company mourns Jacob.",
+      "kind": "place"
+    },
+    {
+      "term": "Abelmizraim",
+      "gloss": "The name given to the place of the great mourning, meaning the mourning of Egypt.",
+      "kind": "place",
+      "aliases": [
+        "Abel-mizraim"
+      ]
+    },
+    {
+      "term": "Sheol",
+      "gloss": "The Hebrew name for the realm of the dead. The King James edition calls it the grave.",
+      "kind": "place"
+    },
+    {
+      "term": "firstborn",
+      "gloss": "The first son born, who normally held the highest place among the children and the strongest claim to inherit.",
+      "kind": "concept",
+      "aliases": [
+        "first born"
+      ]
+    },
+    {
+      "term": "vow",
+      "gloss": "A promise made to God, often with a condition, as Jacob makes at Bethel.",
+      "kind": "concept",
+      "aliases": [
+        "vowed",
+        "vowedst"
+      ]
+    },
+    {
+      "term": "sacrifice",
+      "gloss": "An offering given to God, usually an animal.",
+      "kind": "concept",
+      "aliases": [
+        "sacrifices"
+      ]
+    },
+    {
+      "term": "drink offering",
+      "gloss": "Wine or other liquid poured out to God as an act of worship.",
+      "kind": "concept"
+    },
+    {
+      "term": "pillar",
+      "gloss": "An upright stone set up to mark a sacred place, an agreement, or a grave.",
+      "kind": "concept",
+      "aliases": [
+        "standing stone"
+      ]
+    },
+    {
+      "term": "tenth",
+      "gloss": "A tithe: a tenth part given back to God.",
+      "kind": "concept"
+    },
+    {
+      "term": "gathered unto his people",
+      "gloss": "A phrase for dying and joining one's ancestors.",
+      "kind": "concept",
+      "aliases": [
+        "gathered to his people",
+        "gathered unto my people",
+        "gathered to my people"
+      ]
+    },
+    {
+      "term": "abomination",
+      "gloss": "Something a people finds repugnant or will not tolerate, as Egyptians felt about eating with Hebrews or about shepherds.",
+      "kind": "concept"
+    },
+    {
+      "term": "Shiloh",
+      "gloss": "An obscure word in Jacob's blessing of Judah, often read as a title for a coming ruler, though its meaning is debated.",
+      "kind": "concept"
+    },
+    {
+      "term": "inheritance",
+      "gloss": "What passes from a parent to children, especially land and property.",
+      "kind": "concept"
+    },
+    {
+      "term": "quiver",
+      "gloss": "A case for carrying arrows.",
+      "kind": "thing"
+    },
+    {
+      "term": "kids",
+      "gloss": "Young goats.",
+      "kind": "thing",
+      "aliases": [
+        "kid"
+      ]
+    },
+    {
+      "term": "birthday",
+      "gloss": "The anniversary of one's birth, which Pharaoh marks with a feast.",
+      "kind": "thing"
+    },
+    {
+      "term": "mandrakes",
+      "gloss": "A plant with a forked root, long believed to help a woman conceive.",
+      "kind": "thing"
+    },
+    {
+      "term": "poplar",
+      "gloss": "A fast-growing tree; Jacob peels its fresh branches to make striped rods.",
+      "kind": "thing"
+    },
+    {
+      "term": "hazel",
+      "gloss": "A small nut tree whose branches Jacob peels; the modern English edition reads almond.",
+      "kind": "thing"
+    },
+    {
+      "term": "chestnut tree",
+      "gloss": "One of the trees Jacob cuts rods from. The modern English edition reads plane tree.",
+      "kind": "thing",
+      "aliases": [
+        "plane tree"
+      ]
+    },
+    {
+      "term": "images",
+      "gloss": "Small household idols that belonged to Laban and that Rachel secretly takes.",
+      "kind": "thing",
+      "aliases": [
+        "household gods"
+      ]
+    },
+    {
+      "term": "strange gods",
+      "gloss": "Foreign idols that members of Jacob's household had been keeping.",
+      "kind": "thing",
+      "aliases": [
+        "foreign gods"
+      ]
+    },
+    {
+      "term": "tabret",
+      "gloss": "A small hand drum like a tambourine.",
+      "kind": "thing",
+      "aliases": [
+        "tambourine"
+      ]
+    },
+    {
+      "term": "coat of many colours",
+      "gloss": "The special robe Jacob gives Joseph as a sign of favor. The Hebrew is uncertain and may mean a long or ornamented garment.",
+      "kind": "thing",
+      "aliases": [
+        "ornamented coat"
+      ]
+    },
+    {
+      "term": "sackcloth",
+      "gloss": "Coarse dark cloth, usually of goat hair, worn to show grief.",
+      "kind": "thing"
+    },
+    {
+      "term": "balm",
+      "gloss": "A fragrant tree resin used as medicine and ointment.",
+      "kind": "thing"
+    },
+    {
+      "term": "myrrh",
+      "gloss": "A fragrant gum resin used in perfume, medicine, and burial.",
+      "kind": "thing"
+    },
+    {
+      "term": "spicery",
+      "gloss": "Spices and aromatic gums carried as trade goods.",
+      "kind": "thing"
+    },
+    {
+      "term": "signet",
+      "gloss": "A seal or ring pressed into clay or wax to mark a person's identity and authority.",
+      "kind": "thing",
+      "aliases": [
+        "signet ring"
+      ]
+    },
+    {
+      "term": "pieces of silver",
+      "gloss": "Weighed pieces of silver used as money, before coins were in use.",
+      "kind": "thing",
+      "aliases": [
+        "pieces of money"
+      ]
+    },
+    {
+      "term": "butler",
+      "gloss": "The royal official who served the king's wine, a position of great trust.",
+      "kind": "thing",
+      "aliases": [
+        "cupbearer",
+        "butlers",
+        "butlership",
+        "cupbearing"
+      ]
+    },
+    {
+      "term": "kine",
+      "gloss": "Cows.",
+      "kind": "thing"
+    },
+    {
+      "term": "dungeon",
+      "gloss": "An underground prison or pit.",
+      "kind": "thing"
+    },
+    {
+      "term": "embalm",
+      "gloss": "To treat a dead body to preserve it, an Egyptian practice.",
+      "kind": "thing",
+      "aliases": [
+        "embalmed"
+      ]
+    },
+    {
+      "term": "threshingfloor",
+      "gloss": "A flat, hard open space where grain is beaten or trodden to separate it from the husk.",
+      "kind": "thing",
+      "aliases": [
+        "threshing floor"
+      ]
+    },
+    {
+      "term": "chariot",
+      "gloss": "A light horse-drawn vehicle with two wheels, used for war and for showing rank.",
+      "kind": "thing",
+      "aliases": [
+        "chariots"
+      ]
+    },
+    {
+      "term": "sceptre",
+      "gloss": "The staff a ruler holds as a sign of royal authority.",
+      "kind": "thing",
+      "aliases": [
+        "scepter"
+      ]
+    },
+    {
+      "term": "adder",
+      "gloss": "A poisonous snake.",
+      "kind": "thing",
+      "aliases": [
+        "viper"
+      ]
+    },
+    {
+      "term": "hind",
+      "gloss": "A female deer.",
+      "kind": "thing",
+      "aliases": [
+        "doe"
+      ]
+    },
+    {
+      "term": "yemim",
+      "gloss": "A Hebrew word of unknown meaning, possibly hot springs. The King James edition reads mules.",
+      "kind": "thing"
+    },
+    {
+      "term": "Abrek",
+      "gloss": "A word called out before Joseph's chariot, probably a command to make way or kneel. Its exact meaning is uncertain.",
+      "kind": "thing"
+    },
+    {
+      "term": "camel's furniture",
+      "gloss": "The saddle and saddlebags of a camel, under which Rachel hides the idols.",
+      "kind": "thing",
+      "aliases": [
+        "camel's saddle cushion"
+      ]
+    },
+    {
+      "term": "dwell",
+      "gloss": "To live in a place.",
+      "kind": "word",
+      "aliases": [
+        "dwelt"
+      ]
+    },
+    {
+      "term": "statutes",
+      "gloss": "Fixed rules or laws.",
+      "kind": "word"
+    },
+    {
+      "term": "sporting",
+      "gloss": "Playing or caressing in a way that shows the two are husband and wife.",
+      "kind": "word",
+      "aliases": [
+        "playing with Rebekah"
+      ]
+    },
+    {
+      "term": "herdmen",
+      "gloss": "People who tend herds.",
+      "kind": "word",
+      "aliases": [
+        "herders"
+      ]
+    },
+    {
+      "term": "betimes",
+      "gloss": "Early.",
+      "kind": "word"
+    },
+    {
+      "term": "savoury meat",
+      "gloss": "Tasty cooked food. In older English, meat could mean food in general.",
+      "kind": "word"
+    },
+    {
+      "term": "subtilty",
+      "gloss": "Cunning or trickery.",
+      "kind": "word"
+    },
+    {
+      "term": "supplanted",
+      "gloss": "Taken someone's place by trickery. The name Jacob sounds like the Hebrew for this.",
+      "kind": "word"
+    },
+    {
+      "term": "yoke",
+      "gloss": "A wooden crosspiece that harnesses oxen; used as a picture of being under another's control.",
+      "kind": "word"
+    },
+    {
+      "term": "betwixt",
+      "gloss": "Between.",
+      "kind": "word"
+    },
+    {
+      "term": "charged",
+      "gloss": "Gave a strict command.",
+      "kind": "word"
+    },
+    {
+      "term": "tidings",
+      "gloss": "News.",
+      "kind": "word"
+    },
+    {
+      "term": "nought",
+      "gloss": "Nothing.",
+      "kind": "word"
+    },
+    {
+      "term": "tender eyed",
+      "gloss": "Having soft or weak eyes; the exact sense of the Hebrew is uncertain.",
+      "kind": "word"
+    },
+    {
+      "term": "well favoured",
+      "gloss": "Good-looking.",
+      "kind": "word"
+    },
+    {
+      "term": "ill favoured",
+      "gloss": "Ugly or poor-looking.",
+      "kind": "word"
+    },
+    {
+      "term": "barren",
+      "gloss": "Unable to have children.",
+      "kind": "word"
+    },
+    {
+      "term": "conceived",
+      "gloss": "Became pregnant.",
+      "kind": "word",
+      "aliases": [
+        "conceive"
+      ]
+    },
+    {
+      "term": "endued",
+      "gloss": "Provided or endowed.",
+      "kind": "word"
+    },
+    {
+      "term": "dowry",
+      "gloss": "A marriage gift. In these chapters it can mean what a husband gives to the bride's family.",
+      "kind": "word",
+      "aliases": [
+        "bride-price"
+      ]
+    },
+    {
+      "term": "reproach",
+      "gloss": "Shame or disgrace.",
+      "kind": "word"
+    },
+    {
+      "term": "ringstraked",
+      "gloss": "Marked with bands or stripes around the body.",
+      "kind": "word",
+      "aliases": [
+        "streaked"
+      ]
+    },
+    {
+      "term": "grisled",
+      "gloss": "Spotted or flecked with gray.",
+      "kind": "word",
+      "aliases": [
+        "mottled"
+      ]
+    },
+    {
+      "term": "pilled",
+      "gloss": "Peeled.",
+      "kind": "word"
+    },
+    {
+      "term": "strakes",
+      "gloss": "Stripes or streaks.",
+      "kind": "word"
+    },
+    {
+      "term": "ewes",
+      "gloss": "Female sheep.",
+      "kind": "word"
+    },
+    {
+      "term": "milch",
+      "gloss": "Giving milk.",
+      "kind": "word"
+    },
+    {
+      "term": "drove",
+      "gloss": "A group of animals moved along together.",
+      "kind": "word",
+      "aliases": [
+        "droves"
+      ]
+    },
+    {
+      "term": "appease",
+      "gloss": "To calm someone's anger, often with a gift.",
+      "kind": "word"
+    },
+    {
+      "term": "sinew",
+      "gloss": "A tendon or band of tissue joining muscle to bone.",
+      "kind": "word"
+    },
+    {
+      "term": "halted",
+      "gloss": "Limped.",
+      "kind": "word"
+    },
+    {
+      "term": "booths",
+      "gloss": "Simple shelters, often made of branches.",
+      "kind": "word"
+    },
+    {
+      "term": "defiled",
+      "gloss": "Violated or dishonored, making someone or something unclean.",
+      "kind": "word"
+    },
+    {
+      "term": "clave",
+      "gloss": "Clung or became deeply attached.",
+      "kind": "word"
+    },
+    {
+      "term": "commune",
+      "gloss": "To talk something over.",
+      "kind": "word"
+    },
+    {
+      "term": "spoiled",
+      "gloss": "Plundered, stripped of goods.",
+      "kind": "word"
+    },
+    {
+      "term": "harlot",
+      "gloss": "A prostitute.",
+      "kind": "word"
+    },
+    {
+      "term": "travailed",
+      "gloss": "Went through the pains of childbirth.",
+      "kind": "word",
+      "aliases": [
+        "travail"
+      ]
+    },
+    {
+      "term": "midwife",
+      "gloss": "A woman who helps at childbirth.",
+      "kind": "word"
+    },
+    {
+      "term": "fourscore",
+      "gloss": "Eighty. A score is twenty.",
+      "kind": "word"
+    },
+    {
+      "term": "dukes",
+      "gloss": "Chiefs or heads of clans.",
+      "kind": "word",
+      "aliases": [
+        "duke",
+        "chiefs"
+      ]
+    },
+    {
+      "term": "sheaves",
+      "gloss": "Bundles of cut grain stalks tied together.",
+      "kind": "word",
+      "aliases": [
+        "sheaf"
+      ]
+    },
+    {
+      "term": "obeisance",
+      "gloss": "A bow showing respect or submission.",
+      "kind": "word"
+    },
+    {
+      "term": "vale",
+      "gloss": "A valley.",
+      "kind": "word"
+    },
+    {
+      "term": "rent",
+      "gloss": "Tore. People tore their clothes to show grief.",
+      "kind": "word"
+    },
+    {
+      "term": "pledge",
+      "gloss": "Something handed over as a guarantee that a promise will be kept. A person can also stand as one.",
+      "kind": "word"
+    },
+    {
+      "term": "surety",
+      "gloss": "One who takes personal responsibility for another's safe return or debt.",
+      "kind": "word"
+    },
+    {
+      "term": "whoredom",
+      "gloss": "Prostitution or sexual unfaithfulness.",
+      "kind": "word"
+    },
+    {
+      "term": "overseer",
+      "gloss": "A person put in charge of a household or of others' work.",
+      "kind": "word",
+      "aliases": [
+        "overseers"
+      ]
+    },
+    {
+      "term": "wotteth",
+      "gloss": "Knows.",
+      "kind": "word"
+    },
+    {
+      "term": "ward",
+      "gloss": "Custody, being held under guard.",
+      "kind": "word"
+    },
+    {
+      "term": "bakemeats",
+      "gloss": "Baked foods.",
+      "kind": "word"
+    },
+    {
+      "term": "blasted",
+      "gloss": "Withered or blighted, here by a hot wind.",
+      "kind": "word"
+    },
+    {
+      "term": "leanfleshed",
+      "gloss": "Thin, with little flesh.",
+      "kind": "word"
+    },
+    {
+      "term": "fatfleshed",
+      "gloss": "Plump and well fed.",
+      "kind": "word"
+    },
+    {
+      "term": "discreet",
+      "gloss": "Showing good judgment.",
+      "kind": "word",
+      "aliases": [
+        "discerning"
+      ]
+    },
+    {
+      "term": "vestures",
+      "gloss": "Garments, especially fine ones.",
+      "kind": "word"
+    },
+    {
+      "term": "dearth",
+      "gloss": "A scarcity of food.",
+      "kind": "word"
+    },
+    {
+      "term": "corn",
+      "gloss": "Grain such as wheat or barley. It does not mean maize.",
+      "kind": "word"
+    },
+    {
+      "term": "laded",
+      "gloss": "Loaded.",
+      "kind": "word"
+    },
+    {
+      "term": "bereaved",
+      "gloss": "Deprived of someone, especially of a child by death.",
+      "kind": "word"
+    },
+    {
+      "term": "mischief",
+      "gloss": "Harm or serious misfortune.",
+      "kind": "word"
+    },
+    {
+      "term": "verily",
+      "gloss": "Truly.",
+      "kind": "word"
+    },
+    {
+      "term": "besought",
+      "gloss": "Begged.",
+      "kind": "word"
+    },
+    {
+      "term": "straitly",
+      "gloss": "Closely or strictly.",
+      "kind": "word"
+    },
+    {
+      "term": "messes",
+      "gloss": "Portions of food.",
+      "kind": "word",
+      "aliases": [
+        "mess"
+      ]
+    },
+    {
+      "term": "bondmen",
+      "gloss": "Slaves.",
+      "kind": "word",
+      "aliases": [
+        "bondman"
+      ]
+    },
+    {
+      "term": "divineth",
+      "gloss": "Seeks hidden knowledge through signs, here by means of a cup.",
+      "kind": "word",
+      "aliases": [
+        "divine",
+        "divination"
+      ]
+    },
+    {
+      "term": "posterity",
+      "gloss": "Descendants, or those who survive to carry on the family.",
+      "kind": "word",
+      "aliases": [
+        "remnant"
+      ]
+    },
+    {
+      "term": "earing",
+      "gloss": "Plowing.",
+      "kind": "word"
+    },
+    {
+      "term": "pilgrimage",
+      "gloss": "A lifetime seen as a journey lived in places that are not one's lasting home.",
+      "kind": "word"
+    },
+    {
+      "term": "wittingly",
+      "gloss": "Knowingly, on purpose.",
+      "kind": "word"
+    },
+    {
+      "term": "redeemed",
+      "gloss": "Rescued or delivered.",
+      "kind": "word"
+    },
+    {
+      "term": "whelp",
+      "gloss": "The young of an animal such as a lion.",
+      "kind": "word",
+      "aliases": [
+        "cub"
+      ]
+    },
+    {
+      "term": "couched",
+      "gloss": "Lay down or crouched.",
+      "kind": "word",
+      "aliases": [
+        "couching"
+      ]
+    },
+    {
+      "term": "tribute",
+      "gloss": "Payment or forced labor owed to a master.",
+      "kind": "word"
+    },
+    {
+      "term": "haven",
+      "gloss": "A harbor.",
+      "kind": "word"
+    },
+    {
+      "term": "dainties",
+      "gloss": "Choice foods.",
+      "kind": "word"
+    },
+    {
+      "term": "progenitors",
+      "gloss": "Ancestors.",
+      "kind": "word"
+    },
+    {
+      "term": "ravin",
+      "gloss": "To seize and devour prey.",
+      "kind": "word"
+    },
+    {
+      "term": "requite",
+      "gloss": "To pay back.",
+      "kind": "word"
+    },
+    {
+      "term": "trespass",
+      "gloss": "A wrong done against someone.",
+      "kind": "word"
+    },
+    {
+      "term": "lamentation",
+      "gloss": "Loud expression of grief.",
+      "kind": "word"
+    },
+    {
+      "term": "chode",
+      "gloss": "Quarreled with or scolded; an old past tense of chide.",
+      "kind": "word"
+    },
+    {
+      "term": "bowels",
+      "gloss": "In older English, the inner body as the seat of deep feeling.",
+      "kind": "word"
+    }
+  ]
+}

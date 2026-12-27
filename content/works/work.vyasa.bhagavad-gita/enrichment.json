@@ -1,0 +1,1704 @@
+{
+  "workId": "work.vyasa.bhagavad-gita",
+  "glossary": [
+    {
+      "term": "Krishna",
+      "gloss": "A divine being born in human form who serves as Arjuna's charioteer and teaches him on the battlefield. He reveals himself as the supreme Lord, source of all beings.",
+      "kind": "god",
+      "aliases": [
+        "Krishna's"
+      ]
+    },
+    {
+      "term": "Kesava",
+      "gloss": "A name for Krishna, traditionally linked to his fine, thick hair.",
+      "kind": "god",
+      "aliases": [
+        "Keshav"
+      ]
+    },
+    {
+      "term": "Govinda",
+      "gloss": "A name for Krishna meaning a finder or keeper of cows.",
+      "kind": "god"
+    },
+    {
+      "term": "Madhusudana",
+      "gloss": "A name for Krishna meaning the slayer of the demon Madhu.",
+      "kind": "god",
+      "aliases": [
+        "Madhusudan",
+        "Slayer of Madhu"
+      ]
+    },
+    {
+      "term": "Janardana",
+      "gloss": "A name for Krishna, used when Arjuna appeals to him. Arnold renders it as 'Delight of Men'.",
+      "kind": "god",
+      "aliases": [
+        "Delight of Men"
+      ]
+    },
+    {
+      "term": "Madhava",
+      "gloss": "A name for Krishna.",
+      "kind": "god"
+    },
+    {
+      "term": "Vasudeva",
+      "gloss": "A name for Krishna as the son of Vasudeva. The text also uses it for the divine as all that exists.",
+      "kind": "god",
+      "aliases": [
+        "Vasudev"
+      ]
+    },
+    {
+      "term": "Hari",
+      "gloss": "A name for Krishna and for Vishnu.",
+      "kind": "god"
+    },
+    {
+      "term": "Lord of Hearts",
+      "gloss": "A title for Krishna as the ruler of the senses and the inner self.",
+      "kind": "god",
+      "aliases": [
+        "lord of the senses"
+      ]
+    },
+    {
+      "term": "Vishnu",
+      "gloss": "The god who preserves the world; Arjuna calls Krishna by this name when he sees his cosmic form.",
+      "kind": "god"
+    },
+    {
+      "term": "Brahma",
+      "gloss": "In the modern edition, the creator god, whose day and night each last a thousand ages. Arnold also often writes Brahma where the meaning is Brahman, the supreme reality.",
+      "kind": "god",
+      "aliases": [
+        "Brahma's"
+      ]
+    },
+    {
+      "term": "Prajapati",
+      "gloss": "The lord of creatures, a creator god and father of all living things.",
+      "kind": "god",
+      "aliases": [
+        "Lord of creatures"
+      ]
+    },
+    {
+      "term": "Indra",
+      "gloss": "King of the gods, lord of storms and ruler of heaven. Arjuna is counted as his son, and Arjuna's conch is called Indra's gift.",
+      "kind": "god",
+      "aliases": [
+        "Indra's"
+      ]
+    },
+    {
+      "term": "Vasava",
+      "gloss": "Another name for Indra, king of the gods.",
+      "kind": "god"
+    },
+    {
+      "term": "Shankara",
+      "gloss": "A name for Shiva, the great god, here counted chief among the Rudras.",
+      "kind": "god",
+      "aliases": [
+        "Sankara"
+      ]
+    },
+    {
+      "term": "Kubera",
+      "gloss": "The god of wealth and lord of the Yakshas. Arnold calls him Vittesh, 'lord of riches'.",
+      "kind": "god",
+      "aliases": [
+        "Vittesh"
+      ]
+    },
+    {
+      "term": "Agni",
+      "gloss": "The god of fire.",
+      "kind": "god"
+    },
+    {
+      "term": "Vayu",
+      "gloss": "The god of the wind.",
+      "kind": "god"
+    },
+    {
+      "term": "Varuna",
+      "gloss": "The god of the waters.",
+      "kind": "god",
+      "aliases": [
+        "Varuna's"
+      ]
+    },
+    {
+      "term": "Yama",
+      "gloss": "The god of death, who judges the dead.",
+      "kind": "god"
+    },
+    {
+      "term": "Skanda",
+      "gloss": "The god of war and leader of the armies of the gods.",
+      "kind": "god"
+    },
+    {
+      "term": "Brihaspati",
+      "gloss": "The priest and teacher of the gods, also identified with the planet Jupiter.",
+      "kind": "god",
+      "aliases": [
+        "Vrihaspati"
+      ]
+    },
+    {
+      "term": "Vivasvat",
+      "gloss": "The sun god, to whom Krishna says he first taught this yoga.",
+      "kind": "god",
+      "aliases": [
+        "Vivaswata",
+        "Vivaswata's"
+      ]
+    },
+    {
+      "term": "Marichi",
+      "gloss": "The chief of the storm gods.",
+      "kind": "god",
+      "aliases": [
+        "Maritchi"
+      ]
+    },
+    {
+      "term": "Aryaman",
+      "gloss": "A deity counted as chief among the ancestral spirits.",
+      "kind": "god",
+      "aliases": [
+        "Aryam"
+      ]
+    },
+    {
+      "term": "Adityas",
+      "gloss": "A group of gods of light, sons of the goddess Aditi.",
+      "kind": "god"
+    },
+    {
+      "term": "Vasus",
+      "gloss": "A group of eight bright gods linked with the elements and natural powers.",
+      "kind": "god"
+    },
+    {
+      "term": "Rudras",
+      "gloss": "A group of fierce storm gods.",
+      "kind": "god"
+    },
+    {
+      "term": "Ashvins",
+      "gloss": "Twin horsemen gods, known as healers and linked with the dawn.",
+      "kind": "god",
+      "aliases": [
+        "Aswins"
+      ]
+    },
+    {
+      "term": "Maruts",
+      "gloss": "The troop of storm and wind gods who accompany Indra.",
+      "kind": "god"
+    },
+    {
+      "term": "Sadhyas",
+      "gloss": "A class of minor divine beings.",
+      "kind": "god"
+    },
+    {
+      "term": "Vishvas",
+      "gloss": "The Vishvedevas, a group of gods worshipped together.",
+      "kind": "god",
+      "aliases": [
+        "Viswas"
+      ]
+    },
+    {
+      "term": "Kama",
+      "gloss": "Desire personified; in Arnold, the passion that drives people to do wrong.",
+      "kind": "god"
+    },
+    {
+      "term": "Arjuna",
+      "gloss": "The third of the five Pandava brothers and the greatest archer among them. His grief at the sight of kin on both sides prompts Krishna's teaching.",
+      "kind": "person",
+      "aliases": [
+        "Arjun",
+        "Arjuna's"
+      ]
+    },
+    {
+      "term": "Sanjaya",
+      "gloss": "The narrator, who reports the battlefield events and the dialogue to the blind king Dhritarashtra.",
+      "kind": "person"
+    },
+    {
+      "term": "Dhritarashtra",
+      "gloss": "The blind king of the Kurus and father of Duryodhana. The poem opens with his question about what is happening on the field.",
+      "kind": "person",
+      "aliases": [
+        "Dhritirashtra",
+        "Dhritirashtra's"
+      ]
+    },
+    {
+      "term": "Pandu",
+      "gloss": "The late brother of Dhritarashtra and father of the five Pandava princes, including Arjuna.",
+      "kind": "person",
+      "aliases": [
+        "Pandu's"
+      ]
+    },
+    {
+      "term": "Duryodhana",
+      "gloss": "The eldest son of Dhritarashtra and leader of the army opposing the Pandavas.",
+      "kind": "person"
+    },
+    {
+      "term": "Drona",
+      "gloss": "The teacher who trained both the Kuru and Pandava princes in arms; he fights on Duryodhana's side.",
+      "kind": "person"
+    },
+    {
+      "term": "Bhishma",
+      "gloss": "The aged and revered elder of the Kurus, who commands Duryodhana's army.",
+      "kind": "person",
+      "aliases": [
+        "Bhishma's"
+      ]
+    },
+    {
+      "term": "Karna",
+      "gloss": "A great warrior and ally of Duryodhana, called the son of a charioteer.",
+      "kind": "person"
+    },
+    {
+      "term": "Kripa",
+      "gloss": "A teacher of arms to the princes, fighting on Duryodhana's side.",
+      "kind": "person"
+    },
+    {
+      "term": "Ashvatthaman",
+      "gloss": "The son of Drona, a warrior on Duryodhana's side.",
+      "kind": "person",
+      "aliases": [
+        "Aswatthaman"
+      ]
+    },
+    {
+      "term": "Vikarna",
+      "gloss": "One of Duryodhana's brothers.",
+      "kind": "person"
+    },
+    {
+      "term": "Somadatta",
+      "gloss": "A Kuru ally whose son fights for Duryodhana. Arnold names the son Saumadatti.",
+      "kind": "person",
+      "aliases": [
+        "Saumadatti"
+      ]
+    },
+    {
+      "term": "Jayadratha",
+      "gloss": "A king allied with Duryodhana.",
+      "kind": "person",
+      "aliases": [
+        "Jyadratha"
+      ]
+    },
+    {
+      "term": "Yudhishthira",
+      "gloss": "The eldest of the Pandava brothers, son of Kunti, known for his righteousness.",
+      "kind": "person",
+      "aliases": [
+        "Yudhisthira"
+      ]
+    },
+    {
+      "term": "Bhima",
+      "gloss": "The second Pandava brother, known for his great strength and huge appetite.",
+      "kind": "person"
+    },
+    {
+      "term": "Nakula",
+      "gloss": "One of the twin youngest Pandava brothers.",
+      "kind": "person"
+    },
+    {
+      "term": "Sahadeva",
+      "gloss": "One of the twin youngest Pandava brothers.",
+      "kind": "person",
+      "aliases": [
+        "Sahadev"
+      ]
+    },
+    {
+      "term": "Kunti",
+      "gloss": "Mother of Arjuna and his two elder brothers. Calling Arjuna 'son of Kunti' is a form of honor.",
+      "kind": "person",
+      "aliases": [
+        "Kunti's"
+      ]
+    },
+    {
+      "term": "Pritha",
+      "gloss": "Another name for Kunti, Arjuna's mother; Krishna often calls Arjuna 'son of Pritha'.",
+      "kind": "person",
+      "aliases": [
+        "Pritha's"
+      ]
+    },
+    {
+      "term": "Draupadi",
+      "gloss": "The daughter of King Drupada and wife of the Pandava brothers. Her sons fight in their army.",
+      "kind": "person",
+      "aliases": [
+        "Drupadi",
+        "Drupadi's"
+      ]
+    },
+    {
+      "term": "Subhadra",
+      "gloss": "Krishna's sister and Arjuna's wife. Her son, who fights for the Pandavas, is Abhimanyu.",
+      "kind": "person",
+      "aliases": [
+        "Subhadra's"
+      ]
+    },
+    {
+      "term": "Drupada",
+      "gloss": "King of Panchala, father of Draupadi and an ally of the Pandavas.",
+      "kind": "person"
+    },
+    {
+      "term": "Dhrishtadyumna",
+      "gloss": "The son of Drupada and a commander of the Pandava army.",
+      "kind": "person",
+      "aliases": [
+        "Dhrishtadyumn",
+        "son of Drupada"
+      ]
+    },
+    {
+      "term": "Shikhandi",
+      "gloss": "A son of Drupada and a great chariot warrior on the Pandava side.",
+      "kind": "person",
+      "aliases": [
+        "Sikhandi"
+      ]
+    },
+    {
+      "term": "Virata",
+      "gloss": "A king who sheltered the Pandavas during a year in hiding and fights as their ally.",
+      "kind": "person"
+    },
+    {
+      "term": "Yuyudhana",
+      "gloss": "A warrior of Krishna's people, also called Satyaki, who fights for the Pandavas.",
+      "kind": "person",
+      "aliases": [
+        "Yuyudhan",
+        "Satyaki"
+      ]
+    },
+    {
+      "term": "Dhrishtaketu",
+      "gloss": "A king allied with the Pandavas.",
+      "kind": "person",
+      "aliases": [
+        "Dhrishtaket"
+      ]
+    },
+    {
+      "term": "Chekitana",
+      "gloss": "A warrior allied with the Pandavas.",
+      "kind": "person",
+      "aliases": [
+        "Chekitan"
+      ]
+    },
+    {
+      "term": "Purujit",
+      "gloss": "A warrior on the Pandava side.",
+      "kind": "person"
+    },
+    {
+      "term": "Kuntibhoja",
+      "gloss": "A king on the Pandava side; he was the foster father of Kunti.",
+      "kind": "person",
+      "aliases": [
+        "Kuntibhoj"
+      ]
+    },
+    {
+      "term": "Saivya",
+      "gloss": "A king who fights on the Pandava side.",
+      "kind": "person"
+    },
+    {
+      "term": "Yudhamanyu",
+      "gloss": "A brave warrior on the Pandava side.",
+      "kind": "person"
+    },
+    {
+      "term": "Uttamaujas",
+      "gloss": "A brave warrior on the Pandava side.",
+      "kind": "person",
+      "aliases": [
+        "Uttamauj"
+      ]
+    },
+    {
+      "term": "Manu",
+      "gloss": "The forefather of humankind and first lawgiver. The plural refers to the successive forefathers of the ages of the world.",
+      "kind": "person",
+      "aliases": [
+        "Manus"
+      ]
+    },
+    {
+      "term": "Ikshvaku",
+      "gloss": "An early king, son of Manu and founder of the royal line of the sun.",
+      "kind": "person",
+      "aliases": [
+        "Ikshwaku"
+      ]
+    },
+    {
+      "term": "Janaka",
+      "gloss": "A king famous for reaching perfection while continuing to carry out his duties.",
+      "kind": "person",
+      "aliases": [
+        "Janak"
+      ]
+    },
+    {
+      "term": "Narada",
+      "gloss": "A divine sage who travels between heaven and earth.",
+      "kind": "person"
+    },
+    {
+      "term": "Asita",
+      "gloss": "An ancient sage, named among those who declare Krishna's divinity.",
+      "kind": "person"
+    },
+    {
+      "term": "Devala",
+      "gloss": "An ancient sage, named among those who declare Krishna's divinity.",
+      "kind": "person",
+      "aliases": [
+        "Devalas"
+      ]
+    },
+    {
+      "term": "Vyasa",
+      "gloss": "The sage traditionally credited with composing the Mahabharata, of which this poem is part. Sanjaya says it is by Vyasa's grace that he heard the dialogue.",
+      "kind": "person",
+      "aliases": [
+        "Vyasa's"
+      ]
+    },
+    {
+      "term": "Bhrigu",
+      "gloss": "One of the great ancient sages.",
+      "kind": "person"
+    },
+    {
+      "term": "Kapila",
+      "gloss": "A sage traditionally regarded as the founder of the Sankhya philosophy.",
+      "kind": "person"
+    },
+    {
+      "term": "Ushanas",
+      "gloss": "An ancient sage and poet, known for wisdom and statecraft.",
+      "kind": "person",
+      "aliases": [
+        "Usana"
+      ]
+    },
+    {
+      "term": "Chitraratha",
+      "gloss": "The chief of the Gandharvas, the heavenly musicians.",
+      "kind": "person",
+      "aliases": [
+        "Chitrarath"
+      ]
+    },
+    {
+      "term": "Prahlada",
+      "gloss": "A prince born among the demons who was devoted to Vishnu.",
+      "kind": "person"
+    },
+    {
+      "term": "Rama",
+      "gloss": "A great warrior hero, usually understood as the prince of the epic Ramayana and an earthly form of Vishnu.",
+      "kind": "person"
+    },
+    {
+      "term": "Pandavas",
+      "gloss": "The five sons of Pandu (Yudhishthira, Bhima, Arjuna, Nakula and Sahadeva) and the army that fights for them.",
+      "kind": "people"
+    },
+    {
+      "term": "Kurus",
+      "gloss": "The royal family to which both sides belong, though the name often means Dhritarashtra's side. Arjuna is also addressed as a son or prince of the Kurus.",
+      "kind": "people",
+      "aliases": [
+        "Kuru"
+      ]
+    },
+    {
+      "term": "Bharata",
+      "gloss": "An ancient king and ancestor of both warring families. 'Bharata' and 'best of the Bharatas' are honorific forms of address, mostly for Arjuna.",
+      "kind": "people",
+      "aliases": [
+        "Bharatas"
+      ]
+    },
+    {
+      "term": "Vrishni",
+      "gloss": "The clan into which Krishna was born.",
+      "kind": "people"
+    },
+    {
+      "term": "brahmins",
+      "gloss": "The priestly and learned class, the first of the four social orders. In Arnold, 'Brahmans' means these priests, while 'Brahm' means the supreme reality.",
+      "kind": "people",
+      "aliases": [
+        "brahmin",
+        "Brahmans",
+        "Brahman's"
+      ]
+    },
+    {
+      "term": "Kshatriya",
+      "gloss": "A member of the warrior and ruling class, the second of the four social orders.",
+      "kind": "people",
+      "aliases": [
+        "Kshattriya",
+        "Kshatriyas",
+        "Kshatriya's"
+      ]
+    },
+    {
+      "term": "Vaisya",
+      "gloss": "A member of the class of farmers, herders and merchants.",
+      "kind": "people",
+      "aliases": [
+        "vaishyas",
+        "Vaisyas",
+        "Vaisya's"
+      ]
+    },
+    {
+      "term": "Sudra",
+      "gloss": "A member of the fourth social order, whose work is to serve.",
+      "kind": "people",
+      "aliases": [
+        "shudras",
+        "Sudras",
+        "Sudra's"
+      ]
+    },
+    {
+      "term": "outcaste",
+      "gloss": "A person outside the four social orders, regarded in that society as of the lowest standing.",
+      "kind": "people",
+      "aliases": [
+        "Outcast"
+      ]
+    },
+    {
+      "term": "Sankhyans",
+      "gloss": "Followers of the Sankhya school, who seek freedom through knowledge and reflection.",
+      "kind": "people"
+    },
+    {
+      "term": "Gandharvas",
+      "gloss": "Heavenly musicians and singers.",
+      "kind": "people"
+    },
+    {
+      "term": "Yakshas",
+      "gloss": "Nature spirits who attend Kubera and guard treasure.",
+      "kind": "people"
+    },
+    {
+      "term": "Rakshasas",
+      "gloss": "Fierce demonic beings.",
+      "kind": "people"
+    },
+    {
+      "term": "Asuras",
+      "gloss": "Powerful beings opposed to the gods; the text uses the word for demonic natures.",
+      "kind": "people",
+      "aliases": [
+        "demons"
+      ]
+    },
+    {
+      "term": "Daityas",
+      "gloss": "A family of demons, descendants of the goddess Diti.",
+      "kind": "people"
+    },
+    {
+      "term": "Siddhas",
+      "gloss": "Perfected beings who have gained spiritual powers and live in the heavens.",
+      "kind": "people",
+      "aliases": [
+        "perfected ones"
+      ]
+    },
+    {
+      "term": "Ushmapas",
+      "gloss": "Ancestral spirits who feed on the warmth or steam of food offerings.",
+      "kind": "people"
+    },
+    {
+      "term": "Pitris",
+      "gloss": "The spirits of the forefathers, who receive offerings from their descendants.",
+      "kind": "people",
+      "aliases": [
+        "ancestors"
+      ]
+    },
+    {
+      "term": "Bhuts",
+      "gloss": "Spirits or ghosts, often of a troubling kind.",
+      "kind": "people",
+      "aliases": [
+        "Bhutas"
+      ]
+    },
+    {
+      "term": "Pretas",
+      "gloss": "Ghosts of the dead.",
+      "kind": "people"
+    },
+    {
+      "term": "Rishis",
+      "gloss": "Seers of ancient times to whom sacred knowledge was revealed.",
+      "kind": "people",
+      "aliases": [
+        "seers"
+      ]
+    },
+    {
+      "term": "Devarshis",
+      "gloss": "Sages of divine rank who move among the gods.",
+      "kind": "people",
+      "aliases": [
+        "divine sages"
+      ]
+    },
+    {
+      "term": "Kurukshetra",
+      "gloss": "The plain where the two armies meet, also regarded as a sacred ground. The whole dialogue takes place there.",
+      "kind": "place"
+    },
+    {
+      "term": "Kashi",
+      "gloss": "An ancient city and kingdom, now Varanasi, whose king fights for the Pandavas.",
+      "kind": "place",
+      "aliases": [
+        "Kasi",
+        "Kasi's"
+      ]
+    },
+    {
+      "term": "Three Worlds",
+      "gloss": "Heaven, earth and the lower regions, meaning the whole of creation.",
+      "kind": "place"
+    },
+    {
+      "term": "Swarga",
+      "gloss": "The heaven of Indra, a paradise enjoyed for a time as the reward of good deeds before rebirth.",
+      "kind": "place",
+      "aliases": [
+        "Swarga's"
+      ]
+    },
+    {
+      "term": "Narak",
+      "gloss": "Hell, a place of suffering after death.",
+      "kind": "place",
+      "aliases": [
+        "Naraka"
+      ]
+    },
+    {
+      "term": "Meru",
+      "gloss": "The mythical golden mountain at the center of the universe.",
+      "kind": "place"
+    },
+    {
+      "term": "Mandara",
+      "gloss": "A mythical mountain used as a churning rod to stir the ocean for the nectar of immortality, with the serpent Vasuki as the rope.",
+      "kind": "place"
+    },
+    {
+      "term": "Himalaya",
+      "gloss": "The great mountain range north of India.",
+      "kind": "place",
+      "aliases": [
+        "Himala's"
+      ]
+    },
+    {
+      "term": "Ganges",
+      "gloss": "The sacred river of northern India.",
+      "kind": "place"
+    },
+    {
+      "term": "dharma",
+      "gloss": "The right order of things and the duty that upholds it. It covers both cosmic law and the particular duty that belongs to a person.",
+      "kind": "concept"
+    },
+    {
+      "term": "karma",
+      "gloss": "Action, and the force by which actions bind a person to their results and to rebirth.",
+      "kind": "concept"
+    },
+    {
+      "term": "Karmabandh",
+      "gloss": "The bondage created by one's own deeds, which ties the soul to rebirth.",
+      "kind": "concept"
+    },
+    {
+      "term": "Yoga",
+      "gloss": "A discipline that joins the self to the divine. In this book it covers disciplined action, knowledge, meditation and devotion.",
+      "kind": "concept",
+      "aliases": [
+        "Yog"
+      ]
+    },
+    {
+      "term": "yogi",
+      "gloss": "A person who practices yoga, especially one who has gained steadiness and self-mastery.",
+      "kind": "concept",
+      "aliases": [
+        "Yogin",
+        "Yogins",
+        "yogis",
+        "Yojin"
+      ]
+    },
+    {
+      "term": "Yukta",
+      "gloss": "A person who is joined or disciplined in yoga.",
+      "kind": "concept",
+      "aliases": [
+        "Yogayukt"
+      ]
+    },
+    {
+      "term": "Sankhya",
+      "gloss": "A school of thought that separates spirit from nature; here it means the way of knowledge and clear reasoning.",
+      "kind": "concept"
+    },
+    {
+      "term": "Self",
+      "gloss": "The innermost self, which the text says is unborn, undying and untouched by the death of the body.",
+      "kind": "concept"
+    },
+    {
+      "term": "Brahman",
+      "gloss": "The supreme, unchanging reality behind all things.",
+      "kind": "concept",
+      "aliases": [
+        "Brahm",
+        "Parabrahm",
+        "Para-Brahm"
+      ]
+    },
+    {
+      "term": "Sabdabrahm",
+      "gloss": "Arnold's term for the spoken Veda, the letter of scripture.",
+      "kind": "concept"
+    },
+    {
+      "term": "adhyatma",
+      "gloss": "The supreme reality as it dwells in each being as its own self.",
+      "kind": "concept",
+      "aliases": [
+        "Adhyatman"
+      ]
+    },
+    {
+      "term": "adhibhuta",
+      "gloss": "The realm of perishable beings and material things.",
+      "kind": "concept"
+    },
+    {
+      "term": "adhidaiva",
+      "gloss": "The realm of the gods, explained as the spirit that lies behind all beings.",
+      "kind": "concept"
+    },
+    {
+      "term": "adhiyajna",
+      "gloss": "The lord of sacrifice, whom Krishna identifies as himself within the body.",
+      "kind": "concept"
+    },
+    {
+      "term": "Purusha",
+      "gloss": "Spirit or person: the conscious being behind nature. It also names the supreme divine Person.",
+      "kind": "concept"
+    },
+    {
+      "term": "Purushottama",
+      "gloss": "The highest Person, a title for Krishna as standing above both perishable and imperishable beings.",
+      "kind": "concept",
+      "aliases": [
+        "Supreme Person",
+        "Life Supreme"
+      ]
+    },
+    {
+      "term": "Prakriti",
+      "gloss": "Material nature, from which bodies, minds and all activity arise.",
+      "kind": "concept"
+    },
+    {
+      "term": "qualities",
+      "gloss": "The three strands of nature, called gunas in Sanskrit: goodness, passion and darkness. They shape all character and action and bind the soul to the body.",
+      "kind": "concept",
+      "aliases": [
+        "three qualities"
+      ]
+    },
+    {
+      "term": "sattva",
+      "gloss": "The quality of goodness, clarity and balance, which binds through attachment to happiness and knowledge.",
+      "kind": "concept",
+      "aliases": [
+        "Sattwan",
+        "sattvic",
+        "Soothfastness"
+      ]
+    },
+    {
+      "term": "rajas",
+      "gloss": "The quality of passion and restless activity, which binds through desire and attachment to action.",
+      "kind": "concept",
+      "aliases": [
+        "rajasic"
+      ]
+    },
+    {
+      "term": "tamas",
+      "gloss": "The quality of darkness, dullness and ignorance, which binds through heedlessness, sloth and sleep.",
+      "kind": "concept",
+      "aliases": [
+        "tamasic"
+      ]
+    },
+    {
+      "term": "field",
+      "gloss": "In chapter 13, the body together with the mind, senses and all that is experienced through them. Elsewhere it can simply mean the battlefield.",
+      "kind": "concept",
+      "aliases": [
+        "Kshetra"
+      ]
+    },
+    {
+      "term": "knower of the field",
+      "gloss": "The conscious spirit that observes the field, which Krishna says is himself in every body.",
+      "kind": "concept",
+      "aliases": [
+        "Kshetrajna"
+      ]
+    },
+    {
+      "term": "renunciation",
+      "gloss": "Giving up. The text teaches that true renunciation is giving up attachment to the fruits of action, not giving up action itself.",
+      "kind": "concept",
+      "aliases": [
+        "Renouncer",
+        "Renounce"
+      ]
+    },
+    {
+      "term": "Sannyas",
+      "gloss": "Renunciation; a Sanyasi is one who has renounced. Arnold uses it for giving up acts that spring from desire.",
+      "kind": "concept",
+      "aliases": [
+        "Sanyasi"
+      ]
+    },
+    {
+      "term": "Tyaga",
+      "gloss": "Letting go, explained as giving up the fruit of one's actions.",
+      "kind": "concept"
+    },
+    {
+      "term": "devotion",
+      "gloss": "Loving, single-minded dedication to God, called bhakti in Sanskrit.",
+      "kind": "concept",
+      "aliases": [
+        "devoted"
+      ]
+    },
+    {
+      "term": "non-attachment",
+      "gloss": "Freedom from clinging to things, people and results.",
+      "kind": "concept",
+      "aliases": [
+        "Detachment"
+      ]
+    },
+    {
+      "term": "dispassion",
+      "gloss": "Freedom from being pulled by craving or strong feeling.",
+      "kind": "concept"
+    },
+    {
+      "term": "liberation",
+      "gloss": "Freedom from the cycle of birth and death, known in Sanskrit as moksha.",
+      "kind": "concept",
+      "aliases": [
+        "deliverance"
+      ]
+    },
+    {
+      "term": "nirvana",
+      "gloss": "The stilling of all craving and ego; here, the peace of being one with Brahman.",
+      "kind": "concept"
+    },
+    {
+      "term": "maya",
+      "gloss": "The divine power of appearance that veils the true reality behind the changing world.",
+      "kind": "concept",
+      "aliases": [
+        "illusion"
+      ]
+    },
+    {
+      "term": "unmanifest",
+      "gloss": "What has no visible form: the hidden source from which things appear and into which they return.",
+      "kind": "concept",
+      "aliases": [
+        "Unmanifested"
+      ]
+    },
+    {
+      "term": "imperishable",
+      "gloss": "What cannot decay or be destroyed, used of the supreme reality and the self.",
+      "kind": "concept"
+    },
+    {
+      "term": "Vedas",
+      "gloss": "The oldest and most sacred scriptures of India, mainly hymns and instructions for ritual.",
+      "kind": "concept",
+      "aliases": [
+        "Ved",
+        "Veds",
+        "Vedic"
+      ]
+    },
+    {
+      "term": "Rig",
+      "gloss": "The Rig Veda, the oldest of the Vedas, a collection of hymns.",
+      "kind": "concept",
+      "aliases": [
+        "Rig-Veda"
+      ]
+    },
+    {
+      "term": "Sama Veda",
+      "gloss": "The Veda of chants sung at sacrifices.",
+      "kind": "concept",
+      "aliases": [
+        "Sama-Veda",
+        "Sama-Ved",
+        "Sama"
+      ]
+    },
+    {
+      "term": "Yajur Veda",
+      "gloss": "The Veda of the formulas recited during sacrifice.",
+      "kind": "concept",
+      "aliases": [
+        "Yajur-Ved"
+      ]
+    },
+    {
+      "term": "Shastras",
+      "gloss": "Sacred books that lay down rules of conduct and worship.",
+      "kind": "concept",
+      "aliases": [
+        "scriptures"
+      ]
+    },
+    {
+      "term": "sacrifice",
+      "gloss": "A ritual offering to the gods, often into fire. The text widens it to any action done as an offering.",
+      "kind": "concept"
+    },
+    {
+      "term": "austerity",
+      "gloss": "Strict self-discipline of body, speech or mind practiced for spiritual ends.",
+      "kind": "concept",
+      "aliases": [
+        "penance",
+        "austerities"
+      ]
+    },
+    {
+      "term": "caste",
+      "gloss": "The inherited social orders of priests, warriors, farmers and traders, and servants.",
+      "kind": "concept",
+      "aliases": [
+        "castes",
+        "Four Castes"
+      ]
+    },
+    {
+      "term": "twice-born",
+      "gloss": "Members of the upper social orders, who undergo a sacred initiation regarded as a second birth.",
+      "kind": "concept",
+      "aliases": [
+        "Twice-borns"
+      ]
+    },
+    {
+      "term": "Kalpa",
+      "gloss": "A vast age of the world, equal to a day of Brahma, at the end of which all things dissolve.",
+      "kind": "concept",
+      "aliases": [
+        "Kalpas"
+      ]
+    },
+    {
+      "term": "Yugas",
+      "gloss": "The great ages of the world, which repeat in cycles.",
+      "kind": "concept"
+    },
+    {
+      "term": "Pralyas",
+      "gloss": "The dissolutions of the world at the end of a cosmic age.",
+      "kind": "concept"
+    },
+    {
+      "term": "SAT",
+      "gloss": "A sacred word meaning what is real and good.",
+      "kind": "concept"
+    },
+    {
+      "term": "ASAT",
+      "gloss": "Meaning unreal or not being, the opposite of SAT.",
+      "kind": "concept"
+    },
+    {
+      "term": "TAT",
+      "gloss": "A sacred word meaning 'That', pointing to Brahman.",
+      "kind": "concept"
+    },
+    {
+      "term": "AKSHARAM",
+      "gloss": "The imperishable or unchanging, a name for the highest goal.",
+      "kind": "concept"
+    },
+    {
+      "term": "opposites",
+      "gloss": "Contrasting experiences such as pleasure and pain or heat and cold, which pull the mind back and forth.",
+      "kind": "concept",
+      "aliases": [
+        "pairs of opposites"
+      ]
+    },
+    {
+      "term": "Brahmacharya",
+      "gloss": "The vow of a student or seeker to live chastely and with self-restraint.",
+      "kind": "concept",
+      "aliases": [
+        "chastity",
+        "Brahmacharya's"
+      ]
+    },
+    {
+      "term": "Mahatma",
+      "gloss": "A great soul; a person of noble and spiritually advanced nature.",
+      "kind": "concept",
+      "aliases": [
+        "mahatmas",
+        "great souls"
+      ]
+    },
+    {
+      "term": "Guru",
+      "gloss": "A revered teacher and spiritual guide.",
+      "kind": "concept",
+      "aliases": [
+        "Gurus"
+      ]
+    },
+    {
+      "term": "OM",
+      "gloss": "The most sacred syllable, chanted in prayer and ritual and identified with Brahman.",
+      "kind": "thing"
+    },
+    {
+      "term": "Mantra",
+      "gloss": "A sacred verse or formula recited in worship.",
+      "kind": "thing"
+    },
+    {
+      "term": "Gayatri",
+      "gloss": "A sacred Vedic meter of twenty-four syllables, and the famous prayer set in it.",
+      "kind": "thing"
+    },
+    {
+      "term": "Brihat Saman",
+      "gloss": "A particular hymn among the chants of the Sama Veda.",
+      "kind": "thing",
+      "aliases": [
+        "Vrihatsam"
+      ]
+    },
+    {
+      "term": "conch",
+      "gloss": "A large seashell blown as a horn to signal in battle.",
+      "kind": "thing",
+      "aliases": [
+        "conches",
+        "battle-shells"
+      ]
+    },
+    {
+      "term": "Panchajanya",
+      "gloss": "The name of Krishna's conch.",
+      "kind": "thing"
+    },
+    {
+      "term": "Devadatta",
+      "gloss": "The name of Arjuna's conch, meaning 'god-given'.",
+      "kind": "thing"
+    },
+    {
+      "term": "Paundra",
+      "gloss": "The name of Bhima's great conch.",
+      "kind": "thing"
+    },
+    {
+      "term": "Anantavijaya",
+      "gloss": "The name of Yudhishthira's conch, meaning 'endless victory'.",
+      "kind": "thing"
+    },
+    {
+      "term": "Sughosha",
+      "gloss": "The name of Nakula's conch, meaning 'sweet-toned'.",
+      "kind": "thing"
+    },
+    {
+      "term": "Manipushpaka",
+      "gloss": "The name of Sahadeva's conch, meaning 'jewel-flowered'.",
+      "kind": "thing"
+    },
+    {
+      "term": "Gandiva",
+      "gloss": "Arjuna's famous divine bow.",
+      "kind": "thing",
+      "aliases": [
+        "Gandiv"
+      ]
+    },
+    {
+      "term": "chariot",
+      "gloss": "A horse-drawn war vehicle carrying a warrior and a driver. Krishna drives Arjuna's.",
+      "kind": "thing",
+      "aliases": [
+        "chariots"
+      ]
+    },
+    {
+      "term": "Hanuman",
+      "gloss": "The divine monkey hero, devoted to Rama, whose figure is on Arjuna's banner.",
+      "kind": "thing"
+    },
+    {
+      "term": "discus",
+      "gloss": "A sharp-edged throwing wheel, a divine weapon carried by Vishnu.",
+      "kind": "thing",
+      "aliases": [
+        "disc"
+      ]
+    },
+    {
+      "term": "mace",
+      "gloss": "A heavy war club, one of the emblems of Vishnu.",
+      "kind": "thing"
+    },
+    {
+      "term": "Garuda",
+      "gloss": "The great divine bird on which Vishnu rides.",
+      "kind": "thing",
+      "aliases": [
+        "Garud"
+      ]
+    },
+    {
+      "term": "Airavata",
+      "gloss": "The white elephant ridden by Indra.",
+      "kind": "thing"
+    },
+    {
+      "term": "Uchchaihshravas",
+      "gloss": "A divine white horse said to have arisen when the gods and demons churned the ocean for nectar.",
+      "kind": "thing",
+      "aliases": [
+        "Uchchaisravas"
+      ]
+    },
+    {
+      "term": "Vasuki",
+      "gloss": "A king of the serpents.",
+      "kind": "thing"
+    },
+    {
+      "term": "Ananta",
+      "gloss": "The endless cosmic serpent on whose coils Vishnu reclines.",
+      "kind": "thing"
+    },
+    {
+      "term": "Makar",
+      "gloss": "A mythical sea creature resembling a crocodile.",
+      "kind": "thing",
+      "aliases": [
+        "crocodile"
+      ]
+    },
+    {
+      "term": "Kamadhuk",
+      "gloss": "The divine cow that grants every wish.",
+      "kind": "thing",
+      "aliases": [
+        "Kamaduk",
+        "Cow of Plenty",
+        "wish-granting cow"
+      ]
+    },
+    {
+      "term": "soma",
+      "gloss": "A sacred drink pressed from a plant and offered to the gods in Vedic ritual.",
+      "kind": "thing",
+      "aliases": [
+        "Soma-wine"
+      ]
+    },
+    {
+      "term": "nectar",
+      "gloss": "The drink of immortality of the gods; used as an image for supreme sweetness and deathlessness.",
+      "kind": "thing",
+      "aliases": [
+        "Amrit"
+      ]
+    },
+    {
+      "term": "ashvattha",
+      "gloss": "The sacred fig tree. In chapter 15 an upside-down ashvattha, rooted above, stands for the world of becoming.",
+      "kind": "thing",
+      "aliases": [
+        "Aswattha",
+        "sacred fig",
+        "fig-tree",
+        "Banyan-tree"
+      ]
+    },
+    {
+      "term": "kusha",
+      "gloss": "A grass held sacred in India, used in rituals and laid as a seat for meditation.",
+      "kind": "thing",
+      "aliases": [
+        "Kusa-grass"
+      ]
+    },
+    {
+      "term": "lotus",
+      "gloss": "A water flower that stays unwetted by the water around it, an image of purity and detachment.",
+      "kind": "thing",
+      "aliases": [
+        "Lotus-eyed",
+        "lotus-throne"
+      ]
+    },
+    {
+      "term": "clarified butter",
+      "gloss": "Butter heated and strained, poured into the fire as an offering.",
+      "kind": "thing",
+      "aliases": [
+        "ghee"
+      ]
+    },
+    {
+      "term": "funeral-cakes",
+      "gloss": "Balls of rice offered with water to nourish the spirits of dead ancestors.",
+      "kind": "thing",
+      "aliases": [
+        "Funeral-Cake",
+        "offerings of rice and water"
+      ]
+    },
+    {
+      "term": "city with nine gates",
+      "gloss": "An image for the human body, whose nine openings are the gates.",
+      "kind": "thing",
+      "aliases": [
+        "nine gates",
+        "nine gateways"
+      ]
+    },
+    {
+      "term": "arrayed",
+      "gloss": "Drawn up in order, especially an army ready for battle.",
+      "kind": "word",
+      "aliases": [
+        "ranged"
+      ]
+    },
+    {
+      "term": "marshalled",
+      "gloss": "Gathered and arranged in battle order.",
+      "kind": "word"
+    },
+    {
+      "term": "host",
+      "gloss": "A very large army or crowd.",
+      "kind": "word",
+      "aliases": [
+        "hosts"
+      ]
+    },
+    {
+      "term": "grandsire",
+      "gloss": "A grandfather or revered old ancestor.",
+      "kind": "word",
+      "aliases": [
+        "Grandsires"
+      ]
+    },
+    {
+      "term": "sires",
+      "gloss": "Fathers or forefathers.",
+      "kind": "word"
+    },
+    {
+      "term": "kith",
+      "gloss": "Friends, neighbors and relations.",
+      "kind": "word"
+    },
+    {
+      "term": "kinsmen",
+      "gloss": "Relatives.",
+      "kind": "word",
+      "aliases": [
+        "kin",
+        "Kinsfolk",
+        "kindred"
+      ]
+    },
+    {
+      "term": "clangour",
+      "gloss": "A loud, ringing din.",
+      "kind": "word"
+    },
+    {
+      "term": "foemen",
+      "gloss": "Enemies.",
+      "kind": "word",
+      "aliases": [
+        "foemen's"
+      ]
+    },
+    {
+      "term": "Winded",
+      "gloss": "Blew, as one blows a horn or shell.",
+      "kind": "word"
+    },
+    {
+      "term": "ensign-badge",
+      "gloss": "The emblem on a warrior's banner.",
+      "kind": "word"
+    },
+    {
+      "term": "arbitrament",
+      "gloss": "The settling of a dispute by a decisive judge or means; here, by war.",
+      "kind": "word"
+    },
+    {
+      "term": "Betwixt",
+      "gloss": "Between.",
+      "kind": "word",
+      "aliases": [
+        "'twixt"
+      ]
+    },
+    {
+      "term": "nigh",
+      "gloss": "Near.",
+      "kind": "word"
+    },
+    {
+      "term": "spake",
+      "gloss": "Spoke.",
+      "kind": "word"
+    },
+    {
+      "term": "Aho",
+      "gloss": "An exclamation of grief or dismay.",
+      "kind": "word"
+    },
+    {
+      "term": "Ahovat",
+      "gloss": "A Sanskrit exclamation of sorrow, like 'alas'.",
+      "kind": "word"
+    },
+    {
+      "term": "mutable",
+      "gloss": "Liable to change.",
+      "kind": "word"
+    },
+    {
+      "term": "wotteth",
+      "gloss": "Knows.",
+      "kind": "word",
+      "aliases": [
+        "wottest"
+      ]
+    },
+    {
+      "term": "betide",
+      "gloss": "Happen to.",
+      "kind": "word",
+      "aliases": [
+        "befalls",
+        "befall"
+      ]
+    },
+    {
+      "term": "Albeit",
+      "gloss": "Although.",
+      "kind": "word"
+    },
+    {
+      "term": "contemning",
+      "gloss": "Scorning, treating as worthless.",
+      "kind": "word"
+    },
+    {
+      "term": "equability",
+      "gloss": "Evenness of mind that stays calm in good and bad.",
+      "kind": "word",
+      "aliases": [
+        "equable"
+      ]
+    },
+    {
+      "term": "Specious",
+      "gloss": "Seeming right or convincing on the surface but actually wrong.",
+      "kind": "word"
+    },
+    {
+      "term": "Nought",
+      "gloss": "Nothing.",
+      "kind": "word",
+      "aliases": [
+        "Naught"
+      ]
+    },
+    {
+      "term": "quittance",
+      "gloss": "Release or freedom from a debt or burden; 'quit of' means free from.",
+      "kind": "word"
+    },
+    {
+      "term": "Wrought",
+      "gloss": "Made, done or worked.",
+      "kind": "word"
+    },
+    {
+      "term": "votary",
+      "gloss": "A devoted worshipper or follower.",
+      "kind": "word",
+      "aliases": [
+        "votaries"
+      ]
+    },
+    {
+      "term": "twain",
+      "gloss": "Two.",
+      "kind": "word"
+    },
+    {
+      "term": "laud",
+      "gloss": "Praise highly.",
+      "kind": "word"
+    },
+    {
+      "term": "Surcease",
+      "gloss": "Ceasing, bringing to an end.",
+      "kind": "word"
+    },
+    {
+      "term": "wendeth",
+      "gloss": "Goes, makes its way.",
+      "kind": "word",
+      "aliases": [
+        "wends",
+        "wend"
+      ]
+    },
+    {
+      "term": "Cumberless",
+      "gloss": "Free of burdens.",
+      "kind": "word"
+    },
+    {
+      "term": "Fain",
+      "gloss": "Gladly or eagerly; 'fain would I' means 'I would like to'.",
+      "kind": "word"
+    },
+    {
+      "term": "Soothfast",
+      "gloss": "True and faithful; Arnold uses it for the quality of goodness.",
+      "kind": "word"
+    },
+    {
+      "term": "ineffable",
+      "gloss": "Too great to be put into words.",
+      "kind": "word"
+    },
+    {
+      "term": "shent",
+      "gloss": "Ruined or put to shame.",
+      "kind": "word"
+    },
+    {
+      "term": "dross",
+      "gloss": "Waste matter removed from metal; worthless residue.",
+      "kind": "word"
+    },
+    {
+      "term": "effulgence",
+      "gloss": "Brilliant radiance.",
+      "kind": "word"
+    },
+    {
+      "term": "travail",
+      "gloss": "Painful labor or effort.",
+      "kind": "word"
+    },
+    {
+      "term": "lustral",
+      "gloss": "Used in ritual washing to purify.",
+      "kind": "word"
+    },
+    {
+      "term": "Immanent",
+      "gloss": "Present within all things.",
+      "kind": "word"
+    },
+    {
+      "term": "semblance",
+      "gloss": "An outward form or appearance.",
+      "kind": "word",
+      "aliases": [
+        "semblances"
+      ]
+    },
+    {
+      "term": "anadem",
+      "gloss": "A wreath or crown for the head.",
+      "kind": "word"
+    },
+    {
+      "term": "Tushes",
+      "gloss": "Tusks or long pointed teeth.",
+      "kind": "word",
+      "aliases": [
+        "tushed"
+      ]
+    },
+    {
+      "term": "visage",
+      "gloss": "A face or appearance.",
+      "kind": "word"
+    },
+    {
+      "term": "largesse",
+      "gloss": "Generous gifts.",
+      "kind": "word"
+    },
+    {
+      "term": "meet",
+      "gloss": "Fitting or proper, as in 'a meet recipient'.",
+      "kind": "word"
+    },
+    {
+      "term": "Hanta",
+      "gloss": "A Sanskrit exclamation, roughly 'Come then' or 'Very well'.",
+      "kind": "word"
+    },
+    {
+      "term": "Namostu",
+      "gloss": "Sanskrit words of homage meaning 'salutation' or 'reverence to you'.",
+      "kind": "word",
+      "aliases": [
+        "Namo",
+        "Namaste"
+      ]
+    },
+    {
+      "term": "Devavara",
+      "gloss": "Sanskrit for 'best of the gods'.",
+      "kind": "word"
+    },
+    {
+      "term": "Prasid",
+      "gloss": "A Sanskrit plea meaning 'be gracious' or 'have mercy'.",
+      "kind": "word"
+    },
+    {
+      "term": "Margashirsha",
+      "gloss": "A month of the Indian calendar falling around November and December.",
+      "kind": "word",
+      "aliases": [
+        "Margasirsha"
+      ]
+    },
+    {
+      "term": "Dwandwa",
+      "gloss": "A Sanskrit compound that joins words as equals.",
+      "kind": "word"
+    },
+    {
+      "term": "Yoni",
+      "gloss": "The womb; used for the source of birth.",
+      "kind": "word",
+      "aliases": [
+        "yonis"
+      ]
+    },
+    {
+      "term": "Muni",
+      "gloss": "A holy sage, especially one given to silence and contemplation.",
+      "kind": "word",
+      "aliases": [
+        "Munis"
+      ]
+    },
+    {
+      "term": "endowment",
+      "gloss": "The natural qualities a person is born with.",
+      "kind": "word"
+    },
+    {
+      "term": "sloth",
+      "gloss": "Laziness and sluggishness.",
+      "kind": "word"
+    }
+  ]
+}

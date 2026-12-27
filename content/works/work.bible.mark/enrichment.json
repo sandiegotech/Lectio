@@ -1,0 +1,1333 @@
+{
+  "workId": "work.bible.mark",
+  "glossary": [
+    {
+      "term": "Jesus",
+      "gloss": "The central figure of the book, a teacher and healer from Nazareth whom the narrator calls the Christ and the Son of God.",
+      "kind": "person",
+      "aliases": [
+        "Jesus Christ"
+      ]
+    },
+    {
+      "term": "Christ",
+      "gloss": "From the Greek for \"anointed one\", the title for the promised king and deliverer. It means the same as Messiah.",
+      "kind": "concept",
+      "aliases": [
+        "Christs"
+      ]
+    },
+    {
+      "term": "Messiah",
+      "gloss": "The \"anointed one\", the king and deliverer many Jews were waiting for. In this book Peter applies the title to Jesus.",
+      "kind": "concept",
+      "aliases": [
+        "messiahs"
+      ]
+    },
+    {
+      "term": "God",
+      "gloss": "The God of Israel, whom Jesus calls Father and whose kingdom he announces.",
+      "kind": "god"
+    },
+    {
+      "term": "Lord",
+      "gloss": "A title of respect meaning master. It is used for God and also for Jesus; in quotations of scripture, the capitals LORD stand for the divine name.",
+      "kind": "god"
+    },
+    {
+      "term": "Father",
+      "gloss": "A name Jesus uses for God. In a few places the word means an ordinary human father.",
+      "kind": "god",
+      "aliases": [
+        "Abba"
+      ]
+    },
+    {
+      "term": "Most High God",
+      "gloss": "A title for God as supreme over all, used here by the man with the unclean spirit.",
+      "kind": "god"
+    },
+    {
+      "term": "the Blessed One",
+      "gloss": "A reverent way of referring to God without saying the name, used by the high priest.",
+      "kind": "god",
+      "aliases": [
+        "the Blessed"
+      ]
+    },
+    {
+      "term": "the Power",
+      "gloss": "A reverent substitute for the name of God. Sitting at its right hand means sharing God's authority.",
+      "kind": "god",
+      "aliases": [
+        "right hand of power"
+      ]
+    },
+    {
+      "term": "Son of God",
+      "gloss": "A title for Jesus, spoken in the book by the narrator, by unclean spirits and by a Roman officer. The voice from heaven calls him \"my Son\".",
+      "kind": "concept"
+    },
+    {
+      "term": "Son of Man",
+      "gloss": "The title Jesus most often uses for himself. It can simply mean a human being, and it also recalls the figure in the book of Daniel who comes with the clouds and receives authority.",
+      "kind": "concept"
+    },
+    {
+      "term": "son of David",
+      "gloss": "A title for the expected king descended from David, which the blind man Bartimaeus calls out to Jesus.",
+      "kind": "concept"
+    },
+    {
+      "term": "Holy One of God",
+      "gloss": "A title meaning one set apart by God, shouted at Jesus by an unclean spirit.",
+      "kind": "concept"
+    },
+    {
+      "term": "Holy Spirit",
+      "gloss": "The Spirit of God, which comes down on Jesus at his baptism, drives him into the wilderness and gives his followers words to speak. The King James text often says Holy Ghost.",
+      "kind": "god",
+      "aliases": [
+        "Holy Ghost"
+      ]
+    },
+    {
+      "term": "Satan",
+      "gloss": "The adversary who opposes God and tests Jesus in the wilderness. Jesus also uses the name in rebuking Peter.",
+      "kind": "god"
+    },
+    {
+      "term": "Beelzebul",
+      "gloss": "A name for the ruler of the demons. The scribes claim Jesus drives out demons by this power.",
+      "kind": "god",
+      "aliases": [
+        "Beelzebub"
+      ]
+    },
+    {
+      "term": "kingdom of God",
+      "gloss": "God's reign or rule, which Jesus announces as drawing near and explains through parables.",
+      "kind": "concept"
+    },
+    {
+      "term": "good news",
+      "gloss": "The message announced about God's kingdom and about Jesus. The older word gospel means \"good news\".",
+      "kind": "concept",
+      "aliases": [
+        "gospel"
+      ]
+    },
+    {
+      "term": "baptism",
+      "gloss": "A ritual washing in water. John's marks a turning away from sin, and Jesus also uses the word for the suffering ahead of him.",
+      "kind": "concept",
+      "aliases": [
+        "baptize",
+        "baptized",
+        "baptizing"
+      ]
+    },
+    {
+      "term": "repentance",
+      "gloss": "A change of mind and direction, turning away from wrongdoing and back to God.",
+      "kind": "concept",
+      "aliases": [
+        "repent"
+      ]
+    },
+    {
+      "term": "remission",
+      "gloss": "Forgiveness or release, especially the cancelling of sins or debts.",
+      "kind": "word"
+    },
+    {
+      "term": "parable",
+      "gloss": "A short story or comparison drawn from everyday life that makes a point indirectly and asks the listener to work it out.",
+      "kind": "concept",
+      "aliases": [
+        "parables"
+      ]
+    },
+    {
+      "term": "Sabbath",
+      "gloss": "The seventh day of the week, from Friday evening to Saturday evening, set aside for rest under Jewish law. Disputes about what may be done on it recur in the story.",
+      "kind": "concept",
+      "aliases": [
+        "sabbath day",
+        "sabbath days"
+      ]
+    },
+    {
+      "term": "blasphemy",
+      "gloss": "Speech that insults God or claims what belongs to God alone. It was a capital charge, and it is the charge on which the council condemns Jesus.",
+      "kind": "concept",
+      "aliases": [
+        "blasphemies",
+        "blaspheme",
+        "blaspheme against"
+      ]
+    },
+    {
+      "term": "eternal life",
+      "gloss": "Life with God that does not end, which Jesus connects with the age or world to come.",
+      "kind": "concept"
+    },
+    {
+      "term": "resurrection",
+      "gloss": "The raising of the dead to life. The Pharisees expected it, the Sadducees denied it, and the book ends with the report that Jesus has been raised.",
+      "kind": "concept"
+    },
+    {
+      "term": "eternal damnation",
+      "gloss": "The King James phrase for lasting condemnation. Modern translations speak here of being guilty of an eternal sin.",
+      "kind": "concept",
+      "aliases": [
+        "eternal sin"
+      ]
+    },
+    {
+      "term": "covenant",
+      "gloss": "A solemn binding agreement between God and people, traditionally sealed with blood. The King James text calls it a testament.",
+      "kind": "concept",
+      "aliases": [
+        "testament",
+        "new testament"
+      ]
+    },
+    {
+      "term": "tradition of the elders",
+      "gloss": "Customs and rulings handed down by earlier teachers to apply the law to daily life, including rules about washing before meals.",
+      "kind": "concept"
+    },
+    {
+      "term": "defiled",
+      "gloss": "Made ritually unclean, and so unfit for worship or contact with holy things. Jesus argues that what defiles a person comes from within.",
+      "kind": "concept",
+      "aliases": [
+        "defile",
+        "defileth"
+      ]
+    },
+    {
+      "term": "unclean spirit",
+      "gloss": "An evil spirit that takes hold of a person. The book uses the phrase interchangeably with demon.",
+      "kind": "concept",
+      "aliases": [
+        "unclean spirits"
+      ]
+    },
+    {
+      "term": "demons",
+      "gloss": "Evil spirits that possess and afflict people, which Jesus drives out. The King James text calls them devils.",
+      "kind": "concept",
+      "aliases": [
+        "demon",
+        "devils",
+        "devil"
+      ]
+    },
+    {
+      "term": "Corban",
+      "gloss": "A Hebrew word for something vowed as an offering to God, which then could not be used for other purposes, such as supporting parents.",
+      "kind": "concept"
+    },
+    {
+      "term": "fasting",
+      "gloss": "Going without food for a time as a religious practice, often as a sign of mourning or repentance.",
+      "kind": "concept"
+    },
+    {
+      "term": "transfigured",
+      "gloss": "Changed in appearance so as to shine with glory, as Jesus does on the mountain.",
+      "kind": "word",
+      "aliases": [
+        "transformed"
+      ]
+    },
+    {
+      "term": "crucify",
+      "gloss": "To put to death by nailing or binding to a cross, a Roman punishment used for rebels, slaves and other condemned people.",
+      "kind": "concept",
+      "aliases": [
+        "crucified"
+      ]
+    },
+    {
+      "term": "ransom",
+      "gloss": "A price paid to set a captive or slave free. Jesus says he will give his life as one for many.",
+      "kind": "concept"
+    },
+    {
+      "term": "abomination of desolation",
+      "gloss": "A phrase from the book of Daniel for a horrifying sacrilege that leaves a holy place deserted. Jesus gives it as the signal to flee Judea.",
+      "kind": "concept"
+    },
+    {
+      "term": "elect",
+      "gloss": "Those whom God has chosen.",
+      "kind": "concept",
+      "aliases": [
+        "chosen"
+      ]
+    },
+    {
+      "term": "Legion",
+      "gloss": "The name the spirits in the Gerasene man give, saying they are many. A legion was a Roman army unit of several thousand soldiers.",
+      "kind": "person"
+    },
+    {
+      "term": "John",
+      "gloss": "Usually John the Baptizer, the prophet who prepares the way for Jesus. The name also belongs to one of the twelve, the son of Zebedee and brother of James.",
+      "kind": "person"
+    },
+    {
+      "term": "John the Baptist",
+      "gloss": "The prophet who baptizes in the Jordan and announces one stronger than himself. Herod Antipas later has him beheaded.",
+      "kind": "person",
+      "aliases": [
+        "John the Baptizer"
+      ]
+    },
+    {
+      "term": "Isaiah",
+      "gloss": "A prophet of ancient Israel whose writings are quoted to introduce John and to answer the Pharisees. The King James text sometimes spells the name Esaias.",
+      "kind": "person",
+      "aliases": [
+        "Esaias"
+      ]
+    },
+    {
+      "term": "Elijah",
+      "gloss": "A prophet of ancient Israel who was taken up to heaven and was expected to return before the end. The King James New Testament calls him Elias.",
+      "kind": "person",
+      "aliases": [
+        "Elias"
+      ]
+    },
+    {
+      "term": "Moses",
+      "gloss": "The leader and lawgiver of ancient Israel, through whom the law was given. He appears with Elijah at the transfiguration.",
+      "kind": "person"
+    },
+    {
+      "term": "David",
+      "gloss": "The great king of ancient Israel, from whose line the Messiah was expected to come.",
+      "kind": "person"
+    },
+    {
+      "term": "Abraham",
+      "gloss": "The forefather of the Jewish people, named with Isaac and Jacob.",
+      "kind": "person"
+    },
+    {
+      "term": "Isaac",
+      "gloss": "Abraham's son and the father of Jacob, one of the forefathers of Israel.",
+      "kind": "person"
+    },
+    {
+      "term": "Jacob",
+      "gloss": "Isaac's son, also called Israel, whose sons gave their names to the tribes of Israel.",
+      "kind": "person"
+    },
+    {
+      "term": "Daniel",
+      "gloss": "A prophet whose book contains the phrase \"the abomination of desolation\".",
+      "kind": "person"
+    },
+    {
+      "term": "Abiathar",
+      "gloss": "A priest in the time of David, named as high priest in the account of David eating the sacred bread.",
+      "kind": "person"
+    },
+    {
+      "term": "Simon",
+      "gloss": "Most often the fisherman whom Jesus renames Peter. Others with this name are one of the twelve, a brother of Jesus, a leper in Bethany and the man from Cyrene who carries the cross.",
+      "kind": "person",
+      "aliases": [
+        "Simon's"
+      ]
+    },
+    {
+      "term": "Peter",
+      "gloss": "The fisherman Simon, given this name by Jesus. He is the leading figure among the twelve and later denies knowing Jesus.",
+      "kind": "person"
+    },
+    {
+      "term": "Andrew",
+      "gloss": "Simon Peter's brother, a fisherman and one of the twelve.",
+      "kind": "person"
+    },
+    {
+      "term": "James",
+      "gloss": "Most often the son of Zebedee, one of the twelve. The name also belongs to the son of Alphaeus, to a brother of Jesus and to the son of one of the women at the cross.",
+      "kind": "person",
+      "aliases": [
+        "James's"
+      ]
+    },
+    {
+      "term": "Zebedee",
+      "gloss": "A fisherman, the father of James and John.",
+      "kind": "person"
+    },
+    {
+      "term": "Philip",
+      "gloss": "One of the twelve. The name also belongs to the brother of Herod whose wife, Herodias, Herod married.",
+      "kind": "person",
+      "aliases": [
+        "Philip's"
+      ]
+    },
+    {
+      "term": "Bartholomew",
+      "gloss": "One of the twelve apostles.",
+      "kind": "person"
+    },
+    {
+      "term": "Matthew",
+      "gloss": "One of the twelve apostles.",
+      "kind": "person"
+    },
+    {
+      "term": "Thomas",
+      "gloss": "One of the twelve apostles.",
+      "kind": "person"
+    },
+    {
+      "term": "Thaddaeus",
+      "gloss": "One of the twelve apostles.",
+      "kind": "person"
+    },
+    {
+      "term": "Simon the Cananaean",
+      "gloss": "One of the twelve. The added name probably comes from an Aramaic word for \"zealous\" rather than from the land of Canaan.",
+      "kind": "person",
+      "aliases": [
+        "Simon the Canaanite",
+        "Cananaean",
+        "Canaanite"
+      ]
+    },
+    {
+      "term": "Judas Iscariot",
+      "gloss": "One of the twelve, who hands Jesus over to the chief priests. Another Judas is named among the brothers of Jesus.",
+      "kind": "person",
+      "aliases": [
+        "Judas",
+        "Iscariot"
+      ]
+    },
+    {
+      "term": "Juda",
+      "gloss": "A brother of Jesus, a King James spelling of Judas.",
+      "kind": "person"
+    },
+    {
+      "term": "Joses",
+      "gloss": "A form of the name Joseph, borne by a brother of Jesus and by a son of one of the women named Mary.",
+      "kind": "person"
+    },
+    {
+      "term": "Boanerges",
+      "gloss": "The nickname Jesus gives James and John, explained in the text as meaning \"sons of thunder\".",
+      "kind": "word",
+      "aliases": [
+        "Sons of Thunder"
+      ]
+    },
+    {
+      "term": "Levi",
+      "gloss": "A tax collector, son of Alphaeus, who leaves his booth to follow Jesus.",
+      "kind": "person"
+    },
+    {
+      "term": "Alphaeus",
+      "gloss": "The father of Levi; the same name is given to the father of the apostle James.",
+      "kind": "person"
+    },
+    {
+      "term": "Herod",
+      "gloss": "Known to history as Herod Antipas, the Roman-backed ruler of Galilee, called king in the story, who has John the Baptizer executed.",
+      "kind": "person"
+    },
+    {
+      "term": "Herodias",
+      "gloss": "The wife Herod took from his brother Philip. She bears a grudge against John and asks for his death through her daughter.",
+      "kind": "person",
+      "aliases": [
+        "Herodias's"
+      ]
+    },
+    {
+      "term": "Jairus",
+      "gloss": "A leader of the synagogue whose twelve-year-old daughter Jesus raises.",
+      "kind": "person"
+    },
+    {
+      "term": "Mary",
+      "gloss": "The name of the mother of Jesus, of Mary Magdalene, and of the mother of James and Joses, who watches the crucifixion.",
+      "kind": "person",
+      "aliases": [
+        "Mary's"
+      ]
+    },
+    {
+      "term": "Mary Magdalene",
+      "gloss": "A follower of Jesus, probably from the town of Magdala, who watches his death and burial and is among the first at the tomb.",
+      "kind": "person"
+    },
+    {
+      "term": "Salome",
+      "gloss": "One of the women who followed Jesus, present at the cross and at the empty tomb.",
+      "kind": "person"
+    },
+    {
+      "term": "Bartimaeus",
+      "gloss": "A blind beggar near Jericho who calls out to Jesus, receives his sight and follows him.",
+      "kind": "person"
+    },
+    {
+      "term": "Timaeus",
+      "gloss": "The father of the blind beggar Bartimaeus.",
+      "kind": "person"
+    },
+    {
+      "term": "Barabbas",
+      "gloss": "A prisoner held with rebels who had committed murder, whom Pilate releases instead of Jesus.",
+      "kind": "person"
+    },
+    {
+      "term": "Pilate",
+      "gloss": "Pontius Pilate, the Roman governor of Judea, who sentences Jesus to be crucified.",
+      "kind": "person"
+    },
+    {
+      "term": "Caesar",
+      "gloss": "The title of the Roman emperor, who ruled Judea and to whom taxes were paid.",
+      "kind": "person",
+      "aliases": [
+        "Caesar's"
+      ]
+    },
+    {
+      "term": "Alexander",
+      "gloss": "A son of Simon of Cyrene.",
+      "kind": "person"
+    },
+    {
+      "term": "Rufus",
+      "gloss": "A son of Simon of Cyrene.",
+      "kind": "person"
+    },
+    {
+      "term": "Simon of Cyrene",
+      "gloss": "A passerby forced to carry the cross of Jesus. Cyrene was a city in North Africa, in what is now Libya.",
+      "kind": "person",
+      "aliases": [
+        "Simon a Cyrenian",
+        "Cyrene",
+        "Cyrenian"
+      ]
+    },
+    {
+      "term": "Joseph of Arimathea",
+      "gloss": "A respected member of the council who asks Pilate for the body of Jesus and lays it in a tomb.",
+      "kind": "person",
+      "aliases": [
+        "Joseph of Arimathaea",
+        "Joseph",
+        "Arimathea",
+        "Arimathaea"
+      ]
+    },
+    {
+      "term": "disciples",
+      "gloss": "Students or followers who attach themselves to a teacher. Jesus, John and the Pharisees all have them.",
+      "kind": "people"
+    },
+    {
+      "term": "apostles",
+      "gloss": "Meaning \"those sent out\", the name given to the twelve whom Jesus chooses to preach and drive out demons.",
+      "kind": "people"
+    },
+    {
+      "term": "the twelve",
+      "gloss": "The inner group of followers Jesus appoints, matching in number the twelve tribes of Israel.",
+      "kind": "people"
+    },
+    {
+      "term": "Pharisees",
+      "gloss": "A Jewish movement devoted to careful observance of the law and the traditions of earlier teachers. They often dispute with Jesus.",
+      "kind": "people",
+      "aliases": [
+        "Pharisees'"
+      ]
+    },
+    {
+      "term": "scribes",
+      "gloss": "Trained experts who copied, taught and interpreted the Jewish law.",
+      "kind": "people",
+      "aliases": [
+        "scribe"
+      ]
+    },
+    {
+      "term": "Sadducees",
+      "gloss": "A Jewish group linked to the priestly upper class, which did not accept belief in resurrection.",
+      "kind": "people"
+    },
+    {
+      "term": "Herodians",
+      "gloss": "Supporters of the family of Herod, who join with the Pharisees against Jesus.",
+      "kind": "people"
+    },
+    {
+      "term": "chief priests",
+      "gloss": "The leading priests who ran the temple in Jerusalem and held great political influence.",
+      "kind": "people"
+    },
+    {
+      "term": "high priest",
+      "gloss": "The head of the priesthood and of the temple, who presides over the council that tries Jesus.",
+      "kind": "thing",
+      "aliases": [
+        "high priest's"
+      ]
+    },
+    {
+      "term": "elders",
+      "gloss": "Senior leaders of the community who sat with the priests and scribes in authority. In the phrase about tradition, it means teachers of earlier generations.",
+      "kind": "people"
+    },
+    {
+      "term": "council",
+      "gloss": "A governing court of Jewish leaders. The one in Jerusalem, often called the Sanhedrin, hears the case against Jesus.",
+      "kind": "thing",
+      "aliases": [
+        "councils"
+      ]
+    },
+    {
+      "term": "Gentiles",
+      "gloss": "People who are not Jews; the nations.",
+      "kind": "people"
+    },
+    {
+      "term": "Jews",
+      "gloss": "The people of Judea and those who share their ancestry, law and worship.",
+      "kind": "people"
+    },
+    {
+      "term": "Israel",
+      "gloss": "The people descended from Jacob, and the name of their nation.",
+      "kind": "people"
+    },
+    {
+      "term": "Greek",
+      "gloss": "Here, a person who is not Jewish and belongs to Greek-speaking culture.",
+      "kind": "people"
+    },
+    {
+      "term": "Syrophoenician",
+      "gloss": "A native of Phoenicia, the coastal region around Tyre and Sidon, which was then part of the Roman province of Syria.",
+      "kind": "people",
+      "aliases": [
+        "Syrophenician"
+      ]
+    },
+    {
+      "term": "Galilean",
+      "gloss": "A person from Galilee, recognizable in Jerusalem by speech.",
+      "kind": "people",
+      "aliases": [
+        "Galilaean"
+      ]
+    },
+    {
+      "term": "tax collectors",
+      "gloss": "Local people who gathered taxes and tolls for the ruling powers. They were widely despised as dishonest and as collaborators. The King James text calls them publicans.",
+      "kind": "people",
+      "aliases": [
+        "publicans"
+      ]
+    },
+    {
+      "term": "sinners",
+      "gloss": "People regarded as living outside the demands of God's law, whom respectable teachers avoided.",
+      "kind": "people"
+    },
+    {
+      "term": "Judea",
+      "gloss": "The southern region of the Jewish homeland, where Jerusalem stands.",
+      "kind": "place",
+      "aliases": [
+        "Judaea",
+        "Judean"
+      ]
+    },
+    {
+      "term": "Jerusalem",
+      "gloss": "The chief city of the Jews and site of the temple, where the last part of the story takes place.",
+      "kind": "place"
+    },
+    {
+      "term": "Galilee",
+      "gloss": "The northern region where Jesus grew up and does most of his teaching and healing.",
+      "kind": "place"
+    },
+    {
+      "term": "Sea of Galilee",
+      "gloss": "A large freshwater lake in the north, where several of the disciples worked as fishermen.",
+      "kind": "place"
+    },
+    {
+      "term": "Jordan",
+      "gloss": "The river running south from the Sea of Galilee to the Dead Sea, where John baptizes.",
+      "kind": "place",
+      "aliases": [
+        "Jordan River"
+      ]
+    },
+    {
+      "term": "Nazareth",
+      "gloss": "A small town in Galilee, the hometown of Jesus.",
+      "kind": "place"
+    },
+    {
+      "term": "Capernaum",
+      "gloss": "A fishing town on the northwest shore of the Sea of Galilee that serves as a base for Jesus.",
+      "kind": "place"
+    },
+    {
+      "term": "Idumea",
+      "gloss": "A region south of Judea, the ancient land of Edom.",
+      "kind": "place",
+      "aliases": [
+        "Idumaea"
+      ]
+    },
+    {
+      "term": "Tyre",
+      "gloss": "A Phoenician port city on the Mediterranean coast, north of Galilee, in mostly non-Jewish territory.",
+      "kind": "place"
+    },
+    {
+      "term": "Sidon",
+      "gloss": "A Phoenician port city north of Tyre.",
+      "kind": "place"
+    },
+    {
+      "term": "Decapolis",
+      "gloss": "Meaning \"ten cities\", a district of Greek-style towns mostly east of the Jordan and largely non-Jewish.",
+      "kind": "place"
+    },
+    {
+      "term": "Gerasenes",
+      "gloss": "The people of a district across the Sea of Galilee where Jesus heals the man living among the tombs. Manuscripts differ on the name, and the King James text has Gadarenes.",
+      "kind": "place",
+      "aliases": [
+        "Gadarenes"
+      ]
+    },
+    {
+      "term": "Gennesaret",
+      "gloss": "A fertile district on the northwest shore of the Sea of Galilee.",
+      "kind": "place"
+    },
+    {
+      "term": "Bethsaida",
+      "gloss": "A town near the north end of the Sea of Galilee, where Jesus heals a blind man.",
+      "kind": "place"
+    },
+    {
+      "term": "Dalmanutha",
+      "gloss": "A district by the Sea of Galilee whose exact location is unknown.",
+      "kind": "place"
+    },
+    {
+      "term": "Caesarea Philippi",
+      "gloss": "A city north of Galilee near the source of the Jordan, in whose villages Peter calls Jesus the Messiah.",
+      "kind": "place"
+    },
+    {
+      "term": "Jericho",
+      "gloss": "An ancient city near the Jordan, on the road up to Jerusalem.",
+      "kind": "place"
+    },
+    {
+      "term": "Bethphage",
+      "gloss": "A village on the Mount of Olives just outside Jerusalem.",
+      "kind": "place"
+    },
+    {
+      "term": "Bethany",
+      "gloss": "A village near Jerusalem, on the far slope of the Mount of Olives, where Jesus stays during his last week.",
+      "kind": "place"
+    },
+    {
+      "term": "Mount of Olives",
+      "gloss": "A ridge just east of Jerusalem, facing the temple across a valley.",
+      "kind": "place"
+    },
+    {
+      "term": "Gethsemane",
+      "gloss": "A place at the Mount of Olives where Jesus prays before his arrest.",
+      "kind": "place"
+    },
+    {
+      "term": "Golgotha",
+      "gloss": "The site outside Jerusalem where Jesus is crucified. The text explains the name as meaning \"place of the skull\".",
+      "kind": "place",
+      "aliases": [
+        "Place of the Skull",
+        "place of a skull"
+      ]
+    },
+    {
+      "term": "Sodom",
+      "gloss": "An ancient city which, with Gomorrah, was destroyed for its wickedness in the book of Genesis, and so stands as an example of judgment.",
+      "kind": "place",
+      "aliases": [
+        "Gomorrha"
+      ]
+    },
+    {
+      "term": "Gehenna",
+      "gloss": "The valley of Hinnom outside Jerusalem, whose name came to stand for the place of punishment after death. The King James text translates it as hell.",
+      "kind": "place",
+      "aliases": [
+        "hell",
+        "hell fire"
+      ]
+    },
+    {
+      "term": "temple",
+      "gloss": "The great sanctuary in Jerusalem, the center of Jewish worship and sacrifice.",
+      "kind": "place"
+    },
+    {
+      "term": "synagogue",
+      "gloss": "A local Jewish meeting house for prayer, the reading of scripture and teaching.",
+      "kind": "place",
+      "aliases": [
+        "synagogues"
+      ]
+    },
+    {
+      "term": "Praetorium",
+      "gloss": "The official residence and headquarters of the Roman governor.",
+      "kind": "place",
+      "aliases": [
+        "governor's headquarters"
+      ]
+    },
+    {
+      "term": "Passover",
+      "gloss": "The yearly Jewish festival recalling the escape from slavery in Egypt, marked by a meal with a sacrificed lamb. The word can also mean the lamb or the meal itself.",
+      "kind": "thing"
+    },
+    {
+      "term": "Festival of Unleavened Bread",
+      "gloss": "A week-long festival joined to Passover, during which bread is made without yeast.",
+      "kind": "thing",
+      "aliases": [
+        "Unleavened Bread"
+      ]
+    },
+    {
+      "term": "day of Preparation",
+      "gloss": "The day before the Sabbath, when food and other needs were made ready in advance.",
+      "kind": "thing"
+    },
+    {
+      "term": "bread of the Presence",
+      "gloss": "Loaves set out in the sanctuary as an offering to God, which only priests were permitted to eat.",
+      "kind": "thing",
+      "aliases": [
+        "shewbread"
+      ]
+    },
+    {
+      "term": "burnt offerings",
+      "gloss": "Sacrifices in which the whole animal was burned on the altar.",
+      "kind": "thing"
+    },
+    {
+      "term": "money changers",
+      "gloss": "Dealers in the temple who exchanged ordinary coins for the currency accepted for temple payments.",
+      "kind": "thing",
+      "aliases": [
+        "moneychangers"
+      ]
+    },
+    {
+      "term": "tax booth",
+      "gloss": "A station where taxes or tolls were collected.",
+      "kind": "thing",
+      "aliases": [
+        "receipt of custom"
+      ]
+    },
+    {
+      "term": "denarius",
+      "gloss": "A Roman silver coin, about a day's pay for a laborer. The King James text calls it a penny.",
+      "kind": "thing",
+      "aliases": [
+        "denarii",
+        "penny",
+        "pence",
+        "pennyworth"
+      ]
+    },
+    {
+      "term": "lepta",
+      "gloss": "The smallest copper coins in use, worth very little. The King James text calls them mites.",
+      "kind": "thing",
+      "aliases": [
+        "mites"
+      ]
+    },
+    {
+      "term": "quadrans",
+      "gloss": "A small Roman copper coin worth a tiny fraction of a day's wage.",
+      "kind": "thing",
+      "aliases": [
+        "farthing"
+      ]
+    },
+    {
+      "term": "fourth watch",
+      "gloss": "The last division of the night by Roman reckoning, roughly three to six in the morning.",
+      "kind": "thing"
+    },
+    {
+      "term": "third hour",
+      "gloss": "About nine in the morning, counting the hours from sunrise.",
+      "kind": "thing"
+    },
+    {
+      "term": "sixth hour",
+      "gloss": "About noon, counting the hours from sunrise.",
+      "kind": "thing"
+    },
+    {
+      "term": "ninth hour",
+      "gloss": "About three in the afternoon, counting the hours from sunrise.",
+      "kind": "thing"
+    },
+    {
+      "term": "locusts",
+      "gloss": "Large grasshoppers, which the law permitted as food and which poor people in the desert ate.",
+      "kind": "thing"
+    },
+    {
+      "term": "wineskins",
+      "gloss": "Bags made of animal hide for holding wine. Old ones lose their stretch and can burst as new wine ferments. The King James text calls them bottles.",
+      "kind": "thing",
+      "aliases": [
+        "bottles"
+      ]
+    },
+    {
+      "term": "leaven",
+      "gloss": "Yeast or a bit of fermented dough that makes bread rise, used here as a picture of a hidden, spreading influence.",
+      "kind": "thing",
+      "aliases": [
+        "yeast"
+      ]
+    },
+    {
+      "term": "winepress",
+      "gloss": "A pit or vat where grapes were trodden and the juice collected.",
+      "kind": "thing",
+      "aliases": [
+        "winefat"
+      ]
+    },
+    {
+      "term": "alabaster",
+      "gloss": "A soft, pale stone often carved into small flasks for costly ointments.",
+      "kind": "thing"
+    },
+    {
+      "term": "nard",
+      "gloss": "An expensive perfumed oil made from a plant that grows in the Himalayas.",
+      "kind": "thing",
+      "aliases": [
+        "spikenard"
+      ]
+    },
+    {
+      "term": "myrrh",
+      "gloss": "A fragrant, bitter resin from certain trees, mixed here with wine and offered to Jesus before the crucifixion.",
+      "kind": "thing"
+    },
+    {
+      "term": "anointed",
+      "gloss": "Rubbed or poured with oil, as done to the sick for healing, to the body for burial and to honor a guest.",
+      "kind": "thing",
+      "aliases": [
+        "anoint"
+      ]
+    },
+    {
+      "term": "centurion",
+      "gloss": "A Roman army officer in command of about a hundred soldiers.",
+      "kind": "thing"
+    },
+    {
+      "term": "certificate of dismissal",
+      "gloss": "The written document a husband gave his wife to divorce her.",
+      "kind": "thing",
+      "aliases": [
+        "bill of divorcement"
+      ]
+    },
+    {
+      "term": "Talitha koum",
+      "gloss": "Words in Aramaic, the everyday language of Jesus, which the text translates as \"Little girl, get up\".",
+      "kind": "word",
+      "aliases": [
+        "Talitha cumi"
+      ]
+    },
+    {
+      "term": "Ephphatha",
+      "gloss": "An Aramaic word meaning \"be opened\".",
+      "kind": "word"
+    },
+    {
+      "term": "Eloi",
+      "gloss": "Aramaic for \"my God\", opening the cry from the cross that quotes the start of Psalm 22: \"why have you abandoned me?\"",
+      "kind": "word",
+      "aliases": [
+        "lema sabachthani",
+        "lama sabachthani"
+      ]
+    },
+    {
+      "term": "Rabbi",
+      "gloss": "A respectful form of address meaning \"my teacher\".",
+      "kind": "word"
+    },
+    {
+      "term": "Hosanna",
+      "gloss": "Originally a Hebrew plea meaning \"save now\", used here as a shout of praise and welcome.",
+      "kind": "word"
+    },
+    {
+      "term": "Verily",
+      "gloss": "Truly; a solemn word that introduces something to be taken seriously.",
+      "kind": "word"
+    },
+    {
+      "term": "straightway",
+      "gloss": "At once, immediately.",
+      "kind": "word"
+    },
+    {
+      "term": "forthwith",
+      "gloss": "Immediately, without delay.",
+      "kind": "word"
+    },
+    {
+      "term": "anon",
+      "gloss": "Soon, or at once.",
+      "kind": "word"
+    },
+    {
+      "term": "straitly",
+      "gloss": "Strictly or sternly.",
+      "kind": "word"
+    },
+    {
+      "term": "suffered",
+      "gloss": "Often used in the King James text to mean allowed or permitted, as in letting children come. Elsewhere it means to endure pain or hardship.",
+      "kind": "word",
+      "aliases": [
+        "suffer",
+        "suffer him"
+      ]
+    },
+    {
+      "term": "insomuch",
+      "gloss": "To such a degree that; with the result that.",
+      "kind": "word"
+    },
+    {
+      "term": "howbeit",
+      "gloss": "However; nevertheless.",
+      "kind": "word"
+    },
+    {
+      "term": "divers",
+      "gloss": "Various; several different kinds.",
+      "kind": "word"
+    },
+    {
+      "term": "press",
+      "gloss": "A tightly packed crowd.",
+      "kind": "word"
+    },
+    {
+      "term": "nigh",
+      "gloss": "Near.",
+      "kind": "word"
+    },
+    {
+      "term": "thence",
+      "gloss": "From there.",
+      "kind": "word"
+    },
+    {
+      "term": "whence",
+      "gloss": "From where; also how or in what way.",
+      "kind": "word"
+    },
+    {
+      "term": "beseech",
+      "gloss": "To ask earnestly or beg.",
+      "kind": "word",
+      "aliases": [
+        "beseeching",
+        "besought"
+      ]
+    },
+    {
+      "term": "wist",
+      "gloss": "Knew.",
+      "kind": "word"
+    },
+    {
+      "term": "ought",
+      "gloss": "In several King James verses, a spelling of aught, meaning anything.",
+      "kind": "word"
+    },
+    {
+      "term": "haply",
+      "gloss": "Perhaps; by chance.",
+      "kind": "word"
+    },
+    {
+      "term": "listed",
+      "gloss": "Wished or pleased, as in doing whatever they liked.",
+      "kind": "word"
+    },
+    {
+      "term": "wont",
+      "gloss": "Accustomed; in the habit of.",
+      "kind": "word"
+    },
+    {
+      "term": "twain",
+      "gloss": "Two.",
+      "kind": "word"
+    },
+    {
+      "term": "cleave",
+      "gloss": "To cling or hold fast to.",
+      "kind": "word"
+    },
+    {
+      "term": "girdle",
+      "gloss": "A belt or sash worn around the waist.",
+      "kind": "word"
+    },
+    {
+      "term": "latchet",
+      "gloss": "The strap or lace that fastens a sandal.",
+      "kind": "word"
+    },
+    {
+      "term": "raiment",
+      "gloss": "Clothing.",
+      "kind": "word"
+    },
+    {
+      "term": "fuller",
+      "gloss": "A worker who cleaned and whitened cloth.",
+      "kind": "word"
+    },
+    {
+      "term": "scrip",
+      "gloss": "A small bag for carrying food on a journey.",
+      "kind": "word"
+    },
+    {
+      "term": "charger",
+      "gloss": "A large serving dish or platter.",
+      "kind": "word"
+    },
+    {
+      "term": "palsy",
+      "gloss": "Paralysis. A person sick of it is one who cannot move or walk.",
+      "kind": "word",
+      "aliases": [
+        "sick of the palsy"
+      ]
+    },
+    {
+      "term": "leper",
+      "gloss": "A person with a serious skin disease, called leprosy, that made a person ritually unclean and kept them apart from others. The term covered more conditions than the modern disease of that name.",
+      "kind": "word",
+      "aliases": [
+        "leprosy"
+      ]
+    },
+    {
+      "term": "halt",
+      "gloss": "Lame; unable to walk properly.",
+      "kind": "word",
+      "aliases": [
+        "lame"
+      ]
+    },
+    {
+      "term": "virtue",
+      "gloss": "In the King James text, power, here the healing power that goes out from Jesus.",
+      "kind": "word"
+    },
+    {
+      "term": "damsel",
+      "gloss": "A girl or young woman.",
+      "kind": "word"
+    },
+    {
+      "term": "bridechamber",
+      "gloss": "The wedding room. Its \"children\" are the friends of the bridegroom or the wedding guests.",
+      "kind": "word",
+      "aliases": [
+        "children of the bridechamber"
+      ]
+    },
+    {
+      "term": "bushel",
+      "gloss": "A container for measuring grain, which would hide a lamp placed under it.",
+      "kind": "word"
+    },
+    {
+      "term": "mete",
+      "gloss": "To measure out.",
+      "kind": "word"
+    },
+    {
+      "term": "husbandmen",
+      "gloss": "Farmers; here, tenants who work a vineyard and owe the owner a share of the crop.",
+      "kind": "word",
+      "aliases": [
+        "tenant farmers"
+      ]
+    },
+    {
+      "term": "fetters",
+      "gloss": "Chains or shackles for the feet.",
+      "kind": "word",
+      "aliases": [
+        "shackles"
+      ]
+    },
+    {
+      "term": "adjure",
+      "gloss": "To command or plead solemnly, as if putting someone under oath.",
+      "kind": "word"
+    },
+    {
+      "term": "draught",
+      "gloss": "A privy or drain where waste goes.",
+      "kind": "word",
+      "aliases": [
+        "latrine"
+      ]
+    },
+    {
+      "term": "meats",
+      "gloss": "In the King James text, food in general; to sit at meat is to be at a meal.",
+      "kind": "word",
+      "aliases": [
+        "meat"
+      ]
+    },
+    {
+      "term": "meet",
+      "gloss": "Fitting or proper, as used in the saying about the children's bread.",
+      "kind": "word"
+    },
+    {
+      "term": "lasciviousness",
+      "gloss": "Unrestrained lust or indecent conduct.",
+      "kind": "word"
+    },
+    {
+      "term": "covetousness",
+      "gloss": "Greedy desire for what belongs to others.",
+      "kind": "word"
+    },
+    {
+      "term": "fornications",
+      "gloss": "Sexual relations outside marriage, and sexual wrongdoing in general.",
+      "kind": "word",
+      "aliases": [
+        "sexual immorality"
+      ]
+    },
+    {
+      "term": "savourest",
+      "gloss": "Have your mind set on, or think in the manner of.",
+      "kind": "word"
+    },
+    {
+      "term": "tabernacles",
+      "gloss": "Tents or temporary shelters.",
+      "kind": "word",
+      "aliases": [
+        "shelters"
+      ]
+    },
+    {
+      "term": "minister",
+      "gloss": "To serve or attend to someone's needs; as a noun, a servant.",
+      "kind": "word",
+      "aliases": [
+        "ministered",
+        "ministered unto"
+      ]
+    },
+    {
+      "term": "tribute",
+      "gloss": "A tax paid to a ruling power.",
+      "kind": "word"
+    },
+    {
+      "term": "superscription",
+      "gloss": "Writing on or above something, such as the lettering on a coin or the notice of the charge over a cross.",
+      "kind": "word",
+      "aliases": [
+        "inscription"
+      ]
+    },
+    {
+      "term": "goodman",
+      "gloss": "The master or head of a household.",
+      "kind": "word"
+    },
+    {
+      "term": "staves",
+      "gloss": "Staffs or heavy sticks.",
+      "kind": "word"
+    },
+    {
+      "term": "railed",
+      "gloss": "Heaped insults on someone.",
+      "kind": "word",
+      "aliases": [
+        "reviled"
+      ]
+    },
+    {
+      "term": "sepulchre",
+      "gloss": "A tomb, here one cut out of rock.",
+      "kind": "word"
+    }
+  ]
+}

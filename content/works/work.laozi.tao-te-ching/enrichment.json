@@ -1,0 +1,802 @@
+{
+  "workId": "work.laozi.tao-te-ching",
+  "glossary": [
+    {
+      "term": "Tao",
+      "gloss": "The central idea of the book, Chinese dao, meaning a road or way: the nameless source of all things and the pattern they follow. A person lives well by moving with it instead of forcing against it.",
+      "kind": "concept",
+      "aliases": [
+        "Way",
+        "the Way",
+        "Great Tao",
+        "great Way"
+      ]
+    },
+    {
+      "term": "power",
+      "gloss": "Renders the Chinese de: the inner strength or quality that comes from the Way and shows itself in a person or thing that does not strain for it. Legge often calls it the attributes of the Way, or virtue.",
+      "kind": "concept",
+      "aliases": [
+        "virtue",
+        "attributes",
+        "constant power",
+        "constant excellence"
+      ]
+    },
+    {
+      "term": "mysterious power",
+      "gloss": "The deepest kind of power (Chinese xuan de), which gives life and leads without owning, boasting or controlling.",
+      "kind": "concept",
+      "aliases": [
+        "mysterious Quality",
+        "mysterious excellence",
+        "mysterious operation"
+      ]
+    },
+    {
+      "term": "without forcing",
+      "gloss": "Renders wu wei, often called non-action: not doing nothing, but acting without strain, meddling or grasping, so that things can take their own course.",
+      "kind": "concept",
+      "aliases": [
+        "acting without forcing",
+        "non-action",
+        "doing nothing",
+        "freedom from action",
+        "abstinence from action",
+        "without doing anything",
+        "forcing"
+      ]
+    },
+    {
+      "term": "sage",
+      "gloss": "The wise person, often imagined as a ruler, who lives in keeping with the Way by being humble, unforceful and free of grasping.",
+      "kind": "concept",
+      "aliases": [
+        "sages",
+        "sageliness",
+        "sageness"
+      ]
+    },
+    {
+      "term": "ten thousand things",
+      "gloss": "A Chinese expression (wan wu) for everything that exists, all the creatures and objects of the world.",
+      "kind": "concept"
+    },
+    {
+      "term": "Heaven",
+      "gloss": "Chinese tian: the sky and also the larger order of nature. The way of Heaven is how that order works, without favorites and without struggle.",
+      "kind": "concept"
+    },
+    {
+      "term": "heaven and earth",
+      "gloss": "A phrase for the whole natural world, the sky above and the ground below, within which all things live.",
+      "kind": "concept"
+    },
+    {
+      "term": "uncarved block",
+      "gloss": "Chinese pu, wood that has not yet been cut or shaped. It stands for original simplicity, before names, ambitions and refinements divide things up.",
+      "kind": "concept",
+      "aliases": [
+        "uncarved block of wood",
+        "block of uncarved wood",
+        "nameless block",
+        "simplicity",
+        "primitive simplicity",
+        "primordial simplicity",
+        "unwrought material",
+        "nameless simplicity",
+        "uncarved"
+      ]
+    },
+    {
+      "term": "The One",
+      "gloss": "The original unity that comes from the Way. Holding to it gives heaven, earth, spirits and rulers their soundness.",
+      "kind": "concept",
+      "aliases": [
+        "attained the One",
+        "holds to the One",
+        "bore the One"
+      ]
+    },
+    {
+      "term": "Mother",
+      "gloss": "An image for the Way as the source that gives birth to all things and nourishes them.",
+      "kind": "concept",
+      "aliases": [
+        "nursing-mother"
+      ]
+    },
+    {
+      "term": "Mystery",
+      "gloss": "The hidden depth (Chinese xuan, dark or deep) from which both the named and the nameless come.",
+      "kind": "concept",
+      "aliases": [
+        "essential mystery"
+      ]
+    },
+    {
+      "term": "nameless",
+      "gloss": "Without a name, and so beyond description or division. The book holds that the Way in itself cannot be captured by any word.",
+      "kind": "concept"
+    },
+    {
+      "term": "non-being",
+      "gloss": "What is not there, or not yet formed (Chinese wu). The book treats it as the partner and source of everything that exists.",
+      "kind": "concept",
+      "aliases": [
+        "non-existence",
+        "non-existent"
+      ]
+    },
+    {
+      "term": "emptiness",
+      "gloss": "Open, unfilled space, which the book values because it is what lets a thing be used and lets a mind receive.",
+      "kind": "concept",
+      "aliases": [
+        "empty",
+        "vacancy"
+      ]
+    },
+    {
+      "term": "stillness",
+      "gloss": "Calm and quiet, without restless desire or activity. The book treats it as stronger than agitation and as the state things return to.",
+      "kind": "concept"
+    },
+    {
+      "term": "returning",
+      "gloss": "The movement by which all things go back to their source or root after they have flourished. The book calls this the motion of the Way.",
+      "kind": "concept"
+    },
+    {
+      "term": "constant",
+      "gloss": "What is lasting and unchanging (Chinese chang), especially the regular pattern by which things arise and return.",
+      "kind": "concept",
+      "aliases": [
+        "unchanging rule",
+        "enduring and unchanging",
+        "the constant"
+      ]
+    },
+    {
+      "term": "yielding",
+      "gloss": "Giving way instead of resisting. The book holds that what is soft and pliant outlasts and overcomes what is hard.",
+      "kind": "concept",
+      "aliases": [
+        "Yield",
+        "soft",
+        "softness",
+        "weakness"
+      ]
+    },
+    {
+      "term": "desire",
+      "gloss": "Wanting and craving, which the book says narrows what a person can see and stirs up rivalry and unrest.",
+      "kind": "concept",
+      "aliases": [
+        "desires",
+        "craving"
+      ]
+    },
+    {
+      "term": "female",
+      "gloss": "The receptive, low and quiet side of things, which the book says overcomes the male by stillness.",
+      "kind": "concept",
+      "aliases": [
+        "feminine",
+        "feebleness"
+      ]
+    },
+    {
+      "term": "mysterious female",
+      "gloss": "An image of the Way as a dark, inexhaustible womb from which heaven and earth come.",
+      "kind": "concept",
+      "aliases": [
+        "female mystery"
+      ]
+    },
+    {
+      "term": "valley spirit",
+      "gloss": "An image of the Way: like a valley, it is empty and low, yet it receives everything and never gives out.",
+      "kind": "concept"
+    },
+    {
+      "term": "yin",
+      "gloss": "In Chinese thought, the shaded, receptive side of things, paired with yang.",
+      "kind": "concept"
+    },
+    {
+      "term": "yang",
+      "gloss": "In Chinese thought, the bright, active side of things, paired with yin.",
+      "kind": "concept"
+    },
+    {
+      "term": "Returning to the root",
+      "gloss": "Going back to one's source, as plants do after their growth. The book links this with stillness and with accepting what is fated.",
+      "kind": "concept",
+      "aliases": [
+        "return to its root",
+        "returning to their root"
+      ]
+    },
+    {
+      "term": "humaneness",
+      "gloss": "Renders ren, the kindness toward others prized by Confucian teachers. The book treats it as something people talk about only after the Way has been lost.",
+      "kind": "concept",
+      "aliases": [
+        "humane",
+        "benevolence",
+        "benevolent"
+      ]
+    },
+    {
+      "term": "righteousness",
+      "gloss": "Renders yi, doing what is right and dutiful. The book ranks it below acting naturally from the Way.",
+      "kind": "concept"
+    },
+    {
+      "term": "ritual",
+      "gloss": "Renders li, the rules of ceremony and proper conduct. The book calls it the thin outer shell of loyalty and good faith.",
+      "kind": "concept",
+      "aliases": [
+        "propriety",
+        "proprieties"
+      ]
+    },
+    {
+      "term": "filial devotion",
+      "gloss": "The duty and love that children owe their parents, a central virtue in Chinese tradition.",
+      "kind": "concept",
+      "aliases": [
+        "filial",
+        "filial sons"
+      ]
+    },
+    {
+      "term": "six bonds of kin",
+      "gloss": "The basic family relationships, usually listed as father and son, older and younger brother, and husband and wife.",
+      "kind": "concept",
+      "aliases": [
+        "six kinships"
+      ]
+    },
+    {
+      "term": "rites",
+      "gloss": "Formal ceremonies, such as those for mourning the dead or honoring ancestors.",
+      "kind": "thing",
+      "aliases": [
+        "rites of mourning"
+      ]
+    },
+    {
+      "term": "so of itself",
+      "gloss": "Renders ziran: what is natural and happens by its own nature, without being made or ordered. Legge speaks of spontaneity or of things being as they are of themselves.",
+      "kind": "concept",
+      "aliases": [
+        "spontaneity",
+        "of themselves",
+        "being what it is",
+        "what is so of itself"
+      ]
+    },
+    {
+      "term": "Unseen",
+      "gloss": "One of three names in chapter 14 for the Way, which cannot be seen. Legge calls it the Equable.",
+      "kind": "concept",
+      "aliases": [
+        "Equable"
+      ]
+    },
+    {
+      "term": "Unheard",
+      "gloss": "One of three names in chapter 14 for the Way, which cannot be heard.",
+      "kind": "concept",
+      "aliases": [
+        "Inaudible"
+      ]
+    },
+    {
+      "term": "Unfelt",
+      "gloss": "One of three names in chapter 14 for the Way, which cannot be grasped. Legge calls it the Subtle.",
+      "kind": "concept"
+    },
+    {
+      "term": "Form of the Formless",
+      "gloss": "A paradox for the Way: it has a kind of shape and presence although nothing about it can be seen or outlined.",
+      "kind": "concept",
+      "aliases": [
+        "formless"
+      ]
+    },
+    {
+      "term": "great image",
+      "gloss": "The Way pictured as the all-embracing pattern that has no shape of its own.",
+      "kind": "concept"
+    },
+    {
+      "term": "The Great",
+      "gloss": "A name the book gives the Way for lack of a better one, because it flows everywhere, reaches far and returns.",
+      "kind": "concept"
+    },
+    {
+      "term": "three treasures",
+      "gloss": "The three things the speaker prizes in chapter 67: compassion, restraint, and not putting oneself ahead of others.",
+      "kind": "concept",
+      "aliases": [
+        "treasures",
+        "three precious things"
+      ]
+    },
+    {
+      "term": "compassion",
+      "gloss": "The first of the three treasures (Chinese ci), a tender, motherly care. Legge translates it as gentleness.",
+      "kind": "concept",
+      "aliases": [
+        "compassionate",
+        "gentleness"
+      ]
+    },
+    {
+      "term": "restraint",
+      "gloss": "Sparing, frugal use of one's strength and resources. It is the second of the three treasures, which Legge calls economy.",
+      "kind": "concept",
+      "aliases": [
+        "restrained",
+        "economy",
+        "moderation"
+      ]
+    },
+    {
+      "term": "mysterious union",
+      "gloss": "A state of oneness with the Way in which sharpness and glare are softened and a person cannot be won over or harmed by others.",
+      "kind": "concept",
+      "aliases": [
+        "Mysterious Agreement"
+      ]
+    },
+    {
+      "term": "vital essence",
+      "gloss": "Chinese jing, the basic life force of the body, which is at its fullest in a newborn.",
+      "kind": "concept",
+      "aliases": [
+        "physical essence",
+        "essence"
+      ]
+    },
+    {
+      "term": "breath",
+      "gloss": "Chinese qi, the breath or energy that gives life to the body and to all things.",
+      "kind": "concept",
+      "aliases": [
+        "breaths",
+        "vital breath",
+        "Breath of Vacancy"
+      ]
+    },
+    {
+      "term": "subtle light",
+      "gloss": "Insight into how things turn into their opposites: what is stretched, strong or raised is on its way to being shrunk, weakened or laid low.",
+      "kind": "concept",
+      "aliases": [
+        "Hiding the light"
+      ]
+    },
+    {
+      "term": "fated",
+      "gloss": "Given by nature or heaven as one's allotted course. Returning to it means accepting the natural cycle of life.",
+      "kind": "concept",
+      "aliases": [
+        "appointed end"
+      ]
+    },
+    {
+      "term": "God",
+      "gloss": "Renders di, a supreme ruler or ancestor god of early China. The book suggests that the Way came before even this.",
+      "kind": "god"
+    },
+    {
+      "term": "spirits",
+      "gloss": "Unseen powers, such as the gods and ghosts honored in early Chinese religion.",
+      "kind": "god"
+    },
+    {
+      "term": "spirits of the dead",
+      "gloss": "Ghosts of the departed, thought able to help or harm the living.",
+      "kind": "god",
+      "aliases": [
+        "manes",
+        "manes of the departed"
+      ]
+    },
+    {
+      "term": "ancients",
+      "gloss": "People of earlier ages, especially those the book holds up as having understood the Way.",
+      "kind": "people"
+    },
+    {
+      "term": "Son of Heaven",
+      "gloss": "A title of the Chinese king or emperor, who was held to rule with the approval of Heaven.",
+      "kind": "people",
+      "aliases": [
+        "emperor",
+        "sovereign"
+      ]
+    },
+    {
+      "term": "three great ministers",
+      "gloss": "The three highest officials of the royal court.",
+      "kind": "people",
+      "aliases": [
+        "three ducal ministers"
+      ]
+    },
+    {
+      "term": "lord of ten thousand chariots",
+      "gloss": "A ruler of a very powerful state, whose strength was measured by the number of war chariots it could field.",
+      "kind": "people",
+      "aliases": [
+        "lord of a myriad chariots"
+      ]
+    },
+    {
+      "term": "gentleman",
+      "gloss": "Renders junzi, a person of rank and good character.",
+      "kind": "people",
+      "aliases": [
+        "superior man"
+      ]
+    },
+    {
+      "term": "feudal prince",
+      "gloss": "A local ruler who held a territory under a higher king.",
+      "kind": "people"
+    },
+    {
+      "term": "straw dogs",
+      "gloss": "Figures of dogs made from straw for use in sacrifices, honored during the ceremony and thrown away afterward. The image means that nature plays no favorites.",
+      "kind": "thing",
+      "aliases": [
+        "dogs of grass",
+        "straw"
+      ]
+    },
+    {
+      "term": "bellows",
+      "gloss": "A device that draws in air and pushes it out to feed a fire. It is empty, yet the more it is worked the more it gives.",
+      "kind": "thing"
+    },
+    {
+      "term": "hub",
+      "gloss": "The center of a wheel, where the spokes meet. The hole in it takes the axle, so the wheel works because of that empty space.",
+      "kind": "thing",
+      "aliases": [
+        "nave",
+        "naves"
+      ]
+    },
+    {
+      "term": "spokes",
+      "gloss": "The rods that run from the center of a wheel out to its rim.",
+      "kind": "thing"
+    },
+    {
+      "term": "counting rods",
+      "gloss": "Small sticks laid out to do arithmetic in ancient China.",
+      "kind": "thing",
+      "aliases": [
+        "tallies"
+      ]
+    },
+    {
+      "term": "tally",
+      "gloss": "A record of a debt split into two halves, one for each party. Holding the left half gave a claim that could be presented for payment.",
+      "kind": "thing",
+      "aliases": [
+        "left-hand portion"
+      ]
+    },
+    {
+      "term": "knotting cords",
+      "gloss": "Keeping records by tying knots in string, a method said to have been used before writing.",
+      "kind": "thing",
+      "aliases": [
+        "knotted cords"
+      ]
+    },
+    {
+      "term": "jade",
+      "gloss": "A hard, smooth stone prized in China above most precious materials.",
+      "kind": "thing"
+    },
+    {
+      "term": "jade disc",
+      "gloss": "A flat ring of jade given as a ceremonial gift of great value.",
+      "kind": "thing",
+      "aliases": [
+        "round symbol-of-rank"
+      ]
+    },
+    {
+      "term": "altars",
+      "gloss": "The altars of soil and grain where a ruler made offerings for the state; to be their lord was to be its rightful ruler.",
+      "kind": "thing"
+    },
+    {
+      "term": "sacred vessel",
+      "gloss": "A holy object, like a bronze used in sacrifice, that must not be handled carelessly. The world is compared to one.",
+      "kind": "thing",
+      "aliases": [
+        "spirit-like thing"
+      ]
+    },
+    {
+      "term": "vessel",
+      "gloss": "A container such as a pot or bowl. The book uses it as an image of usefulness through emptiness and of things shaped from raw material.",
+      "kind": "thing",
+      "aliases": [
+        "vessels"
+      ]
+    },
+    {
+      "term": "offerings to the ancestors",
+      "gloss": "Food and drink presented to dead forebears, a duty handed down through the family.",
+      "kind": "thing",
+      "aliases": [
+        "Sacrifices"
+      ]
+    },
+    {
+      "term": "five colors",
+      "gloss": "The traditional Chinese set of basic colors, usually blue-green, red, yellow, white and black. Here it means a flood of sights.",
+      "kind": "thing",
+      "aliases": [
+        "five hues"
+      ]
+    },
+    {
+      "term": "five notes",
+      "gloss": "The notes of the traditional Chinese five-tone scale. Here it means a flood of sound.",
+      "kind": "thing"
+    },
+    {
+      "term": "five flavors",
+      "gloss": "The traditional set of sour, bitter, sweet, pungent and salty. Here it means rich and varied food.",
+      "kind": "thing",
+      "aliases": [
+        "flavours five"
+      ]
+    },
+    {
+      "term": "li",
+      "gloss": "A Chinese unit of distance, roughly a third of a mile or half a kilometer.",
+      "kind": "thing"
+    },
+    {
+      "term": "left hand",
+      "gloss": "In the custom described in chapter 31, the left was the place of honor on happy occasions and the right at funerals and in war.",
+      "kind": "thing",
+      "aliases": [
+        "honors the left"
+      ]
+    },
+    {
+      "term": "valley",
+      "gloss": "Low, open ground that receives water. The book uses it as an image of humility, emptiness and abundance.",
+      "kind": "place",
+      "aliases": [
+        "valleys",
+        "vale"
+      ]
+    },
+    {
+      "term": "ravine",
+      "gloss": "A deep, narrow valley into which water drains. It stands for the low, receptive position.",
+      "kind": "place",
+      "aliases": [
+        "channel"
+      ]
+    },
+    {
+      "term": "trodden",
+      "gloss": "Walked on, as a path is. Legge's first line plays on the Way as a road.",
+      "kind": "word"
+    },
+    {
+      "term": "attemper",
+      "gloss": "To soften or moderate something.",
+      "kind": "word"
+    },
+    {
+      "term": "unfathomable",
+      "gloss": "Too deep to be measured or fully understood.",
+      "kind": "word"
+    },
+    {
+      "term": "abysmal",
+      "gloss": "Deep as an abyss; here a profound calm, with no sense of being very bad.",
+      "kind": "word"
+    },
+    {
+      "term": "wrangle",
+      "gloss": "To quarrel or argue noisily.",
+      "kind": "word"
+    },
+    {
+      "term": "arrogancy",
+      "gloss": "An old form of arrogance.",
+      "kind": "word"
+    },
+    {
+      "term": "pliancy",
+      "gloss": "Softness and flexibility; the ability to bend without breaking.",
+      "kind": "word",
+      "aliases": [
+        "pliant",
+        "supple"
+      ]
+    },
+    {
+      "term": "evanescent",
+      "gloss": "Fading away and soon gone.",
+      "kind": "word"
+    },
+    {
+      "term": "benighted",
+      "gloss": "In the dark; dull or ignorant.",
+      "kind": "word"
+    },
+    {
+      "term": "borderer",
+      "gloss": "Someone who lives on a frontier, far from polished society.",
+      "kind": "word"
+    },
+    {
+      "term": "elusive",
+      "gloss": "Hard to catch hold of, see or define.",
+      "kind": "word",
+      "aliases": [
+        "Eluding"
+      ]
+    },
+    {
+      "term": "self-complacency",
+      "gloss": "Smug satisfaction with oneself.",
+      "kind": "word"
+    },
+    {
+      "term": "vaunts",
+      "gloss": "Boasts about something.",
+      "kind": "word",
+      "aliases": [
+        "vaunt"
+      ]
+    },
+    {
+      "term": "bypaths",
+      "gloss": "Side paths that leave the main road, taken as shortcuts.",
+      "kind": "word",
+      "aliases": [
+        "by-ways"
+      ]
+    },
+    {
+      "term": "girdle",
+      "gloss": "A belt or sash worn around the waist.",
+      "kind": "word"
+    },
+    {
+      "term": "superabundance",
+      "gloss": "Far more than enough; a large excess.",
+      "kind": "word"
+    },
+    {
+      "term": "virile member",
+      "gloss": "The male sexual organ.",
+      "kind": "word",
+      "aliases": [
+        "little member"
+      ]
+    },
+    {
+      "term": "enactments",
+      "gloss": "Laws or decrees that have been put into force.",
+      "kind": "word"
+    },
+    {
+      "term": "ordination",
+      "gloss": "Here an order or decree from above, with no sense of making someone a priest.",
+      "kind": "word"
+    },
+    {
+      "term": "buff coat",
+      "gloss": "A thick leather coat worn as armor.",
+      "kind": "word",
+      "aliases": [
+        "buff coats"
+      ]
+    },
+    {
+      "term": "dainties",
+      "gloss": "Choice, delicious foods.",
+      "kind": "word"
+    },
+    {
+      "term": "insipid",
+      "gloss": "Lacking flavor; bland.",
+      "kind": "word",
+      "aliases": [
+        "bland"
+      ]
+    },
+    {
+      "term": "expiration",
+      "gloss": "A breathing out. Legge pairs it with inspiration, a breathing in.",
+      "kind": "word"
+    },
+    {
+      "term": "inspiration",
+      "gloss": "A breathing in.",
+      "kind": "word"
+    },
+    {
+      "term": "despoil",
+      "gloss": "To strip someone of what they own.",
+      "kind": "word"
+    },
+    {
+      "term": "briars",
+      "gloss": "Prickly, tangled shrubs.",
+      "kind": "word",
+      "aliases": [
+        "brambles"
+      ]
+    },
+    {
+      "term": "host",
+      "gloss": "In the military sayings, either a large army or the side that starts the fight, as opposed to the guest who acts on the defensive.",
+      "kind": "word"
+    },
+    {
+      "term": "leal-heartedness",
+      "gloss": "Loyalty and faithfulness of heart.",
+      "kind": "word"
+    },
+    {
+      "term": "attenuated",
+      "gloss": "Thinned out and weakened.",
+      "kind": "word"
+    },
+    {
+      "term": "eschews",
+      "gloss": "Deliberately avoids or keeps away from.",
+      "kind": "word",
+      "aliases": [
+        "eschew"
+      ]
+    },
+    {
+      "term": "concomitants",
+      "gloss": "Things that naturally go along with something else.",
+      "kind": "word"
+    },
+    {
+      "term": "repairs",
+      "gloss": "Here goes to or gathers around someone, with no sense of fixing.",
+      "kind": "word"
+    },
+    {
+      "term": "martial port",
+      "gloss": "A warlike manner or bearing.",
+      "kind": "word"
+    },
+    {
+      "term": "hests",
+      "gloss": "An old word for commands.",
+      "kind": "word"
+    },
+    {
+      "term": "marshalling",
+      "gloss": "Arranging troops in order for battle.",
+      "kind": "word"
+    }
+  ]
+}
