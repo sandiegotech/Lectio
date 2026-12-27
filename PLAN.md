@@ -137,7 +137,7 @@ trial of the whole method. No second language until the first has a reader.
 
 ## 3. Releases
 
-**The register** is `catalog/books.json`: every book Lectio intends to publish, 219 of them,
+**The register** is `catalog/books.json`: every book Lectio intends to publish, 283 of them,
 in release order. It holds only what a person decides: the order, the release date, whether
 the editor has approved it, and its print record. `tools/release.py` reads the rest from the
 repo and writes `catalog/RELEASES.md`.
@@ -170,6 +170,29 @@ Lectio edition, the link. It is drafted from the book's own introduction and div
 
 **Being four weeks ahead is the whole discipline.** Twenty at launch plus twelve dated means
 the first book that has to be drafted from scratch on a deadline is due in January.
+
+### The Bible: its own track (decided 2026-12-26)
+
+All 66 books are in the register, each its own work, on one shelf, "The Bible", in two
+parts: the Old Testament and the New Testament. The Library shows one cover; the shelf lists
+only the books that are out. Genesis and Mark ship at launch. The other 64 carry
+`"track": "bible"`: `release.py schedule` skips them, so they do not take a Monday each.
+They are released in groups as they are ready, in the order of
+`tools/overnight/BIBLE-PLAN.md`: the Psalms, the Gospels and Acts, the rest of the Torah,
+wisdom, the prophets, the letters and Revelation, the histories.
+
+### The Qur'an: held (decided 2026-12-26)
+
+The Qur'an stays in the register (`the-quran`) with no release date. It is not drafted, not
+in the app and not on the site until the editor says so. When it is taken up:
+
+- One work with 114 sections, one per surah. It is shorter than the New Testament.
+- The Arabic is bundled beside the English, with an older public-domain translation as the
+  control, like every other work.
+- The English is labelled a rendering of the meaning, not the Qur'an itself.
+- It is not released until a reader of classical Arabic has checked it. This is the same
+  rule as the native reader for other languages (part 2), and it is not waived.
+- It sits with the other scriptures, a book among books. It is not featured.
 
 ## 4. Models and vintages
 
@@ -307,7 +330,8 @@ release should not depend on either.
 - A book is about 0.5 MB compressed and 1.5 MB on disk. The largest, the *Iliad* with three
   editions, is 1.1 MB compressed.
 - The whole app with 17 books is a 9.6 MB download.
-- All 219 books in the register would be about 110 MB compressed, 330 MB on disk.
+- The 219 books then in the register would be about 110 MB compressed, 330 MB on disk. The
+  Bible's 64 added since are about 30 MB more on disk.
 
 Text will never strain a phone. Audio will (100–400 MB a work), and it is handled apart.
 

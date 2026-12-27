@@ -240,7 +240,8 @@
   "print": null,
   "shelves": [
    "The Bible"
-  ]
+  ],
+  "track": "bible"
  },
  {
   "slug": "bible-genesis",
@@ -254,7 +255,8 @@
   "print": null,
   "shelves": [
    "The Bible"
-  ]
+  ],
+  "track": "bible"
  },
  {
   "slug": "apology-crito-phaedo",
@@ -1757,7 +1759,8 @@
   "print": null,
   "shelves": [
    "Great Books of the Eastern World"
-  ]
+  ],
+  "held": "until the editor takes it up (PLAN.md part 3)"
  },
  {
   "slug": "the-virtuous-city",
@@ -3118,5 +3121,965 @@
   ],
   "rights": "in-copyright",
   "opens": 2083
+ },
+ {
+  "slug": "bible-psalms",
+  "title": "The Psalms",
+  "author": "Traditional · David and others",
+  "era": "c. 1000–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-john",
+  "title": "The Gospel of John",
+  "author": "Anonymous · attributed to John",
+  "era": "c. 90–110 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-matthew",
+  "title": "The Gospel of Matthew",
+  "author": "Anonymous · attributed to Matthew",
+  "era": "c. 80–90 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-luke",
+  "title": "The Gospel of Luke",
+  "author": "Anonymous · attributed to Luke",
+  "era": "c. 80–90 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-acts",
+  "title": "Acts of the Apostles",
+  "author": "Anonymous · attributed to Luke",
+  "era": "c. 80–90 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-exodus",
+  "title": "Exodus",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 900–400 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-leviticus",
+  "title": "Leviticus",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 900–400 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-numbers",
+  "title": "Numbers",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 900–400 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-deuteronomy",
+  "title": "Deuteronomy",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 650–400 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-job",
+  "title": "Job",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 600–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-proverbs",
+  "title": "Proverbs",
+  "author": "Traditional · Solomon and others",
+  "era": "c. 900–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-ecclesiastes",
+  "title": "Ecclesiastes",
+  "author": "Anonymous · attributed to Solomon",
+  "era": "c. 450–200 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-song-of-songs",
+  "title": "The Song of Songs",
+  "author": "Anonymous · attributed to Solomon",
+  "era": "c. 500–200 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-isaiah",
+  "title": "Isaiah",
+  "author": "Isaiah and later hands",
+  "era": "c. 740–500 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-jeremiah",
+  "title": "Jeremiah",
+  "author": "Jeremiah and his school",
+  "era": "c. 627–550 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-lamentations",
+  "title": "Lamentations",
+  "author": "Anonymous · attributed to Jeremiah",
+  "era": "c. 586–520 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-ezekiel",
+  "title": "Ezekiel",
+  "author": "Traditional · Ezekiel",
+  "era": "c. 593–571 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-daniel",
+  "title": "Daniel",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 300–164 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-hosea",
+  "title": "Hosea",
+  "author": "Traditional · Hosea",
+  "era": "c. 750–725 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-joel",
+  "title": "Joel",
+  "author": "Traditional · Joel",
+  "era": "c. 500–350 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-amos",
+  "title": "Amos",
+  "author": "Traditional · Amos",
+  "era": "c. 760–750 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-obadiah",
+  "title": "Obadiah",
+  "author": "Traditional · Obadiah",
+  "era": "c. 586–500 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-jonah",
+  "title": "Jonah",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 500–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-micah",
+  "title": "Micah",
+  "author": "Traditional · Micah",
+  "era": "c. 735–700 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-nahum",
+  "title": "Nahum",
+  "author": "Traditional · Nahum",
+  "era": "c. 650–612 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-habakkuk",
+  "title": "Habakkuk",
+  "author": "Traditional · Habakkuk",
+  "era": "c. 610–597 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-zephaniah",
+  "title": "Zephaniah",
+  "author": "Traditional · Zephaniah",
+  "era": "c. 640–609 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-haggai",
+  "title": "Haggai",
+  "author": "Traditional · Haggai",
+  "era": "c. 520 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-zechariah",
+  "title": "Zechariah",
+  "author": "Traditional · Zechariah",
+  "era": "c. 520–400 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-malachi",
+  "title": "Malachi",
+  "author": "Traditional · Malachi",
+  "era": "c. 500–430 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-romans",
+  "title": "Romans",
+  "author": "Paul",
+  "era": "c. 57 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-corinthians",
+  "title": "1 Corinthians",
+  "author": "Paul",
+  "era": "c. 54 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-corinthians",
+  "title": "2 Corinthians",
+  "author": "Paul",
+  "era": "c. 55–56 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-galatians",
+  "title": "Galatians",
+  "author": "Paul",
+  "era": "c. 49–55 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-ephesians",
+  "title": "Ephesians",
+  "author": "Attributed to Paul",
+  "era": "c. 60–90 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-philippians",
+  "title": "Philippians",
+  "author": "Paul",
+  "era": "c. 55–62 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-colossians",
+  "title": "Colossians",
+  "author": "Attributed to Paul",
+  "era": "c. 60–80 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-thessalonians",
+  "title": "1 Thessalonians",
+  "author": "Paul",
+  "era": "c. 50 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-thessalonians",
+  "title": "2 Thessalonians",
+  "author": "Attributed to Paul",
+  "era": "c. 51–90 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-timothy",
+  "title": "1 Timothy",
+  "author": "Attributed to Paul",
+  "era": "c. 62–100 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-timothy",
+  "title": "2 Timothy",
+  "author": "Attributed to Paul",
+  "era": "c. 62–100 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-titus",
+  "title": "Titus",
+  "author": "Attributed to Paul",
+  "era": "c. 62–100 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-philemon",
+  "title": "Philemon",
+  "author": "Paul",
+  "era": "c. 55–62 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-hebrews",
+  "title": "Hebrews",
+  "author": "Anonymous",
+  "era": "c. 60–95 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-james",
+  "title": "James",
+  "author": "Attributed to James",
+  "era": "c. 50–100 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-peter",
+  "title": "1 Peter",
+  "author": "Attributed to Peter",
+  "era": "c. 62–95 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-peter",
+  "title": "2 Peter",
+  "author": "Attributed to Peter",
+  "era": "c. 80–130 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-john",
+  "title": "1 John",
+  "author": "Anonymous · attributed to John",
+  "era": "c. 90–110 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-john",
+  "title": "2 John",
+  "author": "Anonymous · attributed to John",
+  "era": "c. 90–110 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-3-john",
+  "title": "3 John",
+  "author": "Anonymous · attributed to John",
+  "era": "c. 90–110 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-jude",
+  "title": "Jude",
+  "author": "Attributed to Jude",
+  "era": "c. 65–110 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-revelation",
+  "title": "Revelation",
+  "author": "John of Patmos",
+  "era": "c. 81–96 CE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-joshua",
+  "title": "Joshua",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 650–500 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-judges",
+  "title": "Judges",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 650–500 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-ruth",
+  "title": "Ruth",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 550–350 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-samuel",
+  "title": "1 Samuel",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 630–540 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-samuel",
+  "title": "2 Samuel",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 630–540 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-kings",
+  "title": "1 Kings",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 620–540 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-kings",
+  "title": "2 Kings",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 620–540 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-1-chronicles",
+  "title": "1 Chronicles",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 400–250 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-2-chronicles",
+  "title": "2 Chronicles",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 400–250 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-ezra",
+  "title": "Ezra",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 400–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-nehemiah",
+  "title": "Nehemiah",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 400–300 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
+ },
+ {
+  "slug": "bible-esther",
+  "title": "Esther",
+  "author": "Anonymous · Ancient Israel",
+  "era": "c. 400–200 BCE",
+  "tradition": "West",
+  "workId": null,
+  "release": null,
+  "approved": false,
+  "print": null,
+  "shelves": [
+   "The Bible"
+  ],
+  "track": "bible"
  }
 ]
