@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Write the Lectio section of sandiegotech.org from the register and the bundle.
+"""Write the books host and the Lectio section of sandiegotech.org from the register and the bundle.
+
+Two outputs. site/ (generated, not committed) is books.sandiegotech.org: the shelf, a page
+per book, the whole text, a translation page per book, the files to take away, catalog.json
+and one pack per work. ../website/lectio/ is the page about the project and the mission
+page on the main site, which link across. Where the notes below say /lectio/<slug>/, the
+book pages are now at the root of the books host.
 
     python3 tools/site.py              # rebuild every page, then the site's sitemap
     python3 tools/site.py --check      # rebuild, then verify what was written
@@ -66,6 +72,9 @@ PAGES = os.path.join(ROOT, "catalog", "pages")
 RUN = "2026-11-17"
 REVIEW = os.path.join(ROOT, "review", RUN)
 BASE = "https://sandiegotech.org"
+BOOKS = "https://books.sandiegotech.org"      # where the editions live: shelf, text, downloads
+BOOKS_OUT = os.path.join(ROOT, "site")          # generated, not committed; infra/deploy.sh publishes it
+LX = BASE + "/lectio/"                          # the page about the project, on the main site
 ORG = "San Diego Institute of Technology"
 
 MODEL_NAMES = {
@@ -360,7 +369,7 @@ def seo_of(b: dict) -> tuple[str, str]:
 def citation(b: dict) -> str:
     prov, a = b["lectio"]["provenance"], real_author(b)
     return (f"{a + '. ' if a else ''}{b['work']['title']}. Lectio Edition. {ORG}, {prov.get('vintage')} vintage, "
-            f"revised {long_date(prov['revised'])}. {BASE}/lectio/{b['url']}/")
+            f"revised {long_date(prov['revised'])}. {BOOKS}/{b['url']}/")
 
 
 def related_of(b: dict, library: list[dict]) -> list[dict]:
@@ -377,7 +386,7 @@ def related_of(b: dict, library: list[dict]) -> list[dict]:
 def edition_record(b: dict) -> dict:
     """The edition's public record as data: what edition.json holds."""
     w, ed, prov, r = b["work"], b["lectio"], b["lectio"]["provenance"], b["review"]
-    page_url = f"{BASE}/lectio/{b['url']}/"
+    page_url = f"{BOOKS}/{b['url']}/"
     rec = {
         "title": w["title"], "author": w.get("author") or None, "composed": w.get("composed"),
         "originalLanguage": w.get("originalLang"), "tradition": w.get("tradition"),
@@ -404,9 +413,11 @@ def edition_record(b: dict) -> dict:
     }
     pdf = pdf_for(b)
     if pdf:
-        rec["pdf"] = BASE + pdf["href"]
-    rec["text"] = [{"label": c["label"], "title": c["title"], "url": BASE + c["path"],
-                    "markdown": BASE + c["path"] + "index.md"} for c in chapters_of(b)]
+        rec["pdf"] = BOOKS + pdf["href"]
+    rec["translation"] = page_url + "translation/"
+    rec["downloads"] = {k: f"{page_url}{b['url']}.{k}" for k in ("txt", "md", "epub")}
+    rec["text"] = [{"label": c["label"], "title": c["title"], "url": BOOKS + c["path"],
+                    "markdown": BOOKS + c["path"] + "index.md"} for c in chapters_of(b)]
     return rec
 
 
@@ -650,7 +661,7 @@ def atom_feed(library: list[dict], updated: str) -> str:
         return html.escape(str(s), quote=False)
     entries = []
     for b in sorted(library, key=lambda b: (b["lectio"]["provenance"].get("revised", ""), ), reverse=False):
-        url = f"{BASE}/lectio/{b['url']}/"
+        url = f"{BOOKS}/{b['url']}/"
         a = real_author(b)
         entries.append(f"""  <entry>
     <id>{url}</id>
@@ -661,11 +672,11 @@ def atom_feed(library: list[dict], updated: str) -> str:
   </entry>""")
     return f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>{BASE}/lectio/</id>
+  <id>{BOOKS}/</id>
   <title>Lectio editions</title>
   <subtitle>New and revised Lectio editions from the {ORG}.</subtitle>
-  <link rel="self" type="application/atom+xml" href="{BASE}/lectio/feed.xml"/>
-  <link rel="alternate" type="text/html" href="{BASE}/lectio/"/>
+  <link rel="self" type="application/atom+xml" href="{BOOKS}/feed.xml"/>
+  <link rel="alternate" type="text/html" href="{BOOKS}/"/>
   <updated>{updated}T00:00:00Z</updated>
   <author><name>{ORG}</name><uri>{BASE}/</uri></author>
   <rights>{LICENSE_NAME}</rights>
@@ -682,11 +693,12 @@ def llms_txt(library: list[dict], index_desc: str, mission_desc: str) -> str:
              f"The Lectio editions are licensed {LICENSE_NAME}. Content here may be used to answer questions with attribution and a link. It is not offered for model training. See /robots.txt.", "",
              "## Lectio", "",
              f"- [Lectio: the library]({BASE}/lectio/): {index_desc}",
-             f"- [The translation mission]({BASE}/lectio/mission/): {mission_desc}", "",
+             f"- [The translation mission]({BASE}/lectio/mission/): {mission_desc}",
+             f"- [The books]({BOOKS}/): every Lectio edition to read online and to download, with the catalog the app reads", "",
              "## Lectio editions", ""]
     for b in library:
         a = real_author(b)
-        lines.append(f"- [{b['work']['title']}{', ' + a if a else ''}]({BASE}/lectio/{b['url']}/): {seo_of(b)[1]}")
+        lines.append(f"- [{b['work']['title']}{', ' + a if a else ''}]({BOOKS}/{b['url']}/): {seo_of(b)[1]}")
     lines += ["", "## The Institute", ""]
     for name, rel in (("The degree", "academics.html"), ("Daily", "daily.html"), ("Projects", "projects.html"),
                       ("Philosophy", "philosophy.html"), ("Papers", "papers/index.html")):
@@ -696,8 +708,10 @@ def llms_txt(library: list[dict], index_desc: str, mission_desc: str) -> str:
             lines.append(f"- [{name}]({url}): {d}")
     lines += ["", "## Optional", "",
               f"- [Lectio, full text of these pages]({BASE}/llms-full.txt): the overview, the mission and every edition page as one Markdown file",
-              f"- [Editions as data]({BASE}/lectio/editions.json): each edition's public record as JSON",
-              f"- [Feed]({BASE}/lectio/feed.xml): new and revised editions, as Atom",
+              f"- [Editions as data]({BOOKS}/editions.json): each edition's public record as JSON",
+              f"- [Catalog]({BOOKS}/catalog.json): every book with its pack, size and fingerprint",
+              f"- [Feed]({BOOKS}/feed.xml): new and revised editions, as Atom",
+              "- Each edition page has a translation page under translation/ with every recorded difference and the review",
               "- The whole text of every edition is on the web, one page per book or chapter, listed under Read it on each edition page and under text in its edition.json",
               "- Every Lectio page has a Markdown twin at the same address with index.md added", ""]
     return "\n".join(lines)
@@ -751,8 +765,14 @@ FOOTER = """  <!-- ============ COLOPHON ============ -->
 
 def page(*, title: str, desc: str, path: str, body: str, jsonld: dict,
          image: tuple[str, int, int, str] | None = None, og_type: str = "website",
-         head_extra: str = "", alternates: str = "") -> str:
-    url = f"{BASE}{path}"
+         head_extra: str = "", alternates: str = "", host: str = BASE) -> str:
+    url = f"{host}{path}"
+    books = host == BOOKS
+    css, feed = ("/lectio.css", "/feed.xml") if books else ("/lectio/lectio.css", f"{BOOKS}/feed.xml")
+    # On the books host the masthead and footer point back at the main site.
+    mast = MASTHEAD.replace('href="/', f'href="{BASE}/') if books else MASTHEAD
+    foot = FOOTER.replace('href="/', f'href="{BASE}/') if books else FOOTER
+    books_css = '  <link rel="stylesheet" href="/books.css">\n' if books else ''
     img, w, h, alt = image or (f"{BASE}/assets/sdit-crest-navy.png", 1200, 696, ORG)
     card = "summary_large_image" if w > h else "summary"
     ld = json.dumps(jsonld, ensure_ascii=False, indent=2).replace("</", "<\\/")
@@ -767,7 +787,7 @@ def page(*, title: str, desc: str, path: str, body: str, jsonld: dict,
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <link rel="license" href="{LICENSE_URL}">
   <link rel="alternate" type="text/markdown" href="index.md">{alternates}
-  <link rel="alternate" type="application/atom+xml" title="Lectio editions" href="/lectio/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="Lectio editions" href="{feed}">
   <meta property="og:type" content="{og_type}">
   <meta property="og:site_name" content="{ORG}">
   <meta property="og:locale" content="en_US">
@@ -785,8 +805,8 @@ def page(*, title: str, desc: str, path: str, body: str, jsonld: dict,
   <meta name="twitter:image:alt" content="{esc(alt)}">{head_extra}
   <link rel="stylesheet" href="/assets/fonts/fonts.css">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="/lectio/lectio.css">
-  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="stylesheet" href="{css}">
+{books_css}  <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -798,12 +818,12 @@ def page(*, title: str, desc: str, path: str, body: str, jsonld: dict,
 </head>
 <body>
 
-{MASTHEAD}
+{mast}
   <main id="top">
 {body}
   </main>
 
-{FOOTER}"""
+{foot}"""
 
 
 def crumbs(trail: list[tuple[str, str | None]]) -> str:
@@ -816,7 +836,7 @@ def crumbs(trail: list[tuple[str, str | None]]) -> str:
 
 def crumbs_ld(trail: list[tuple[str, str]]) -> dict:
     return {"@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + p}
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": p if p.startswith("http") else BASE + p}
         for i, (n, p) in enumerate(trail)]}
 
 
@@ -856,7 +876,7 @@ def pdf_for(b: dict) -> dict | None:
     spec = b["page"].get("pdf")
     if not spec:
         return None
-    dest = os.path.join(OUT, b["url"], spec["name"])
+    dest = os.path.join(BOOKS_OUT, b["url"], spec["name"])
     src = os.path.join(ROOT, spec["source"])
     revised = b["lectio"]["provenance"].get("revised", "")
     stamp = __import__("datetime").date.fromtimestamp(os.path.getmtime(src)).isoformat() if os.path.exists(src) else ""
@@ -865,7 +885,7 @@ def pdf_for(b: dict) -> dict | None:
             write(dest, f.read())
     if os.path.exists(dest):
         mb = os.path.getsize(dest) / 1e6
-        return dict(href=f"/lectio/{b['url']}/{spec['name']}", label=spec["label"], mb=mb)
+        return dict(href=f"/{b['url']}/{spec['name']}", label=spec["label"], mb=mb)
     return None
 
 
@@ -874,7 +894,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
     w, p, ed, reg = b["work"], b["page"], b["lectio"], b["reg"]
     prov = ed["provenance"]
     title, author = w["title"], author_of(b)
-    path = f"/lectio/{b['url']}/"
+    path = f"/{b['url']}/"
     one, many = unit_of(ed["sections"][0]["label"])
     n_sec = len(ed["sections"])
     is_default = w.get("defaultEditionId") == ed["id"]
@@ -887,7 +907,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
     hero = f"""
     <section class="charter lx-book">
       <div class="frame">
-        {crumbs([("San Diego Institute of Technology", "/"), ("Lectio", "/lectio/"), (title, None)])}
+        {crumbs([("San Diego Institute of Technology", BASE + "/"), ("Lectio", LX), ("Books", "/"), (title, None)])}
         <div class="lx-cover"><img src="cover.jpg" width="{cover_dims[0]}" height="{cover_dims[1]}" decoding="async" alt="Cover of the Lectio Edition of {esc(title)}{' by ' + esc(author) if author else ''}"></div>
         <div class="lx-head">
           <p class="eyebrow">Lectio Edition · {esc(str(prov.get('vintage', '')))}</p>
@@ -945,7 +965,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
 {choices}
           </ul>
           <h3 class="lx-sub">Where it differs from the older translations</h3>
-          <p>The edition records {plural(n_all, 'divergence')}: places where it departs from the older English, each with its reason. {shown_note} The full record is in the app, one tap from the text.</p>
+          <p>The edition records {plural(n_all, 'divergence')}: places where it departs from the older English, each with its reason. {shown_note} <a href="translation/#differences">The full record is on the translation page</a>, and in the app one tap from the text.</p>
           <div class="lx-div">
 {chr(10).join(divs)}
           </div>""", "choices")
@@ -993,14 +1013,14 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
     if b["omitted"]:
         rows.append(("Set aside", f"{plural(b['omitted'], 'segment')} that held an editor's note or an invented sentence, not the author's text, {'is' if b['omitted'] == 1 else 'are'} marked to be skipped by the app, print and audio."))
     rows.insert(0, ("Status", "Release. Reviewed by its readers and read in full by the editor." if reg.get("approved") else
-                    '<a href="/lectio/#scholars">Beta. Open for review.</a> The first review, by machine readers, is done and its '
+                    f'<a href="{LX}#scholars">Beta. Open for review.</a> The first review, by machine readers, is done and its '
                     "fixes are applied. The readers' review and the editor's own full read have not happened yet. "
                     "Both come before the release stamp, and only a release is printed."))
     facts = "\n".join(f"            <dt>{k}</dt><dd" + (' class="lx-status"' if k == "Status" else "") + f">{v}</dd>"
                       for k, v in rows)
     opens = "\n".join(f"            <li>{rich(o)}</li>" for o in p["open"])
     sec_made = article("How it was made", "Provenance and review", f"""          <h2>{rich(p.get('made_title', 'The record for this edition.'))}</h2>
-          <p class="lede">Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. <a href="/lectio/mission/">The method is described here.</a></p>
+          <p class="lede">Every Lectio edition says how it was made. This one is a beta. It was drafted by an AI model, read against its sources by a second AI reader, and corrected. <a href="{LX}mission/">The method is described here.</a> <a href="translation/">The translation in detail</a> has every recorded difference and the fixes from the review.</p>
           <dl class="lx-facts">
 {facts}
           </dl>
@@ -1022,25 +1042,26 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
         f = p["pdf_fallback"]
         pr = f"""          <h2>A PDF exists. A printed book does not yet.</h2>
           <p class="lede">The book is set from the same bundle the app reads, so the page and the screen carry the same text.</p>
-          <a class="cta" href="{f['href']}">{esc(f['label'])} →</a>
+          <a class="cta" href="{BASE + f['href'] if f['href'].startswith('/') else f['href']}">{esc(f['label'])} →</a>
           <p style="margin-top: 1.5rem;">{rich(p.get('print_note', ''))}</p>"""
     else:
         pr = f"""          <h2>No printed edition or PDF yet.</h2>
           <p class="lede">{rich(p.get('print_note', 'Only a release is printed. This edition is a beta. The review by its readers and a full read by the editor are still to come. The printed book and a free PDF follow the release.'))}</p>"""
     nav = '<p class="lx-next" style="margin-top: 2.5rem;">'
-    nav += f'<a href="/lectio/{prev["url"]}/">← {esc(prev["work"]["title"])}</a>' if prev else '<a href="/lectio/">← The library</a>'
-    nav += f'<a href="/lectio/{nxt["url"]}/">{esc(nxt["work"]["title"])} →</a>' if nxt else '<a href="/lectio/">The library →</a>'
+    nav += f'<a href="/{prev["url"]}/">← {esc(prev["work"]["title"])}</a>' if prev else '<a href="/">← The shelf</a>'
+    nav += f'<a href="/{nxt["url"]}/">{esc(nxt["work"]["title"])} →</a>' if nxt else '<a href="/">The shelf →</a>'
     nav += "</p>"
     rel = related_of(b, library)
     if rel:
         nav += '\n          <p class="lx-related">Read next: ' + ", ".join(
-            f'<a href="/lectio/{x["url"]}/">{esc(x["work"]["title"])}</a>' for x in rel) + "</p>"
+            f'<a href="/{x["url"]}/">{esc(x["work"]["title"])}</a>' for x in rel) + "</p>"
     sec_print = article("In print", "PDF and book", pr + "\n          " + nav, "print", tail=True)
 
     chs = chapters_of(b)
-    body = hero + sec_why + sec_open + contents_html(b, chs) + sec_choices + sec_others + sec_made + sec_print
+    body = (hero + sec_why + sec_open + contents_html(b, chs) + sec_choices + sec_others + sec_made
+            + downloads_html(b, pdf) + sec_print)
 
-    page_url = f"{BASE}{path}"
+    page_url = f"{BOOKS}{path}"
     person = real_author(b)
     seo_title, seo_desc = seo_of(b)
     sameas = p.get("seo", {}).get("author_sameas", [])
@@ -1073,11 +1094,11 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
         edition_ld["editor"] = ORG_REF
     # The whole text is on the web, one page per section, so free to read is true of every edition.
     edition_ld["isAccessibleForFree"] = True
-    edition_ld["hasPart"] = [{"@type": "Chapter", "position": n + 1, "url": BASE + c["path"],
+    edition_ld["hasPart"] = [{"@type": "Chapter", "position": n + 1, "url": BOOKS + c["path"],
                               "name": c["label"] + (f": {c['title']}" if c["title"] else "")}
                              for n, c in enumerate(chs)]
     if pdf:
-        edition_ld["encoding"] = {"@type": "MediaObject", "contentUrl": BASE + pdf["href"],
+        edition_ld["encoding"] = {"@type": "MediaObject", "contentUrl": BOOKS + pdf["href"],
                                   "encodingFormat": "application/pdf", "name": pdf["label"]}
     ld = {"@context": "https://schema.org", "@graph": org_nodes() + [
         work_ld, edition_ld,
@@ -1086,7 +1107,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
          "breadcrumb": {"@id": page_url + "#breadcrumb"}, "dateModified": revised,
          "primaryImageOfPage": {"@type": "ImageObject", "url": page_url + "cover.jpg",
                                 "width": cover_dims[0], "height": cover_dims[1]}},
-        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), (title, path)]), "@id": page_url + "#breadcrumb"},
+        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), ("Books", BOOKS + "/"), (title, page_url)]), "@id": page_url + "#breadcrumb"},
     ]}
     cover_alt = f"Cover of the Lectio Edition of {title}{' by ' + author if author else ''}"
     image = ((page_url + "share.jpg", share[0], share[1], f"{title}{' by ' + person if person else ''}: Lectio Edition")
@@ -1112,7 +1133,7 @@ def book_page(b: dict, prev: dict | None, nxt: dict | None, cover_dims: tuple[in
     head_extra = "".join(f'\n  <meta {k}="{n}" content="{esc(v)}">' for k, n, v in meta if v)
     alternates = '\n  <link rel="alternate" type="application/json" href="edition.json">'
     return page(title=seo_title, desc=seo_desc, path=path, body=body, jsonld=ld, og_type="book",
-                image=image, head_extra=head_extra, alternates=alternates)
+                image=image, head_extra=head_extra, alternates=alternates, host=BOOKS)
 
 
 # ---------------------------------------------------------------- the whole text, one page per section
@@ -1155,7 +1176,7 @@ def chapters_of(b: dict) -> list[dict]:
             sys.exit(f"site.py: {b['slug']}: section address {slug!r} is empty or used twice")
         seen.add(slug)
         out.append(dict(sec=sec, segs=segs, slug=slug, label=sec_label(sec), title=sec.get("title"),
-                        path=f"/lectio/{b['url']}/{slug}/"))
+                        path=f"/{b['url']}/{slug}/"))
     return out
 
 
@@ -1210,8 +1231,8 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
     ch, w, ed = chs[i], b["work"], b["lectio"]
     prov = ed["provenance"]
     title, author, person = w["title"], author_of(b), real_author(b)
-    book_path = f"/lectio/{b['url']}/"
-    book_url, url = BASE + book_path, BASE + ch["path"]
+    book_path = f"/{b['url']}/"
+    book_url, url = BOOKS + book_path, BOOKS + ch["path"]
     revised = prov.get("revised")
     one, _many = unit_of(ch["label"])
     seo_title, seo_desc = chapter_seo(b, ch)
@@ -1219,7 +1240,7 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
     hero = f"""
     <section class="charter lx-chapter">
       <div class="frame">
-        {crumbs([("San Diego Institute of Technology", "/"), ("Lectio", "/lectio/"), (title, book_path), (ch['label'], None)])}
+        {crumbs([("San Diego Institute of Technology", BASE + "/"), ("Lectio", LX), ("Books", "/"), (title, book_path), (ch['label'], None)])}
         <p class="eyebrow">{esc(author + ' · ' if author else '')}Lectio Edition · {esc(str(prov.get('vintage', '')))}</p>
         <h1>{esc(title)}, {esc(ch['label'])}</h1>
         {f'<p class="standfirst">{esc(ch["title"])}</p>' if ch['title'] else ''}
@@ -1236,12 +1257,14 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
     nav += "</p>"
     status = ("Release. Reviewed by its readers and read in full by the editor." if b["reg"].get("approved") else
               f'Beta text, revised {esc(long_date(revised))}. If a line reads wrong, '
-              f'<a href="/lectio/#scholars">the review is open</a>.')
-    body = hero + article(ch["label"], f"{i + 1} of {len(chs)}", f"""          <div class="lx-passage lx-read" data-edition="{esc(ed['id'])}" data-section="{esc(ch['sec']['id'])}">
+              f'<a href="{LX}#scholars">the review is open</a>.')
+    body = hero + article(ch["label"], f"{i + 1} of {len(chs)}", f"""          {switcher_html(b, ch)}
+          <div class="lx-passage lx-read" data-edition="{esc(ed['id'])}" data-section="{esc(ch['sec']['id'])}">
             {text}
           </div>
+          {SWITCH_JS if aligned_others(b) else ''}
           {nav}
-          <div class="lx-status lx-foot">{status} <a href="{book_path}">About this edition</a> · <a href="{book_path}#read">Contents</a></div>""",
+          <div class="lx-status lx-foot">{status} <a href="{book_path}">About this edition</a> · <a href="{book_path}#read">Contents</a> · <a href="{book_path}translation/">The translation in detail</a></div>""",
                           "text", tail=True)
 
     part = {"@type": "Book", "@id": book_url + "#edition", "name": f"{title}: Lectio Edition", "url": book_url}
@@ -1262,7 +1285,7 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
         {"@type": "WebPage", "@id": url, "url": url, "name": seo_title, "description": seo_desc, "inLanguage": "en",
          "isPartOf": {"@id": SITE_ID}, "mainEntity": {"@id": url + "#chapter"},
          "breadcrumb": {"@id": url + "#breadcrumb"}, "dateModified": revised},
-        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), (title, book_path), (ch["label"], ch["path"])]),
+        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), ("Books", BOOKS + "/"), (title, book_url), (ch["label"], url)]),
          "@id": url + "#breadcrumb"},
     ]}
     image = ((book_url + "share.jpg", share[0], share[1], f"{title}{' by ' + person if person else ''}: Lectio Edition")
@@ -1274,7 +1297,7 @@ def chapter_page(b: dict, chs: list[dict], i: int, share: tuple[int, int] | None
         links += f'\n  <link rel="next" href="{nxt["path"]}">'
     links += f'\n  <meta property="article:modified_time" content="{revised}T00:00:00Z">'
     return page(title=seo_title, desc=seo_desc, path=ch["path"], body=body, jsonld=ld, og_type="article",
-                image=image, head_extra=links)
+                image=image, head_extra=links, host=BOOKS)
 
 
 def contents_html(b: dict, chs: list[dict]) -> str:
@@ -1298,8 +1321,8 @@ def grid_html(library: list[dict], dims: dict) -> str:
     for b in library:
         w, h = dims[b["slug"]]
         a = author_of(b)
-        cells.append(f"""            <li><a href="/lectio/{b['url']}/">
-              <img src="/lectio/{b['url']}/cover.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="Cover of the Lectio Edition of {esc(b['work']['title'])}{' by ' + esc(a) if a else ''}">
+        cells.append(f"""            <li><a href="{BOOKS}/{b['url']}/">
+              <img src="/lectio/covers/{b['url']}.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="Cover of the Lectio Edition of {esc(b['work']['title'])}{' by ' + esc(a) if a else ''}">
               <span class="lx-t">{esc(b['work']['title'])}</span>
               <span class="lx-a">{esc(a.replace('Anonymous · ', ''))}</span>
             </a></li>""")
@@ -1343,7 +1366,7 @@ def review_table(library: list[dict]) -> str:
             continue
         for k in tot:
             tot[k] += r[k]
-        rows.append(f"              <tr><td><a href=\"/lectio/{b['url']}/#made\">{esc(b['work']['title'])}</a></td>"
+        rows.append(f"              <tr><td><a href=\"{BOOKS}/{b['url']}/#made\">{esc(b['work']['title'])}</a></td>"
                     f"<td>{esc(model_name(b['lectio']['provenance'].get('aiModel')).replace('Claude ', ''))}</td>"
                     f"<td class=\"n\">{r['sections']}</td><td class=\"n\">{r['a']}</td><td class=\"n\">{r['b']}</td>"
                     f"<td class=\"n\">{r['high']}</td><td class=\"n\">{r['medium']}</td><td class=\"n\">{r['low']}</td></tr>")
@@ -1433,7 +1456,7 @@ def prose_page(spec: dict, tokens: dict, inserts: dict) -> str:
 
 def copy_cover(b: dict) -> tuple[int, int]:
     """cover.jpg, at most 900px on its long side. Remade only when the source is newer."""
-    dest = os.path.join(OUT, b["url"], "cover.jpg")
+    dest = os.path.join(BOOKS_OUT, b["url"], "cover.jpg")
     if not os.path.exists(dest) or os.path.getmtime(dest) < os.path.getmtime(b["cover"]):
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with tempfile.TemporaryDirectory() as tmp:
@@ -1443,6 +1466,8 @@ def copy_cover(b: dict) -> tuple[int, int]:
                 subprocess.run(["sips", "-Z", "900", t], capture_output=True, check=False)
             shutil.copyfile(t, dest)
         written.append(os.path.relpath(dest, SITE))
+    with open(dest, "rb") as f:                    # the overview on the main site shows the same cover
+        write(os.path.join(OUT, "covers", b["url"] + ".jpg"), f.read())
     return jpeg_size(dest)
 
 
@@ -1456,7 +1481,11 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
     full = []          # (title, url, markdown) for llms-full.txt
     records = []
     for i, b in enumerate(library):
-        folder = os.path.join(OUT, b["url"])
+        folder = os.path.join(BOOKS_OUT, b["url"])
+        old = os.path.join(OUT, b["url"])          # where the book's pages were before they moved
+        if os.path.isdir(old):
+            shutil.rmtree(old)
+            written.append(os.path.relpath(old, SITE) + "/ (removed: moved to the books host)")
         prov = b["lectio"]["provenance"]
         person = real_author(b)
         share = share_card(os.path.join(folder, "share.jpg"), b["work"]["title"],
@@ -1466,8 +1495,8 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
         html_text = book_page(b, library[i - 1] if i else None,
                               library[i + 1] if i + 1 < len(library) else None, dims[b["slug"]], library, share)
         write(os.path.join(folder, "index.html"), html_text)
-        url = f"{BASE}/lectio/{b['url']}/"
-        md = to_markdown(html_text, f"/lectio/{b['url']}/")
+        url = f"{BOOKS}/{b['url']}/"
+        md = to_markdown(html_text, f"/{b['url']}/")
         write(os.path.join(folder, "index.md"), front_block([
             ("title", b["work"]["title"]), ("author", b["work"].get("author") or ""), ("edition", "Lectio Edition"),
             ("vintage", str(prov.get("vintage"))), ("revised", prov.get("revised")),
@@ -1484,8 +1513,19 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
                 ("vintage", str(prov.get("vintage"))), ("revised", prov.get("revised")),
                 ("status", "release" if b["reg"].get("approved") else "beta"),
                 ("publisher", ORG), ("license", f"{LICENSE_NAME} ({LICENSE_URL})"),
-                ("canonical", BASE + ch["path"])]) + to_markdown(ch_html, ch["path"]))
+                ("canonical", BOOKS + ch["path"])]) + to_markdown(ch_html, ch["path"]))
+            for short, frag in other_texts(b, ch).items():
+                write(os.path.join(folder, ch["slug"], short + ".json"), json.dumps(frag, ensure_ascii=False) + "\n")
         n_chapters[0] += len(chs)
+        t_html = translation_page(b, share)
+        write(os.path.join(folder, "translation", "index.html"), t_html)
+        write(os.path.join(folder, "translation", "index.md"), front_block([
+            ("title", f"{b['work']['title']}: the translation in detail"), ("edition", "Lectio Edition"),
+            ("revised", prov.get("revised")), ("status", "release" if b["reg"].get("approved") else "beta"),
+            ("publisher", ORG), ("license", f"{LICENSE_NAME} ({LICENSE_URL})"),
+            ("canonical", url + "translation/")]) + to_markdown(t_html, f"/{b['url']}/translation/"))
+        write(os.path.join(folder, "fixes.json"), json.dumps(fixes_of(b), ensure_ascii=False, indent=1) + "\n")
+        write_downloads(b, chs, folder)
         rec = edition_record(b)
         records.append(rec)
         write(os.path.join(folder, "edition.json"), json.dumps(rec, ensure_ascii=False, indent=2) + "\n")
@@ -1500,7 +1540,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
     med = next((b for b in library if b["slug"] == "meditations"), None)
     med_pdf = pdf_for(med) if med else None
     if med_pdf:
-        pdf_link = f'<a href="{med_pdf["href"]}">{esc(med_pdf["label"])}</a>'
+        pdf_link = f'<a href="{BOOKS}{med_pdf["href"]}">{esc(med_pdf["label"])}</a>'
     elif med and med["page"].get("pdf_fallback"):
         f = med["page"]["pdf_fallback"]
         pdf_link = f'<a href="{f["href"]}">{esc(f["label"])}</a>'
@@ -1545,7 +1585,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
         {"@type": "ItemList", "@id": f"{BASE}/lectio/#editions", "name": "Lectio editions",
          "numberOfItems": len(library), "itemListOrder": "https://schema.org/ItemListOrderAscending",
          "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": b["work"]["title"],
-                              "url": f"{BASE}/lectio/{b['url']}/"} for n, b in enumerate(library)]},
+                              "url": f"{BOOKS}/{b['url']}/"} for n, b in enumerate(library)]},
         {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/")]), "@id": f"{BASE}/lectio/#breadcrumb"},
     ]}
     share = share_card(os.path.join(OUT, "share.jpg"), "Lectio", "The great books, in plain English",
@@ -1553,7 +1593,7 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
     image = (f"{BASE}/lectio/share.jpg", share[0], share[1], "Lectio: modern English editions of the great books") if share else None
     stamp = (f'\n  <meta property="og:updated_time" content="{last}T00:00:00Z">'
              f'\n  <meta property="article:modified_time" content="{last}T00:00:00Z">') if last else ""
-    data_alt = '\n  <link rel="alternate" type="application/json" href="editions.json">'
+    data_alt = f'\n  <link rel="alternate" type="application/json" href="{BOOKS}/editions.json">'
     index_html = page(title=i_title, desc=i_desc, path="/lectio/", body=hero + prose_page(spec, tokens, inserts),
                       jsonld=ld, image=image, head_extra=stamp, alternates=data_alt)
     write(os.path.join(OUT, "index.html"), index_html)
@@ -1603,16 +1643,22 @@ def build(force_cards: bool = False) -> tuple[list[dict], list[dict]]:
         ("license", f"{LICENSE_NAME} ({LICENSE_URL})"), ("canonical", m_url)]) + mission_md)
 
     # data, feed and the two files for language models
-    write(os.path.join(OUT, "editions.json"), json.dumps(
-        {"publisher": ORG, "url": f"{BASE}/lectio/", "license": LICENSE_NAME, "licenseUrl": LICENSE_URL,
+    write(os.path.join(BOOKS_OUT, "editions.json"), json.dumps(
+        {"publisher": ORG, "url": f"{BOOKS}/", "license": LICENSE_NAME, "licenseUrl": LICENSE_URL,
          "updated": last, "count": len(records),
          "editions": [{**{k: r[k] for k in ("title", "author", "originalLanguage", "vintage", "revised", "status", "url")},
                        "record": r["url"] + "edition.json"} for r in records]},
         ensure_ascii=False, indent=2) + "\n")
-    write(os.path.join(OUT, "feed.xml"), atom_feed(library, last or ""))
+    write(os.path.join(BOOKS_OUT, "feed.xml"), atom_feed(library, last or ""))
+    for gone in ("editions.json", "feed.xml"):     # both moved with the books; the main site redirects them
+        if os.path.exists(os.path.join(OUT, gone)):
+            os.remove(os.path.join(OUT, gone))
+            written.append(os.path.join("lectio", gone) + " (removed: moved to the books host)")
     write(os.path.join(SITE, "llms.txt"), llms_txt(library, i_desc, m_desc))
+    write(os.path.join(BOOKS_OUT, "llms.txt"), llms_txt(library, i_desc, m_desc))
+    books_site(library, dims, records, last, force_cards)
     parts = [f"# {ORG}: Lectio, full text\n\nThe overview, the translation mission and every edition page of "
-             f"{BASE}/lectio/, as Markdown. Licensed {LICENSE_NAME}. Cite the URL given under each heading.\n"]
+             f"{BASE}/lectio/ and {BOOKS}/, as Markdown. Licensed {LICENSE_NAME}. Cite the URL given under each heading.\n"]
     for name, url, md in [("Lectio", f"{BASE}/lectio/", index_md),
                           ("The translation mission", m_url, mission_md)] + full:
         parts.append(f"\n---\n\nSource: {url}\n\n{md}")
@@ -1629,6 +1675,587 @@ def sitemap() -> None:
     subprocess.run([sys.executable, script], check=True, capture_output=True)
     if open(os.path.join(SITE, "sitemap.xml"), "rb").read() != before:
         written.append("sitemap.xml")
+
+
+# ---------------------------------------------------------------- the books host
+
+BOOKS_CSS = """/* Generated by tools/site.py for books.sandiegotech.org. */
+.lx-switch { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.75rem; }
+.lx-switch button, .lx-sort button {
+  font: inherit; font-family: var(--font-mono, monospace); font-size: 0.72rem; letter-spacing: 0.08em;
+  text-transform: uppercase; padding: 0.45rem 0.8rem; border: 1px solid var(--hairline); border-radius: 2px;
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.lx-switch button[aria-pressed="true"], .lx-sort button[aria-pressed="true"] {
+  background: var(--ink); color: var(--paper, #FCFBF8); border-color: var(--ink);
+}
+.lx-switch-note { font-size: 0.9rem; margin: -1rem 0 1.5rem; color: var(--ink); opacity: 0.75; }
+.lx-shelf-tools { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; margin: 0 0 2rem; }
+.lx-sort { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.lx-find { font: inherit; padding: 0.45rem 0.7rem; border: 1px solid var(--hairline); border-radius: 2px;
+  background: transparent; color: var(--ink); min-width: 14rem; }
+.lx-grid .lx-y { display: block; font-size: 0.8rem; opacity: 0.7; }
+.lx-files { list-style: none; margin: 1.5rem 0 0; padding: 0; border-top: 1px solid var(--hairline); }
+.lx-files li { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; justify-content: space-between;
+  padding: 0.7rem 0; border-bottom: 1px solid var(--hairline); }
+.lx-files span { font-size: 0.9rem; opacity: 0.75; }
+.lx-fix { margin: 0; padding: 1rem 0; border-bottom: 1px solid var(--hairline); }
+.lx-fix dl { margin: 0; display: grid; grid-template-columns: 4.5rem 1fr; gap: 0.3rem 0.9rem; }
+.lx-fix dt { font-family: var(--font-mono, monospace); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; padding-top: 0.25rem; }
+.lx-fix dd { margin: 0; font-size: 0.97rem; }
+.lx-fix dd.is-new { color: var(--marine); }
+"""
+
+SWITCH_JS = """<script>
+(function () {
+  var box = document.querySelector('.lx-switch'); if (!box) return;
+  var text = document.querySelector('.lx-read'), note = document.querySelector('.lx-switch-note');
+  var own = text.innerHTML, cache = {};
+  function show(btn, html, lang, label) {
+    text.innerHTML = html; text.lang = lang || 'en';
+    note.textContent = label ? 'Showing: ' + label + '. The Lectio Edition is the text of this page.' : '';
+    box.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+  }
+  box.addEventListener('click', function (e) {
+    var btn = e.target.closest('button'); if (!btn) return;
+    var ed = btn.getAttribute('data-ed');
+    if (!ed) return show(btn, own, 'en', '');
+    if (cache[ed]) return show(btn, cache[ed].html, cache[ed].language, cache[ed].label);
+    fetch(ed + '.json').then(function (r) { return r.json(); }).then(function (d) {
+      cache[ed] = d; show(btn, d.html, d.language, d.label);
+    }).catch(function () { note.textContent = 'That edition could not be loaded.'; });
+  });
+})();
+</script>"""
+
+SHELF_JS = """<script>
+(function () {
+  var grid = document.querySelector('.lx-grid'), items = [].slice.call(grid.children);
+  var find = document.querySelector('.lx-find'), sort = document.querySelector('.lx-sort');
+  var count = document.querySelector('.lx-count');
+  sort.addEventListener('click', function (e) {
+    var btn = e.target.closest('button'); if (!btn) return;
+    var key = btn.getAttribute('data-key');
+    items.sort(function (a, b) {
+      var x = a.getAttribute('data-' + key), y = b.getAttribute('data-' + key);
+      return key === 'year' || key === 'order' ? x - y : x.localeCompare(y);
+    }).forEach(function (li) { grid.appendChild(li); });
+    sort.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+  });
+  find.addEventListener('input', function () {
+    var q = find.value.trim().toLowerCase(), n = 0;
+    items.forEach(function (li) {
+      var hit = !q || li.getAttribute('data-find').indexOf(q) !== -1;
+      li.hidden = !hit; if (hit) n++;
+    });
+    count.textContent = q ? n + ' of ' + items.length + ' shown.' : '';
+  });
+})();
+</script>"""
+
+
+def ed_short(e: dict) -> str:
+    return e["id"].rsplit(".", 1)[-1]
+
+
+def ed_label(e: dict) -> str:
+    if e.get("kind") == "original":
+        return "The original " + LANG_NAMES.get(e.get("language"), e.get("language", ""))
+    return f"{e.get('translator', 'Translation')}, {e.get('publishedYear', '')}".rstrip(", ")
+
+
+def aligned_others(b: dict) -> list[dict]:
+    """Other editions cut at the same joints as the Lectio, so a section answers a section."""
+    n = len(b["lectio"]["sections"])
+    return [e for e in b["others"] if len(e["sections"]) == n]
+
+
+def switcher_html(b: dict, ch: dict) -> str:
+    others = aligned_others(b)
+    if not others:
+        return ""
+    buttons = '<button type="button" data-ed="" aria-pressed="true">Lectio Edition</button>' + "".join(
+        f'<button type="button" data-ed="{esc(ed_short(e))}" aria-pressed="false">{esc(ed_label(e))}</button>' for e in others)
+    return (f'<div class="lx-switch" role="group" aria-label="Edition shown">{buttons}</div>\n'
+            f'          <p class="lx-switch-note" aria-live="polite"></p>')
+
+
+def other_texts(b: dict, ch: dict) -> dict:
+    """The same section in each other edition, as a fragment the page loads when asked."""
+    idx = b["lectio"]["sections"].index(ch["sec"])
+    out = {}
+    for e in aligned_others(b):
+        segs = [g for g in e["sections"][idx]["segments"] if g.get("kind") != "omit"]
+        out[ed_short(e)] = {"label": ed_label(e), "language": LANG_TAGS.get(e.get("language"), e.get("language", "en")),
+                            "edition": e["id"], "html": "\n".join(seg_html(g) for g in segs)}
+    return out
+
+
+def fixes_of(b: dict) -> list[dict]:
+    """Every fix applied to the edition, from every review run, oldest first."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "review", "*", b["slug"], "patch*.json"))):
+        run = f.split(os.sep)[-3]
+        for p in load(f):
+            if p.get("seg"):
+                out.append({"run": run, "section": int(p["section"]), "paragraph": (int(p["seg"].split("-")[-1]) if p["seg"].split("-")[-1].isdigit() else p["seg"]),
+                            "severity": p.get("severity"), "before": p["old"], "after": p["new"], "why": p.get("why", "")})
+    return out
+
+
+def editor_items(b: dict) -> list[dict]:
+    """Choices a proof read found and left for the editor (review/<run>/<slug>/for-the-editor.md)."""
+    import ast
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "review", "*", b["slug"], "for-the-editor.md"))):
+        text = open(f, encoding="utf-8").read()
+        for m in re.finditer(r"- \*\*(.+?)\*\*.*\n  Now: (.+)\n  Proposed: (.+)\n  Why: (.+)", text):
+            out.append(dict(where=m.group(1), now=ast.literal_eval(m.group(2)), proposed=ast.literal_eval(m.group(3)),
+                            why=m.group(4).strip()))
+    return out
+
+
+_files: dict[str, dict] = {}
+
+
+def _zip(entries: list[tuple[str, bytes]], stored: tuple[str, ...] = ()) -> bytes:
+    """A zip whose bytes depend only on its contents, so a rebuild changes nothing."""
+    import io
+    import zipfile
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        for name, data in entries:
+            info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_STORED if name in stored else zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            z.writestr(info, data)
+    return buf.getvalue()
+
+
+def _epub(b: dict, chs: list[dict], colophon: list[str]) -> bytes:
+    x = lambda s: html.escape(str(s), quote=True)                       # noqa: E731
+    w, prov = b["work"], b["lectio"]["provenance"]
+    title, author = w["title"], real_author(b)
+    uid = f"{BOOKS}/{b['url']}/"
+    css = ("body{font-family:serif;line-height:1.5;margin:5%}h1,h2{font-weight:normal;text-align:center}"
+           "h2 span{display:block;font-style:italic;font-size:.8em}p{margin:0 0 .8em}"
+           ".v{margin-left:1.5em;text-indent:-1.5em}.c{text-align:center}")
+
+    def doc(name: str, inner: str) -> bytes:
+        return (f'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" '
+                f'xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en"><head><meta charset="utf-8"/>'
+                f'<title>{x(name)}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>'
+                f'<body>{inner}</body></html>').encode("utf-8")
+
+    def para(g: dict) -> str:
+        lines = [re.sub(r"_([^_]+)_", r"<em>\1</em>", x(l)) for l in g["text"].split("\n")]
+        cls = ' class="v"' if g.get("kind") == "verse_block" else ""
+        return f"<p{cls}>" + "<br/>".join(lines) + "</p>"
+
+    files = [("title.xhtml", doc(title, f'<h1>{x(title)}</h1>' + (f'<p class="c">{x(author)}</p>' if author else "")
+                                  + "".join(f'<p class="c">{x(l)}</p>' for l in colophon)))]
+    for n, c in enumerate(chs):
+        head = f"<h2>{x(c['label'])}" + (f"<span>{x(c['title'])}</span>" if c["title"] else "") + "</h2>"
+        files.append((f"s{n + 1:03d}.xhtml", doc(f"{title}, {c['label']}", head + "".join(para(g) for g in c["segs"]))))
+    nav = ('<nav epub:type="toc"><h1>Contents</h1><ol>' + "".join(
+        f'<li><a href="s{n + 1:03d}.xhtml">{x(c["label"])}{": " + x(c["title"]) if c["title"] else ""}</a></li>'
+        for n, c in enumerate(chs)) + "</ol></nav>")
+    manifest = ['<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>',
+                '<item id="css" href="style.css" media-type="text/css"/>',
+                '<item id="cover" href="cover.jpg" media-type="image/jpeg" properties="cover-image"/>']
+    manifest += [f'<item id="f{i}" href="{n}" media-type="application/xhtml+xml"/>' for i, (n, _) in enumerate(files)]
+    spine = "".join(f'<itemref idref="f{i}"/>' for i in range(len(files)))
+    opf = (f'<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" '
+           f'unique-identifier="uid"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/">'
+           f'<dc:identifier id="uid">{x(uid)}</dc:identifier><dc:title>{x(title)}: Lectio Edition</dc:title>'
+           + (f'<dc:creator>{x(author)}</dc:creator>' if author else "")
+           + f'<dc:language>en</dc:language><dc:publisher>{x(ORG)}</dc:publisher>'
+           f'<dc:rights>{x(LICENSE_NAME)} {x(LICENSE_URL)}</dc:rights><dc:date>{x(prov.get("revised"))}</dc:date>'
+           f'<meta property="dcterms:modified">{x(prov.get("revised"))}T00:00:00Z</meta></metadata>'
+           f'<manifest>{"".join(manifest)}</manifest><spine>{spine}</spine></package>')
+    container = ('<?xml version="1.0"?>\n<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">'
+                 '<rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>'
+                 '</rootfiles></container>')
+    with open(b["cover"], "rb") as f:
+        cover = f.read()
+    entries = [("mimetype", b"application/epub+zip"), ("META-INF/container.xml", container.encode()),
+               ("OEBPS/content.opf", opf.encode("utf-8")), ("OEBPS/nav.xhtml", doc("Contents", nav)),
+               ("OEBPS/style.css", css.encode()), ("OEBPS/cover.jpg", cover)]
+    entries += [("OEBPS/" + n, d) for n, d in files]
+    return _zip(entries, stored=("mimetype", "OEBPS/cover.jpg"))
+
+
+def files_of(b: dict) -> dict:
+    """What a reader can take away: the whole text three ways, and the pack the app will read."""
+    if b["slug"] in _files:
+        return _files[b["slug"]]
+    import hashlib
+    w, prov = b["work"], b["lectio"]["provenance"]
+    chs = chapters_of(b)
+    title, author = w["title"], author_of(b)
+    status = "Release" if b["reg"].get("approved") else "Beta"
+    colophon = [f"Lectio Edition, {prov.get('vintage')} vintage. {status}, revised {long_date(prov['revised'])}.",
+                ORG, f"Licensed {LICENSE_NAME}: {LICENSE_URL}", f"{BOOKS}/{b['url']}/"]
+    txt = [title.upper()] + ([author] if author else []) + [""] + colophon + [""]
+    md = [f"# {title}", ""] + ([f"*{author}*", ""] if author else []) + [l + "  " for l in colophon] + [""]
+    for c in chs:
+        head = c["label"] + (f": {c['title']}" if c["title"] else "")
+        txt += ["", "", head.upper(), ""]
+        md += ["", f"## {head}", ""]
+        for g in c["segs"]:
+            t = seg_text(g["text"])
+            txt += [t, ""]
+            md += [t.replace("\n", "  \n"), ""]
+    work_dir = os.path.join(WORKS, b["reg"]["workId"])
+    entries, on_disk = [], 0
+    for root, _dirs, names in sorted(os.walk(work_dir)):
+        for n in sorted(names):
+            if n.startswith("."):
+                continue
+            full = os.path.join(root, n)
+            with open(full, "rb") as f:
+                data = f.read()
+            on_disk += len(data)
+            entries.append((os.path.join(b["reg"]["workId"], os.path.relpath(full, work_dir)), data))
+    pack = _zip(entries, stored=tuple(n for n, _ in entries if n.endswith((".jpg", ".pdf"))))
+    sha = hashlib.sha256(pack).hexdigest()
+    out = dict(txt=("\n".join(txt).rstrip() + "\n").encode("utf-8"), md=("\n".join(md).rstrip() + "\n").encode("utf-8"),
+               epub=_epub(b, chs, colophon), pack=pack, pack_sha=sha, pack_name=f"{b['url']}-{sha[:12]}.zip",
+               on_disk=on_disk)
+    _files[b["slug"]] = out
+    return out
+
+
+def _size(n: int) -> str:
+    return f"{n / 1e6:.1f}&nbsp;MB" if n >= 1e6 else f"{max(1, round(n / 1e3))}&nbsp;KB"
+
+
+def write_downloads(b: dict, chs: list[dict], folder: str) -> None:
+    f = files_of(b)
+    for ext in ("txt", "md", "epub"):
+        write(os.path.join(folder, f"{b['url']}.{ext}"), f[ext])
+    write(os.path.join(BOOKS_OUT, "packs", f["pack_name"]), f["pack"])
+    sheet = os.path.join(ROOT, "review", RUN, b["slug"], "STYLE.md")
+    if os.path.exists(sheet):
+        with open(sheet, "rb") as s:
+            write(os.path.join(folder, "translation", "style-sheet.md"), s.read())
+
+
+def downloads_html(b: dict, pdf: dict | None) -> str:
+    f, u = files_of(b), b["url"]
+    rows = [(f"{u}.epub", "EPUB, for a reading app or an e-reader", len(f["epub"])),
+            (f"{u}.txt", "Plain text, the whole edition in one file", len(f["txt"])),
+            (f"{u}.md", "Markdown, the whole edition in one file", len(f["md"]))]
+    if pdf:
+        rows.append((pdf["href"], f"PDF, set for print: {pdf['label']}", int(pdf["mb"] * 1e6)))
+    rows += [(f"/packs/{f['pack_name']}", "The pack the app reads: every edition of this work, its notes and cover", len(f["pack"])),
+             ("edition.json", "This edition's record as data", 0), ("fixes.json", "Every fix from the review, as data", 0)]
+    items = "\n".join(f'            <li><a href="{esc(h)}">{esc(label)}</a>' + (f" <span>{_size(n)}</span>" if n else "") + "</li>"
+                      for h, label, n in rows)
+    return article("Take it with you", "Files", f"""          <h2>The same text, as files.</h2>
+          <p class="lede">Each file is made from the bundle the app reads, so it carries this revision and nothing else. The edition is licensed <a href="{LICENSE_URL}">{LICENSE_NAME}</a>: free to read, share and adapt with credit, not to sell.</p>
+          <ul class="lx-files">
+{items}
+          </ul>""", "files")
+
+
+def translation_page(b: dict, share: tuple[int, int] | None) -> str:
+    """Everything recorded about how this edition was made, on one page."""
+    w, p, ed, reg = b["work"], b["page"], b["lectio"], b["reg"]
+    prov, title, person = ed["provenance"], w["title"], real_author(b)
+    book_path, path = f"/{b['url']}/", f"/{b['url']}/translation/"
+    url = BOOKS + path
+    kind = "translation" if is_translation(b) else "edition"
+    revised = prov.get("revised")
+    one, many = unit_of(ed["sections"][0]["label"])
+    labels = {i + 1: sec_label(s) for i, s in enumerate(ed["sections"])}
+
+    hero = f"""
+    <section class="charter lx-chapter">
+      <div class="frame">
+        {crumbs([("San Diego Institute of Technology", BASE + "/"), ("Lectio", LX), ("Books", "/"), (title, book_path), ("The " + kind, None)])}
+        <p class="eyebrow">Lectio Edition · {esc(str(prov.get('vintage', '')))}</p>
+        <h1>{esc(title)}: the {kind} in detail</h1>
+        <p class="standfirst">Why this edition reads the way it does, the rules it follows, every place it parts from the older English, what it was checked against, and what the review changed.</p>
+      </div>
+    </section>"""
+
+    why = "\n".join(f"          <p{' class=' + chr(34) + 'lede' + chr(34) if i == 0 else ''}>{rich(t)}</p>" for i, t in enumerate(p["why"]))
+    sec_why = article("Why", "The purpose", f"          <h2>{rich(p['why_title'])}</h2>\n{why}", "why")
+
+    choices = "\n".join(f"            <li>{rich(c)}</li>" for c in p["choices"])
+    sheet = os.path.exists(os.path.join(ROOT, "review", RUN, b["slug"], "STYLE.md"))
+    sheet_note = ('\n          <p>The style sheet the drafters and the reviewers worked from, written before the first '
+                  f'{one}, is here as a file: <a href="style-sheet.md">style-sheet.md</a>.</p>') if sheet else ""
+    sec_rules = article("The rules", "What it decided", f"""          <h2>{rich(p.get('choices_title', 'What this edition decided.'))}</h2>
+          <p class="lede">{rich(p['choices_lede'])}</p>
+          <ul class="lx-list">
+{choices}
+          </ul>{sheet_note}""", "rules")
+
+    divs = []
+    for d in ed.get("divergences", []):
+        divs.append(f"""            <article>
+              <h3>{esc(d.get('locus', ''))}</h3>
+              <dl>
+                <dt>Words</dt><dd>{esc(d.get('phrase', ''))}</dd>
+                <dt>Older</dt><dd>{esc(d.get('older', ''))}</dd>
+                <dt>Lectio</dt><dd class="is-lectio">{esc(d.get('lectio', ''))}</dd>
+              </dl>
+              <blockquote>{esc(d.get('note', ''))}</blockquote>
+            </article>""")
+    n_div = len(divs)
+    sec_div = article("The differences", f"{n_div} recorded", f"""          <h2>Where it parts from the older English, and why.</h2>
+          <p class="lede">{'These are the ' + count_word(n_div, 'place') + ' the edition records' if n_div else 'The edition records no differences yet'}. Each gives the words in question, how an older translation has them, how the Lectio Edition has them, and the reason. They are the edition's own notes, as the app shows them beside the text.</p>
+          <div class="lx-div">
+{chr(10).join(divs)}
+          </div>""", "differences")
+
+    sources = "".join(f"<li>{esc(s)}</li>" for s in prov.get("sourcesCited", []))
+    hand = "".join(f"<li>{edition_line(e, w)}</li>" for e in b["others"])
+    src_edition = b["editions"].get(prov.get("aiSourceEditionId"))
+    rows = [("Drafted", f"{esc(long_date(prov['retrievedDate']))}, by {esc(model_name(prov.get('aiModel')))} (<code>{esc(prov.get('aiModel', ''))}</code>), an AI model."),
+            ("Sources", f"<ul>{sources}</ul>")]
+    if src_edition:
+        rows.append(("Read against", f"{esc(ed_label(src_edition))}, the older edition it was aligned to, {one} by {one}."))
+    if hand:
+        rows.append(("Beside it", f"<ul>{hand}</ul>"))
+    rows.append(("Checked against", rich(p["checked"])))
+    rows.append(("Revised", esc(long_date(revised))))
+    facts = "\n".join(f"            <dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
+    sec_src = article("The sources", "What it was made from", f"""          <h2>What the edition was made from and checked against.</h2>
+          <dl class="lx-facts">
+{facts}
+          </dl>""", "sources")
+
+    fixes, r = fixes_of(b), b["review"]
+    by_sev = {k: [f for f in fixes if f["severity"] == k] for k in ("high", "medium", "low")}
+
+    def fix_html(f: dict) -> str:
+        return f"""            <div class="lx-fix"><dl>
+              <dt>Where</dt><dd>{esc(labels.get(f['section'], str(f['section'])))}, {'paragraph ' + str(f['paragraph']) if isinstance(f['paragraph'], int) else 'the ' + esc(str(f['paragraph']))}</dd>
+              <dt>Before</dt><dd>{esc(f['before'])}</dd>
+              <dt>After</dt><dd class="is-new">{esc(f['after'])}</dd>
+              <dt>Why</dt><dd>{esc(f['why'])}</dd>
+            </dl></div>"""
+    if fixes:
+        shown = by_sev["high"] or by_sev["medium"][:10]
+        which = ("All " + count_word(len(shown), "fix", "fixes") + " that changed the meaning are below"
+                 if by_sev["high"] else "None changed the meaning. The first of the medium fixes are below")
+        grades = (f"{plural(r['sections'], one, many)} read: {r['a']} graded A, {r['b']} graded B, none graded C. " if r else "")
+        review = f"""          <h2>What the review changed.</h2>
+          <p class="lede">{grades}{len(fixes):,} fixes applied: {len(by_sev['high'])} high (the meaning was wrong), {len(by_sev['medium'])} medium (a reader would stumble), {len(by_sev['low'])} low (polish). Each was checked by a further pass before it went in.</p>
+          <p>{which}. The whole list, with the words before and after and the reason for each, is in <a href="../fixes.json">fixes.json</a>.</p>
+          <div class="lx-div">
+{chr(10).join(fix_html(f) for f in shown)}
+          </div>"""
+    else:
+        review = f"""          <h2>What the review changed.</h2>
+          <p class="lede">{rich(p.get('review_note', 'The fixes from the review were made in the draft, before the edition was first published, so there is no list of changes to show.'))}</p>"""
+    sec_review = article("The review", "First review, by machine readers", review, "review")
+
+    opens = "\n".join(f"            <li>{rich(o)}</li>" for o in p["open"])
+    held = editor_items(b)
+    held_html = ""
+    if held:
+        held_html = ("\n          <h3 class=\"lx-sub\">Choices held for the editor</h3>\n"
+                     "          <p>A proof read of the applied fixes found these. Each is a choice, not a mistake, so none was changed.</p>\n"
+                     '          <div class="lx-div">\n' + "\n".join(f"""            <div class="lx-fix"><dl>
+              <dt>Where</dt><dd>{esc(h['where'])}</dd>
+              <dt>Now</dt><dd>{esc(h['now'])}</dd>
+              <dt>Or</dt><dd class="is-new">{esc(h['proposed'])}</dd>
+              <dt>Why</dt><dd>{esc(h['why'])}</dd>
+            </dl></div>""" for h in held) + "\n          </div>")
+    status = ("Release. Reviewed by its readers and read in full by the editor." if reg.get("approved") else
+              f'Beta text, revised {esc(long_date(revised))}. The readers\' review and the editor\'s full read are still to come. '
+              f'If a line reads wrong, <a href="{LX}#scholars">the review is open</a>.')
+    sec_open = article("Still open", "For the editor", f"""          <h2>What is not settled yet.</h2>
+          <ul class="lx-list">
+{opens}
+          </ul>{held_html}
+          <p class="lx-next" style="margin-top: 2.5rem;"><a href="{book_path}">← About this edition</a><a href="{book_path}#read">Read it →</a></p>
+          <div class="lx-status lx-foot">{status}</div>""", "open", tail=True)
+
+    body = hero + sec_why + sec_rules + sec_div + sec_src + sec_review + sec_open
+    name = f"{title}: how the Lectio {kind} was made"
+    seo_title = next(c for c in (name, f"{title}: the Lectio {kind} in detail", f"{title}: the {kind} · Lectio",
+                                 f"{title[:40]}: the {kind} · Lectio") if len(c) <= 65)
+    desc = (f"How the Lectio Edition of {title} was made: the rules it follows, {count_word(n_div, 'recorded difference')} "
+            f"from the older English, its sources and the fixes from review. Beta.")
+    if len(desc) > 160:
+        desc = (f"How the Lectio Edition of {title} was made: its rules, {n_div} recorded differences from the older "
+                f"English, its sources and the review. Beta.")
+    if len(desc) > 160:
+        desc = f"How the Lectio Edition of this work was made: its rules, {n_div} recorded differences from the older English, its sources and the review. Beta."
+    if len(desc) < 110:
+        desc = desc[:-6] + " Every choice is on the record. Beta."
+    ld = {"@context": "https://schema.org", "@graph": org_nodes() + [
+        {"@type": "Article", "@id": url + "#article", "headline": f"{title}: the {kind} in detail", "name": seo_title,
+         "description": desc, "inLanguage": "en", "dateModified": revised, "author": ORG_REF, "publisher": ORG_REF,
+         "license": LICENSE_URL, "mainEntityOfPage": {"@id": url},
+         "about": {"@type": "Book", "@id": BOOKS + book_path + "#edition", "name": f"{title}: Lectio Edition", "url": BOOKS + book_path}},
+        {"@type": "WebPage", "@id": url, "url": url, "name": seo_title, "description": desc, "inLanguage": "en",
+         "isPartOf": {"@id": SITE_ID}, "mainEntity": {"@id": url + "#article"},
+         "breadcrumb": {"@id": url + "#breadcrumb"}, "dateModified": revised},
+        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), ("Books", BOOKS + "/"), (title, BOOKS + book_path),
+                      ("The " + kind, url)]), "@id": url + "#breadcrumb"},
+    ]}
+    image = ((BOOKS + book_path + "share.jpg", share[0], share[1], f"{title}{' by ' + person if person else ''}: Lectio Edition")
+             if share else None)
+    return page(title=seo_title, desc=desc, path=path, body=body, jsonld=ld, og_type="article", image=image,
+                head_extra=f'\n  <meta property="article:modified_time" content="{revised}T00:00:00Z">', host=BOOKS)
+
+
+def sort_year(composed: str | None) -> int:
+    m = re.search(r"\d+", composed or "")
+    if not m:
+        return 0
+    return -int(m.group(0)) if "BCE" in composed else int(m.group(0))
+
+
+def books_site(library: list[dict], dims: dict, records: list[dict], last: str | None, force_cards: bool) -> None:
+    """The shelf, the catalog and the files every page of the books host needs."""
+    # the look of the main site, copied so the host stands alone
+    for src, dest in [("styles.css", "styles.css"), ("lectio/lectio.css", "lectio.css"), ("favicon.ico", "favicon.ico"),
+                      ("apple-touch-icon.png", "apple-touch-icon.png"), ("site.webmanifest", "site.webmanifest")] + [
+            (os.path.relpath(f, SITE), os.path.relpath(f, SITE))
+            for f in sorted(glob.glob(os.path.join(SITE, "assets", "fonts", "*")))
+            + [os.path.join(SITE, "assets", n) for n in ("favicon-32x32.png", "favicon-16x16.png", "icon-192.png",
+                                                         "icon-512.png", "sdit-shield-ink.png")]]:
+        full = os.path.join(SITE, src)
+        if os.path.isfile(full):
+            with open(full, "rb") as f:
+                write(os.path.join(BOOKS_OUT, dest), f.read())
+    write(os.path.join(BOOKS_OUT, "books.css"), BOOKS_CSS)
+
+    cells = []
+    for n, b in enumerate(library):
+        w, h = dims[b["slug"]]
+        a, t = author_of(b), b["work"]["title"]
+        find = " ".join([t, a, b["work"].get("composed") or "", GENRES.get(b["work"].get("type"), "")]).lower()
+        key_t = re.sub(r"^(the|a|an) ", "", t.lower())
+        key_a = (real_author(b) or "zzz " + t).lower()
+        cells.append(f"""            <li data-order="{n}" data-year="{sort_year(b['work'].get('composed'))}" data-title="{esc(key_t)}" data-author="{esc(key_a)}" data-find="{esc(find)}"><a href="/{b['url']}/">
+              <img src="/{b['url']}/cover.jpg" width="{w}" height="{h}" loading="lazy" decoding="async" alt="Cover of the Lectio Edition of {esc(t)}{' by ' + esc(a) if a else ''}">
+              <span class="lx-t">{esc(t)}</span>
+              <span class="lx-a">{esc(a.replace('Anonymous · ', ''))}</span>
+              <span class="lx-y">{esc(b['work'].get('composed') or '')}</span>
+            </a></li>""")
+    n = len(library)
+    revised = long_date(last) if last else ""
+    hero = f"""
+    <section class="charter">
+      <div class="frame">
+        {crumbs([("San Diego Institute of Technology", BASE + "/"), ("Lectio", LX), ("Books", None)])}
+        <p class="eyebrow rise">Lectio · {n} editions in beta</p>
+        <h1 class="rise d1">The books.</h1>
+        <p class="standfirst rise d2">Every Lectio edition, here to read and to take away. Each is a new plain-English edition of a great book, with the older translations beside it.</p>
+      </div>
+    </section>"""
+    shelf = article("The shelf", f"{n} books", f"""          <h2>Pick one and read.</h2>
+          <div class="lx-shelf-tools">
+            <div class="lx-sort" role="group" aria-label="Sort the shelf">
+              <button type="button" data-key="year" aria-pressed="false">Oldest first</button>
+              <button type="button" data-key="title" aria-pressed="false">Title</button>
+              <button type="button" data-key="author" aria-pressed="false">Author</button>
+              <button type="button" data-key="order" aria-pressed="true">Release order</button>
+            </div>
+            <input class="lx-find" type="search" placeholder="Find a title or an author" aria-label="Find a title or an author">
+            <span class="lx-count" aria-live="polite"></span>
+          </div>
+          <ul class="lx-grid">
+{chr(10).join(cells)}
+          </ul>
+          {SHELF_JS}""", "shelf")
+    about = article("On each book", "What you will find", f"""          <h2>Read it, compare it, see how it was made.</h2>
+          <ul class="lx-list">
+            <li><strong>The whole text</strong>, one page for each book or chapter, with the older translation or the original a click away where the bundle has one.</li>
+            <li><strong>The translation in detail</strong>: why the edition reads as it does, the rules it follows, every recorded difference from the older English, its sources, and what the review changed.</li>
+            <li><strong>Files</strong>: EPUB, plain text and Markdown of the whole edition, and a PDF where one has been set.</li>
+          </ul>
+          <p><a href="{LX}">About Lectio</a> and <a href="{LX}mission/">how an edition is made</a> are on the Institute's site.</p>""", "about")
+    data = article("For programs", "The repository", f"""          <h2>The same shelf, as data.</h2>
+          <p class="lede">This host is where the editions are kept. The app is being changed to read its books from here, so a new book will not need an app update.</p>
+          <ul class="lx-files">
+            <li><a href="/catalog.json">catalog.json</a> <span>every book, its pack, size and fingerprint</span></li>
+            <li><a href="/editions.json">editions.json</a> <span>each edition's public record</span></li>
+            <li><a href="/feed.xml">feed.xml</a> <span>new and revised editions, as Atom</span></li>
+            <li><a href="/llms.txt">llms.txt</a> <span>a guide for language models</span></li>
+          </ul>
+          <p>Every page has a Markdown twin at the same address with <code>index.md</code> added. The editions are licensed <a href="{LICENSE_URL}">{LICENSE_NAME}</a>.</p>
+          <div class="lx-status lx-foot">All {n} editions are beta, last revised {esc(revised)}. If a line reads wrong, <a href="{LX}#scholars">the review is open</a>.</div>""",
+                   "data", tail=True)
+    title = "Lectio Books: the great books in plain English, free to read"
+    desc = (f"Read {n} great books in new plain-English Lectio editions, free: the whole text online, the older "
+            f"translations beside it, and files to take away. Beta.")
+    url = BOOKS + "/"
+    ld = {"@context": "https://schema.org", "@graph": org_nodes() + [
+        {"@type": "CollectionPage", "@id": url, "url": url, "name": title, "description": desc, "publisher": ORG_REF,
+         "inLanguage": "en", "isPartOf": {"@id": SITE_ID}, "license": LICENSE_URL, "dateModified": last,
+         "breadcrumb": {"@id": url + "#breadcrumb"}, "mainEntity": {"@id": url + "#editions"}},
+        {"@type": "ItemList", "@id": url + "#editions", "name": "Lectio editions", "numberOfItems": n,
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": b["work"]["title"],
+                              "url": f"{BOOKS}/{b['url']}/"} for i, b in enumerate(library)]},
+        {**crumbs_ld([("Home", "/"), ("Lectio", "/lectio/"), ("Books", url)]), "@id": url + "#breadcrumb"},
+    ]}
+    share = share_card(os.path.join(BOOKS_OUT, "share.jpg"), "Lectio Books", "The great books, free to read",
+                       f"{n} editions in beta", None, force_cards)
+    image = (url + "share.jpg", share[0], share[1], "Lectio Books: the great books in plain English") if share else None
+    shelf_html = page(title=title, desc=desc, path="/", body=hero + shelf + about + data, jsonld=ld, image=image,
+                      alternates='\n  <link rel="alternate" type="application/json" href="/catalog.json">', host=BOOKS)
+    write(os.path.join(BOOKS_OUT, "index.html"), shelf_html)
+    write(os.path.join(BOOKS_OUT, "index.md"), front_block([
+        ("title", "Lectio Books"), ("publisher", ORG), ("revised", last or ""), ("status", "beta"),
+        ("license", f"{LICENSE_NAME} ({LICENSE_URL})"), ("canonical", url)]) + to_markdown(shelf_html, "/"))
+
+    missing = page(title="Not found · Lectio Books", desc="This address has no page. The shelf lists every Lectio edition.",
+                   path="/404.html", jsonld={"@context": "https://schema.org", "@graph": org_nodes()}, host=BOOKS, body=f"""
+    <section class="charter">
+      <div class="frame">
+        <p class="eyebrow">Lectio Books</p>
+        <h1>Nothing at this address.</h1>
+        <p class="standfirst"><a href="/">The shelf</a> lists every edition.</p>
+      </div>
+    </section>""").replace('content="index,follow,max-snippet:-1,max-image-preview:large"', 'content="noindex"')
+    write(os.path.join(BOOKS_OUT, "404.html"), missing)
+
+    # the catalog the app will read, and one pack per work
+    books, live = [], set()
+    for b in library:
+        f, w, prov = files_of(b), b["work"], b["lectio"]["provenance"]
+        live.add(f["pack_name"])
+        base = f"{BOOKS}/{b['url']}/"
+        books.append({
+            "workId": b["reg"]["workId"], "slug": b["url"], "title": w["title"], "author": w.get("author") or None,
+            "composed": w.get("composed"), "tradition": w.get("tradition"), "genre": GENRES.get(w.get("type"), w.get("type")),
+            "release": b["reg"].get("release"), "status": "release" if b["reg"].get("approved") else "beta",
+            "revised": prov.get("revised"), "page": base, "cover": base + "cover.jpg",
+            "editions": [{"id": e["id"], "kind": e.get("kind"), "language": e.get("language"),
+                          "translator": e.get("translator"), "year": e.get("publishedYear")}
+                         for e in [b["lectio"]] + b["others"]],
+            "pack": {"url": f"{BOOKS}/packs/{f['pack_name']}", "bytes": len(f["pack"]), "sha256": f["pack_sha"],
+                     "installedBytes": f["on_disk"]},
+        })
+    write(os.path.join(BOOKS_OUT, "catalog.json"), json.dumps(
+        {"formatVersion": 1, "publisher": ORG, "license": LICENSE_NAME, "licenseUrl": LICENSE_URL, "updated": last,
+         "count": len(books), "books": books}, ensure_ascii=False, indent=1) + "\n")
+    for old in glob.glob(os.path.join(BOOKS_OUT, "packs", "*.zip")):     # the bucket keeps old packs; this folder need not
+        if os.path.basename(old) not in live:
+            os.remove(old)
+
+    # robots.txt: the main site's rules, with this host's sitemap
+    robots = os.path.join(SITE, "robots.txt")
+    if os.path.exists(robots):
+        text = re.sub(r"(?m)^Sitemap:.*$", f"Sitemap: {BOOKS}/sitemap.xml", open(robots, encoding="utf-8").read())
+        write(os.path.join(BOOKS_OUT, "robots.txt"), text)
+    urls = [(url, last)]
+    for b in library:
+        rev = b["lectio"]["provenance"].get("revised")
+        urls += [(f"{BOOKS}/{b['url']}/", rev), (f"{BOOKS}/{b['url']}/translation/", rev)]
+        urls += [(BOOKS + c["path"], rev) for c in chapters_of(b)]
+    write(os.path.join(BOOKS_OUT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n'
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+              f"  <url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n")
 
 
 # ---------------------------------------------------------------- check
@@ -1697,10 +2324,23 @@ def check(library: list[dict]) -> None:
         problems.append(f"{page}: {msg}")
 
     by_url = {b["url"]: b for b in library}
-    pages = sorted(glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True))
+    hosts = ((BOOKS, BOOKS_OUT), (BASE, SITE))
+
+    def local(url: str, here: str, root: str) -> str:
+        """The file an address names: on either host, or beside the page."""
+        for base, folder in hosts:
+            if url.startswith(base):
+                return os.path.join(folder, url[len(base):].lstrip("/"))
+        return os.path.join(root, url.lstrip("/")) if url.startswith("/") else os.path.join(here, url)
+
+    pages = sorted(glob.glob(os.path.join(OUT, "**", "*.html"), recursive=True)
+                   + [f for f in glob.glob(os.path.join(BOOKS_OUT, "**", "*.html"), recursive=True)
+                      if os.path.basename(f) != "404.html"])
     titles, descs = {}, {}
     for f in pages:
-        rel = os.path.relpath(f, SITE)
+        on_books = f.startswith(BOOKS_OUT + os.sep)
+        root, base = (BOOKS_OUT, BOOKS) if on_books else (SITE, BASE)
+        rel = os.path.relpath(f, root)
         raw = open(f, encoding="utf-8").read()
         p = P()
         p.feed(raw)
@@ -1720,16 +2360,16 @@ def check(library: list[dict]) -> None:
             if not all(k in tag for k in (' width="', ' height="', ' alt="')):
                 bad(rel, f"img without width, height or alt: {tag[:60]}")
         m = re.search(r'<meta property="og:image" content="([^"]+)"', raw)
-        og = os.path.join(SITE, m.group(1)[len(BASE):].lstrip("/")) if m and m.group(1).startswith(BASE) else ""
+        og = local(m.group(1), os.path.dirname(f), root) if m and m.group(1).startswith("http") else ""
         if not og or not os.path.isfile(og):
             bad(rel, "og:image file is missing")
         elif jpeg_size(og) != (1200, 630):
             bad(rel, f"og:image is {jpeg_size(og)}, want 1200x630")
-        for twin in ("index.md",) + (("edition.json",) if os.path.basename(os.path.dirname(f)) in by_url else ()):
+        for twin in ("index.md",) + (("edition.json", "fixes.json") if on_books and os.path.basename(os.path.dirname(f)) in by_url else ()):
             t = os.path.join(os.path.dirname(f), twin)
             if not os.path.isfile(t) or not os.path.getsize(t):
                 bad(rel, f"no {twin} beside the page")
-        want = BASE + "/" + os.path.dirname(rel) + "/"
+        want = base + "/" + (os.path.dirname(rel) + "/" if os.path.dirname(rel) else "")
         if p.canon != want:
             bad(rel, f"canonical {p.canon!r}, expected {want!r}")
         titles.setdefault(p.title, []).append(rel)
@@ -1756,13 +2396,12 @@ def check(library: list[dict]) -> None:
                 bad(rel, f"JSON-LD does not parse: {e}")
         # links and assets resolve to files
         for ref in p.hrefs + p.srcs:
-            if ref.startswith(("http://", "https://", "mailto:", "#")):
-                if ref.startswith(BASE):
-                    ref = ref[len(BASE):] or "/"
-                else:
-                    continue
+            if ref.startswith(("http://", "https://", "mailto:", "#")) and not ref.startswith((BASE, BOOKS)):
+                continue
             target = ref.split("#")[0].split("?")[0]
-            full = os.path.join(SITE, target.lstrip("/")) if target.startswith("/") else os.path.join(os.path.dirname(f), target)
+            if target in (BASE, BOOKS):
+                target += "/"
+            full = local(target, os.path.dirname(f), root)
             if target.endswith("/") or os.path.isdir(full):
                 full = os.path.join(full, "index.html")
             if not os.path.isfile(full):
@@ -1771,7 +2410,7 @@ def check(library: list[dict]) -> None:
         status = re.findall(r'class="[^"]*lx-status[^"]*"[^>]*>(.*?)</(?:div|dd)>', raw, re.S)
         if not any("beta" in x.lower() for x in status):
             bad(rel, 'no status line with the word "beta"')
-        if rel == os.path.join("lectio", "index.html"):
+        if not on_books and rel == os.path.join("lectio", "index.html"):
             m = re.search(r'<section[^>]*id="scholars".*?</section>', raw, re.S)
             if not m or "mailto:" not in m.group(0) or "Join the review" not in m.group(0):
                 bad(rel, "no Scholars section with its Join the review link")
@@ -1789,6 +2428,8 @@ def check(library: list[dict]) -> None:
                 bad(rel, f"dash-heavy line: {line.strip()[:70]}")
         # the opening passage is the bundle text, exactly
         slug = os.path.basename(os.path.dirname(f))
+        if not on_books:
+            continue
         if slug in by_url:
             ed = by_url[slug]["lectio"]
             segs = [g["text"] for s in ed["sections"] for g in s["segments"] if g.get("kind") != "omit"]
@@ -1811,7 +2452,7 @@ def check(library: list[dict]) -> None:
                         if piece and piece not in text:
                             bad(rel, f"divergence wording not found in the edition: {piece[:60]!r}")
         book = by_url.get(os.path.basename(os.path.dirname(os.path.dirname(f))))
-        if book and slug not in by_url:
+        if book and slug not in by_url and slug != "translation":
             ch = next((c for c in chapters_of(book) if c["slug"] == slug), None)
             shown = [x["text"] for x in p.passage]
             if not ch:
@@ -1820,7 +2461,7 @@ def check(library: list[dict]) -> None:
                 bad(rel, "the text is not the bundle text")
     for b in library:
         for c in chapters_of(b):
-            if not os.path.isfile(os.path.join(SITE, c["path"].strip("/"), "index.html")):
+            if not os.path.isfile(os.path.join(BOOKS_OUT, c["path"].strip("/"), "index.html")):
                 problems.append(f"{c['path']}: no page for this section")
     for what, seen in (("title", titles), ("description", descs)):
         for k, v in seen.items():
@@ -1829,23 +2470,24 @@ def check(library: list[dict]) -> None:
 
     # the machine-readable files: present, non-empty, and pointing at real pages
     def resolves(url: str) -> bool:
-        target = url[len(BASE):].split("#")[0].lstrip("/")
-        full = os.path.join(SITE, target)
-        if target == "" or target.endswith("/") or os.path.isdir(full):
+        target = url.split("#")[0]
+        full = local(target if target not in (BASE, BOOKS) else target + "/", "", "")
+        if target.endswith("/") or os.path.isdir(full):
             full = os.path.join(full, "index.html")
         return os.path.isfile(full)
 
-    for rel in ("llms.txt", "llms-full.txt", os.path.join("lectio", "feed.xml"), os.path.join("lectio", "editions.json")):
-        full = os.path.join(SITE, rel)
+    for folder, rel in ((SITE, "llms.txt"), (SITE, "llms-full.txt"), (BOOKS_OUT, "llms.txt"), (BOOKS_OUT, "feed.xml"),
+                        (BOOKS_OUT, "editions.json"), (BOOKS_OUT, "catalog.json"), (BOOKS_OUT, "sitemap.xml")):
+        full = os.path.join(folder, rel)
         if not os.path.isfile(full) or not os.path.getsize(full):
             problems.append(f"{rel}: missing or empty")
             continue
         text = open(full, encoding="utf-8").read()
-        if rel.endswith(("llms.txt", "feed.xml")):
-            for url in sorted(set(re.findall(re.escape(BASE) + r"[^\s\")<>]*", text))):
+        if rel.endswith(("llms.txt", "feed.xml", "sitemap.xml")):
+            for url in sorted(set(re.findall(r"https://(?:books\.)?sandiegotech\.org[^\s\")<>]*", text))):
                 if not resolves(url):
                     problems.append(f"{rel}: {url} does not resolve to a file")
-        if rel.endswith(".xml"):
+        if rel.endswith("feed.xml"):
             import xml.etree.ElementTree as ET
             try:
                 root = ET.fromstring(text)
@@ -1860,18 +2502,60 @@ def check(library: list[dict]) -> None:
                     problems.append(f"{rel}: count does not match the library")
             except (ValueError, KeyError) as e:
                 problems.append(f"{rel}: {e}")
+    import hashlib
+    import zipfile
     for b in library:
         try:
-            load(os.path.join(OUT, b["url"], "edition.json"))
+            load(os.path.join(BOOKS_OUT, b["url"], "edition.json"))
         except (OSError, ValueError) as e:
-            problems.append(f"lectio/{b['url']}/edition.json: {e}")
+            problems.append(f"{b['url']}/edition.json: {e}")
+        if os.path.isdir(os.path.join(OUT, b["url"])):
+            problems.append(f"lectio/{b['url']}/ is still in the main site; the book lives on the books host")
+        epub = os.path.join(BOOKS_OUT, b["url"], b["url"] + ".epub")
+        try:
+            with zipfile.ZipFile(epub) as z:
+                first = z.infolist()[0]
+                if first.filename != "mimetype" or first.compress_type != zipfile.ZIP_STORED or z.testzip():
+                    problems.append(f"{b['url']}.epub: not a well-formed EPUB container")
+                n_docs = sum(1 for n in z.namelist() if re.search(r"/s\d+\.xhtml$", n))
+                if n_docs != len(chapters_of(b)):
+                    problems.append(f"{b['url']}.epub: {n_docs} sections for {len(chapters_of(b))} in the edition")
+                import xml.etree.ElementTree as ET2
+                for n in z.namelist():
+                    if n.endswith((".xhtml", ".opf", ".xml")):
+                        ET2.fromstring(z.read(n).decode("utf-8").replace("<!DOCTYPE html>", ""))
+        except (OSError, zipfile.BadZipFile, ET2.ParseError if "ET2" in dir() else ValueError) as e:
+            problems.append(f"{b['url']}.epub: {e}")
+        text = open(os.path.join(BOOKS_OUT, b["url"], b["url"] + ".txt"), encoding="utf-8").read()
+        for c in chapters_of(b):
+            if seg_text(c["segs"][-1]["text"]) not in text:
+                problems.append(f"{b['url']}.txt: the end of {c['label']} is missing")
+    try:
+        cat = load(os.path.join(BOOKS_OUT, "catalog.json"))
+        if [x["workId"] for x in cat["books"]] != [b["reg"]["workId"] for b in library]:
+            problems.append("catalog.json: its books are not the library, in order")
+        for x in cat["books"]:
+            pack = local(x["pack"]["url"], "", "")
+            if not os.path.isfile(pack):
+                problems.append(f"catalog.json: no pack file for {x['slug']}")
+                continue
+            data = open(pack, "rb").read()
+            if hashlib.sha256(data).hexdigest() != x["pack"]["sha256"] or len(data) != x["pack"]["bytes"]:
+                problems.append(f"catalog.json: the pack for {x['slug']} does not match its fingerprint")
+            with zipfile.ZipFile(pack) as z:
+                names = set(z.namelist())
+                if x["workId"] + "/work.json" not in names or not any("/editions/" in n for n in names):
+                    problems.append(f"catalog.json: the pack for {x['slug']} has no work.json or no editions")
+    except (OSError, ValueError, KeyError) as e:
+        problems.append(f"catalog.json: {e}")
 
     # robots.txt keeps the training reservation and every crawler it named
-    robots = open(os.path.join(SITE, "robots.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(SITE, "robots.txt")) else ""
-    if "ai-train=no" not in robots:
+    for folder in (SITE, BOOKS_OUT):
+      robots = open(os.path.join(folder, "robots.txt"), encoding="utf-8").read() if os.path.exists(os.path.join(folder, "robots.txt")) else ""
+      if "ai-train=no" not in robots:
         problems.append("robots.txt: ai-train=no is gone")
-    for bot in ("Amazonbot", "Applebot-Extended", "Bytespider", "CCBot", "ClaudeBot", "Google-Extended", "GPTBot", "meta-externalagent"):
-        if not re.search(r"User-agent: " + re.escape(bot) + r"\s*\nDisallow: /\s*(\n|$)", robots):
+      for bot in ("Amazonbot", "Applebot-Extended", "Bytespider", "CCBot", "ClaudeBot", "Google-Extended", "GPTBot", "meta-externalagent"):
+          if not re.search(r"User-agent: " + re.escape(bot) + r"\s*\nDisallow: /\s*(\n|$)", robots):
             problems.append(f"robots.txt: {bot} is no longer disallowed")
 
 

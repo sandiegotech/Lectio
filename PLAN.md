@@ -381,12 +381,31 @@ Text will never strain a phone. Audio will (100–400 MB a work), and it is hand
   site. Packs do not go in the website repo.
 - **Their own host** (decided 2026-12-25): the packs and the catalog live on a host of
   their own, `books.sandiegotech.org` unless a better name is chosen, with its own bucket,
-  apart from the website's deploy. Not set up yet.
+  apart from the website's deploy. Set up 2026-12-26: stack `sdit-books-web`
+  (`infra/template.yaml`), published by `infra/deploy.sh`.
 - **In the app.** The Library shows every released book from the catalog. Tapping one
   downloads it, a second or two, and it stays on the device. A few starter books stay built
   in, so a first launch with no signal still has something to read.
 - **Audio, later.** Apple-hosted asset packs (Background Assets, iOS 26+), with Cloudflare R2
   as the fallback. Never bundled, never in git.
+
+### The books host (live 2026-12-26)
+
+`books.sandiegotech.org` is the public home of the editions. `python3 tools/site.py --check`
+writes it to `site/` (generated, not committed) and `./infra/deploy.sh --site` publishes it.
+
+- **The shelf** at `/`, sortable, with a search box.
+- **A page per book** at `/<slug>/`, and the whole text at `/<slug>/<section>/`, with the
+  older translation or the original one click away where the bundle has it.
+- **The translation in detail** at `/<slug>/translation/`: why, the rules, every recorded
+  difference, the sources, the fixes from review, and what is still open.
+- **Files** per book: EPUB, plain text, Markdown, `edition.json`, `fixes.json`.
+- **`/catalog.json` and `/packs/`**: the first version of the catalog and the per-book
+  packs (format version 1). Each pack is the work's folder from `content/`, zipped, named by
+  its fingerprint and kept for good. The app does not read them yet; that is 1.1.
+- The book pages used to live at `sandiegotech.org/lectio/<slug>/`. Those addresses now
+  redirect (the rule is in the website's `infra/template.yaml`). `sandiegotech.org/lectio/`
+  keeps the page about the project and the mission page.
 
 ### What keeps it fast and stable
 
@@ -421,7 +440,8 @@ tested.
 ### Building 1.1, in order
 
 1. The pack and catalog format, written down in `CONTENT_PIPELINE.md`, with the format version.
-2. `tools/packs.py`: packs and catalog from `content/`, with fingerprints; a `--check`.
+2. Packs and catalog from `content/`, with fingerprints and a check. Done 2026-12-26 inside
+   `tools/site.py`; split it out as `tools/packs.py` if the app needs more than the site does.
 3. `Library.swift`: read works from the built-in bundle and from the downloaded store, one
    code path for both; catalog fetch with the cached copy as fallback.
 4. Download, verify, install; the Library's states (on the server, downloading, on device).

@@ -1,0 +1,208 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Description: >
+  Hosting for books.sandiegotech.org, the public home of the Lectio editions:
+  the pages to read them on, the files to download, and the catalog the app
+  reads. A private S3 bucket behind CloudFront. Static files only; no server.
+
+  Deploy with `./deploy.sh` (see PLAN.md part 9).
+
+Parameters:
+  DomainName:
+    Type: String
+    Default: books.sandiegotech.org
+    Description: Public hostname served by this distribution.
+
+  CertificateArn:
+    Type: String
+    Description: >
+      ACM certificate ARN covering DomainName. MUST be issued in us-east-1:
+      CloudFront reads certificates from that region only. The sandiegotech.org
+      certificate also covers *.sandiegotech.org, so no new one is needed.
+
+Resources:
+
+  # Private. CloudFront reaches it through Origin Access Control; nothing is
+  # reachable over the bucket's own address.
+  SiteBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      # Not named after the domain: dots in a bucket name break the TLS
+      # handshake from CloudFront.
+      BucketName: !Sub '${AWS::StackName}-site'
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+
+  SiteBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref SiteBucket
+      PolicyDocument:
+        Version: '2012-10-17'
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: cloudfront.amazonaws.com
+            Action: 's3:GetObject'
+            Resource: !Sub '${SiteBucket.Arn}/*'
+            Condition:
+              StringEquals:
+                'AWS:SourceArn': !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${Distribution}'
+
+  OriginAccessControl:
+    Type: AWS::CloudFront::OriginAccessControl
+    Properties:
+      OriginAccessControlConfig:
+        Name: !Sub 'sdit-oac-${DomainName}'
+        OriginAccessControlOriginType: s3
+        SigningBehavior: always
+        SigningProtocol: sigv4
+
+  # S3 does not resolve a folder to its index.html. Every page here is a
+  # folder with an index.html, so: a path ending in "/" reads its index, and a
+  # path with no file extension is sent to the same path with the slash.
+  IndexRewriteFunction:
+    Type: AWS::CloudFront::Function
+    Properties:
+      Name: !Sub 'sdit-index-rewrite-${AWS::StackName}'
+      AutoPublish: true
+      FunctionConfig:
+        Comment: Resolve folder addresses to index.html.
+        Runtime: cloudfront-js-2.0
+      FunctionCode: |
+        function handler(event) {
+          var request = event.request;
+          var uri = request.uri;
+          if (uri.endsWith('/')) {
+            request.uri = uri + 'index.html';
+            return request;
+          }
+          var last = uri.substring(uri.lastIndexOf('/') + 1);
+          if (last.indexOf('.') === -1) {
+            var qs = '';
+            for (var k in request.querystring) {
+              qs += (qs ? '&' : '?') + k + '=' + request.querystring[k].value;
+            }
+            return {
+              statusCode: 301,
+              statusDescription: 'Moved Permanently',
+              headers: { location: { value: uri + '/' + qs } }
+            };
+          }
+          return request;
+        }
+
+  # The catalog and the packs are read by the app and by anyone's script, so
+  # they may be fetched from any origin. Pages load nothing from elsewhere.
+  SecurityHeaders:
+    Type: AWS::CloudFront::ResponseHeadersPolicy
+    Properties:
+      ResponseHeadersPolicyConfig:
+        Name: !Sub '${AWS::StackName}-security-headers'
+        CorsConfig:
+          AccessControlAllowCredentials: false
+          AccessControlAllowHeaders:
+            Items: ['*']
+          AccessControlAllowMethods:
+            Items: [GET, HEAD]
+          AccessControlAllowOrigins:
+            Items: ['*']
+          OriginOverride: true
+        SecurityHeadersConfig:
+          StrictTransportSecurity:
+            AccessControlMaxAgeSec: 63072000
+            IncludeSubdomains: true
+            Preload: true
+            Override: true
+          ContentTypeOptions:
+            Override: true
+          FrameOptions:
+            FrameOption: SAMEORIGIN
+            Override: true
+          ReferrerPolicy:
+            ReferrerPolicy: strict-origin-when-cross-origin
+            Override: true
+          ContentSecurityPolicy:
+            Override: true
+            ContentSecurityPolicy: >-
+              default-src 'self';
+              img-src 'self' data:;
+              style-src 'self' 'unsafe-inline';
+              font-src 'self';
+              script-src 'self' 'unsafe-inline';
+              connect-src 'self';
+              form-action 'self' https://buttondown.com;
+              base-uri 'self';
+              object-src 'none'
+        CustomHeadersConfig:
+          Items:
+            # Pages and the catalog are invalidated on every deploy; the short
+            # browser max-age stops a reader seeing last week's shelf. A pack
+            # has its version in its name and sets its own long max-age.
+            - Header: Cache-Control
+              Value: 'public, max-age=300, must-revalidate'
+              Override: false
+
+  Distribution:
+    Type: AWS::CloudFront::Distribution
+    Properties:
+      DistributionConfig:
+        Enabled: true
+        Comment: !Sub 'SDIT — ${DomainName}'
+        Aliases:
+          - !Ref DomainName
+        DefaultRootObject: index.html
+        HttpVersion: http2and3
+        PriceClass: PriceClass_100
+        ViewerCertificate:
+          AcmCertificateArn: !Ref CertificateArn
+          SslSupportMethod: sni-only
+          MinimumProtocolVersion: TLSv1.2_2021
+        Origins:
+          - Id: s3
+            DomainName: !GetAtt SiteBucket.RegionalDomainName
+            OriginAccessControlId: !GetAtt OriginAccessControl.Id
+            S3OriginConfig: {}
+        DefaultCacheBehavior:
+          TargetOriginId: s3
+          ViewerProtocolPolicy: redirect-to-https
+          Compress: true
+          AllowedMethods: [GET, HEAD, OPTIONS]
+          # Managed-CachingOptimized
+          CachePolicyId: 658327ea-f89d-4fab-a63d-7e88639e58f6
+          ResponseHeadersPolicyId: !Ref SecurityHeaders
+          FunctionAssociations:
+            - EventType: viewer-request
+              FunctionARN: !GetAtt IndexRewriteFunction.FunctionMetadata.FunctionARN
+        CustomErrorResponses:
+          - ErrorCode: 403
+            ResponseCode: 404
+            ResponsePagePath: /404.html
+            ErrorCachingMinTTL: 60
+          - ErrorCode: 404
+            ResponseCode: 404
+            ResponsePagePath: /404.html
+            ErrorCachingMinTTL: 60
+
+Outputs:
+  DistributionId:
+    Description: Needed to invalidate the cache after a deploy.
+    Value: !Ref Distribution
+  DistributionDomain:
+    Description: The distribution's own address. The site answers here before DNS points at it.
+    Value: !GetAtt Distribution.DomainName
+  BucketName:
+    Description: Sync the site into this bucket to publish.
+    Value: !Ref SiteBucket
+  DnsTarget:
+    Description: >
+      At Cloudflare, CNAME books.sandiegotech.org to this value, set to DNS only
+      (grey cloud). Proxying puts a second CDN in front of CloudFront and breaks
+      certificate matching.
+    Value: !GetAtt Distribution.DomainName
