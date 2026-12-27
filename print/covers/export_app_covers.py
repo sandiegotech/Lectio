@@ -2,11 +2,11 @@
 """Raster the vector covers into the bundle's cover.jpg files, for the app.
 
 The SVG in this directory is the master; SwiftUI has no runtime SVG decoder, so the app
-still reads a JPEG out of content/. This renders each cover through typst at ~1400px and
-writes it back at the size and quality CLAUDE.md specifies for bundled cover art.
+still reads a JPEG out of content/. Typst renders at 240 ppi by default. A recipe may
+specify (ppi, JPEG quality) for fine engraved detail.
 
-    python3 tools/print/covers/build_covers.py        # masters
-    python3 tools/print/covers/export_app_covers.py   # app copies
+    python3 print/covers/build_covers.py        # masters
+    python3 print/covers/export_app_covers.py   # app copies
 """
 
 from __future__ import annotations
@@ -21,8 +21,8 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_covers import BOOKS, ROOT, HERE          # noqa: E402
 
-PPI = 165          # 8.5in -> ~1400px tall
-QUALITY = 82
+PPI = 240          # 1320 x 2040 for every edition
+QUALITY = 95
 
 
 def export(slug: str) -> tuple[Path, int]:
@@ -33,6 +33,7 @@ def export(slug: str) -> tuple[Path, int]:
     # in the bundle, under the work id that source file is named for.
     work_id = Path(BOOKS[slug]["src"]).stem
     dest = ROOT / "content/works" / work_id / "cover.jpg"
+    ppi, quality = BOOKS[slug].get("export", (PPI, QUALITY))
 
     with tempfile.TemporaryDirectory() as td:
         # typst resolves image paths against --root, so the shim lives inside the repo.
@@ -43,11 +44,11 @@ def export(slug: str) -> tuple[Path, int]:
         png = Path(td) / "cover.png"
         try:
             subprocess.run(["typst", "compile", "--root", str(ROOT), "--format", "png",
-                            "--ppi", str(PPI), str(shim), str(png)], check=True)
+                            "--ppi", str(ppi), str(shim), str(png)], check=True)
         finally:
             shim.unlink(missing_ok=True)
         im = Image.open(png).convert("RGB")
-        im.save(dest, "JPEG", quality=QUALITY, optimize=True, progressive=True)
+        im.save(dest, "JPEG", quality=quality, optimize=True, progressive=True)
     return dest, dest.stat().st_size
 
 

@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
 """Set a Lectio cover in vector.
 
-Every cover in the library is the same cover: one board, one frame, author over a
-rubricated star, the title, one motif in a medallion at the centre, two rules down the
-sides, and the same foot. That layout is LAYOUT below and it is not per-book. A recipe
-carries only what is genuinely this book's — which motif, how it separates from its
-ground, how big it sits, and which of the two series palettes it belongs to.
+The twenty published works share the parchment and sun of edition_frame.py.
+The earlier layout remains available to planned shelves and the Spanish sample.
 
 The artwork is traced out of the existing raster cover: crop the motif, threshold it off
 the ground (dark on light, light on dark, or a mid-tone band under the black), drop the
@@ -13,8 +10,8 @@ speckles the paper texture leaves, upsample, potrace. Everything else is drawn g
 the type is live text — so the finished SVG scales and stays editable.
 
     brew install potrace
-    python3 tools/print/covers/build_covers.py             # every recipe
-    python3 tools/print/covers/build_covers.py iliad       # one
+    python3 print/covers/build_covers.py             # every recipe
+    python3 print/covers/build_covers.py iliad       # one
 """
 
 from __future__ import annotations
@@ -26,7 +23,12 @@ import tempfile
 from collections import deque
 from pathlib import Path
 
-from PIL import Image, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
+
+if __package__:
+    from .edition_frame import frame
+else:
+    from edition_frame import frame
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
@@ -35,14 +37,13 @@ W, H = 1100, 1700          # 5.5 x 8.5 at 200 units/inch
 
 # ================================================================= the house style
 
-# The two series palettes. The board tells you which tradition you are in before you read
-# the title; everything else on the cover is identical, which is what makes them a set.
+# The original palettes, still used for the planned shelves and for separating inks.
 WEST = dict(paper="#c3b090", paper_lit="#cfbe9f", paper_edge="#bcaa8a",
             ink="#221f1c", rule="#7f6944", gold="#8a6f49", disc="#a88b5f", mid="#6f5f45")
 EAST = dict(paper="#111721", paper_lit="#1a2230", paper_edge="#0b0f16",
             ink="#c2a05c", rule="#9d7f45", gold="#c2a05c", disc="#1e2836", mid="#7c6434")
 
-# One layout, shared by every cover.
+# Original layout for planned titles and the Spanish sample.
 LAYOUT = dict(
     author=dict(y=268, size=46, track=8),
     star=dict(y=312, r=26, rules=(300, 486, 614, 800)),
@@ -113,6 +114,15 @@ def midtone(core=(80, 142), ext=(70, 152), color="mid", min_area=26, simplify=(9
                 min_area=min_area, simplify=simplify)
 
 
+def engraving(work_id, author, title, box, paper):
+    """Paper polygons in the source proof protect pale
+    areas inside the scene that would otherwise drop out with the linen ground.
+    """
+    return dict(src=work(work_id).with_suffix(".png"), palette=board(WEST, "#cdb890"),
+                author=author, title=title,
+                art=dict(box=box, width=720, dy=50, paper=paper))
+
+
 # A recipe is: the motif, how it separates, how big it sits, and which series it is in.
 BOOKS = {
     "meditations": dict(
@@ -133,48 +143,58 @@ BOOKS = {
         art=dict(box=(150, 470, 875, 1105), width=720, dy=20,
                  inks=[dark(core=68, ext=112, simplify=(7, 0.7))])),
 
-    "aeneid": dict(
-        src=work("work.virgil.aeneid"), palette=board(WEST, "#c8ae80"),
-        author="VIRGIL", title="THE AENEID",
-        art=dict(box=(130, 480, 895, 1170), width=740, dy=10,
-                 inks=[midtone(), dark(core=48, ext=78, min_area=16, simplify=(7, 0.7))])),
+    "aeneid": engraving("work.virgil.aeneid", "VIRGIL", "THE AENEID",
+                        (133, 488, 981, 1336),
+                        # Anchises' beard, Aeneas' leg, and the fires of Troy.
+                        paper=[[(488, 522), (531, 525), (564, 559), (580, 578),
+                                (566, 595), (502, 585)],
+                               [(544, 930), (600, 923), (640, 1004), (609, 1116),
+                                (571, 1128), (583, 1013), (542, 984)],
+                               [(143, 729), (165, 710), (199, 688), (214, 692),
+                                (218, 706), (241, 710), (257, 747), (244, 781),
+                                (205, 789), (180, 831), (215, 860), (243, 855),
+                                (253, 877), (231, 910), (246, 928), (230, 978),
+                                (168, 1009), (141, 996)]]),
 
-    "republic": dict(
-        src=work("work.plato.republic"), palette=board(WEST, "#ccb88f"),
-        author="PLATO", title="THE REPUBLIC",
-        art=dict(box=(150, 470, 880, 1140), width=720, dy=10,
-                 inks=[midtone(core=(82, 145), ext=(72, 155)),
-                       dark(core=50, ext=80, min_area=16, simplify=(7, 0.7))])),
+    "republic": engraving("work.plato.republic", "PLATO", "THE REPUBLIC",
+                          (135, 408, 985, 1313),
+                          # Pale rock behind the shadows and sunlit steps.
+                          paper=[[(175, 660), (302, 658), (325, 856), (170, 829)],
+                                 [(540, 888), (656, 908), (781, 808), (894, 776), (961, 796),
+                                  (961, 932), (641, 1116), (527, 1073)]]),
 
-    "the-prince": dict(
-        src=work("work.machiavelli.the-prince"), palette=board(WEST, "#c4ac7f"),
-        author="NICCOLO MACHIAVELLI", title="THE PRINCE",
-        art=dict(box=(250, 480, 810, 1100), width=720, dy=20,
-                 inks=[dark(core=50, ext=86, min_area=14, simplify=(6, 0.6))])),
+    "nicomachean-ethics": engraving("work.aristotle.nicomachean-ethics", "ARISTOTLE",
+                                    ("NICOMACHEAN", "ETHICS"), (144, 425, 985, 1318),
+                                    # Light on the path to the Lyceum.
+                                    paper=[[(438, 1016), (602, 1016), (788, 994), (906, 957),
+                                            (958, 991), (903, 1044), (822, 1098),
+                                            (799, 1194), (717, 1241), (634, 1256),
+                                            (603, 1271), (521, 1266), (396, 1244)]]),
 
-    "nicomachean-ethics": dict(
-        src=work("work.aristotle.nicomachean-ethics"), palette=board(WEST, "#c2a06c"),
-        author="ARISTOTLE", title=("NICOMACHEAN", "ETHICS"),
-        art=dict(box=(245, 565, 800, 1140), width=700, dy=20,
-                 inks=[dark(core=52, ext=88, min_area=14, simplify=(6, 0.6))])),
-
-    "confessions": dict(
-        src=work("work.augustine.confessions"), palette=board(WEST, "#cfbe97"),
-        author="SAINT AUGUSTINE", title="CONFESSIONS",
-        art=dict(box=(265, 445, 800, 1070), width=720, dy=10,
-                 inks=[dark(core=48, ext=84, min_area=14, simplify=(6, 0.6))])),
-
-    "gilgamesh": dict(
-        src=work("work.gilgamesh"), palette=board(EAST, "#141c27"),
-        author="SUMER & AKKAD", title=("THE EPIC OF", "GILGAMESH"),
-        art=dict(box=(258, 560, 790, 1090), width=640, dy=0, inks=[light()])),
-
-    "analects": dict(
-        src=work("work.confucius.analects"), palette=board(EAST, "#0b1016"),
-        author="CONFUCIUS", title="THE ANALECTS",
-        art=dict(box=(200, 590, 855, 1148), width=730, dy=20,
-                 inks=[light(core=92, ext=64)])),
 }
+
+
+def scene(work_id, author, title, size=730):
+    return dict(src=work(work_id).with_suffix(".png"), author=author, title=title,
+                palette=WEST, art=dict(isolated=True, size=size))
+
+
+BOOKS.update({
+    "confessions": scene("work.augustine.confessions", "SAINT AUGUSTINE", "CONFESSIONS"),
+    "genesis": scene("work.bible.genesis", "ANCIENT ISRAEL", "GENESIS"),
+    "mark": scene("work.bible.mark", "ATTRIBUTED TO MARK", ("THE GOSPEL OF", "MARK")),
+    "analects": scene("work.confucius.analects", "CONFUCIUS", ("THE", "ANALECTS")),
+    "divine-comedy": scene("work.dante.divine-comedy", "DANTE ALIGHIERI", ("THE DIVINE", "COMEDY")),
+    "dhammapada": scene("work.dhammapada", "EARLY BUDDHIST TRADITION", ("THE", "DHAMMAPADA")),
+    "golden-sayings": scene("work.epictetus.golden-sayings", "EPICTETUS", ("THE GOLDEN", "SAYINGS")),
+    "gilgamesh": scene("work.gilgamesh", "SUMER & AKKAD", ("THE EPIC OF", "GILGAMESH")),
+    "tao-te-ching": scene("work.laozi.tao-te-ching", "LAOZI", ("THE TAO", "TE CHING")),
+    "the-prince": scene("work.machiavelli.the-prince", "NICCOLÒ MACHIAVELLI", ("THE", "PRINCE")),
+    "apology-crito-phaedo": scene("work.plato.apology-crito-phaedo", "PLATO", ("APOLOGY, CRITO", "& PHAEDO")),
+    "hamlet": scene("work.shakespeare.hamlet", "WILLIAM SHAKESPEARE", "HAMLET"),
+    "the-art-of-war": scene("work.sun-tzu.the-art-of-war", "SUN TZU", ("THE ART OF", "WAR")),
+    "bhagavad-gita": scene("work.vyasa.bhagavad-gita", "MAHABHARATA", ("THE BHAGAVAD", "GITA")),
+})
 
 
 def variant(base: str, **over) -> dict:
@@ -249,11 +269,77 @@ def trace_ink(img: Image.Image, ink: dict, max_side: int | None = None) -> str:
     big = mask.resize((w * 3, h * 3), Image.LANCZOS).filter(ImageFilter.GaussianBlur(1.0))
     binary = big.point(lambda p: 0 if p < 128 else 255).convert("1")
 
+    return potrace(binary, ink.get("simplify", (5, 0.5)))
+
+
+def trace_engraving(img: Image.Image, ink: str, art: dict) -> str:
+    """Separate engraved strokes from the much smoother cloth and printed sun.
+
+    Suppress low-contrast texture in light areas only. Keep the deep shadows even
+    where the ink is solid. Interpolate luminance before thresholding so the edges
+    of a narrow hatch can fall between pixels, then trace light to dark.
+    """
+    gray = img.convert("L")
+    # Trace from the darkest strokes out to the finer hatching. The proofs have
+    # a second, smaller sun. Its smooth surface must disappear even at its edge.
+    low = gray.filter(ImageFilter.MinFilter(3))
+    high = gray.filter(ImageFilter.MaxFilter(3))
+    span = ImageChops.subtract(high, low)
+    raw = gray.point(lambda v: 255 if v < 117 else 0).tobytes()
+    solid = _components(img.width, img.height, raw, raw, 5)
+    marks = Image.frombytes("L", img.size, bytes(solid)).point(lambda v: 255 if v else 0)
+    support = marks.filter(ImageFilter.MaxFilter(7))
+    fine = ImageChops.darker(span.point(lambda v: 255 if v >= 44 else 0), support)
+    field = ImageChops.lighter(marks, fine)
+    # Fill paper highlights enclosed by ink, especially faces and folds.
+    x0, y0 = art["box"][:2]
+    draw = ImageDraw.Draw(field)
+    for polygon in art["paper"]:
+        draw.polygon([(x - x0, y - y0) for x, y in polygon], fill=255)
+    field = field.filter(ImageFilter.GaussianBlur(3)).point(lambda v: 255 if v > 10 else 0)
+    field = field.filter(ImageFilter.GaussianBlur(3)).point(lambda v: 255 if v >= 240 else 0)
+    border = field.point(lambda v: 0 if v else 1).tobytes()
+    clear = _components(img.width, img.height, border, border, 3900)
+    field = Image.frombytes("L", img.size, bytes(clear)).point(lambda v: 0 if v else 255)
+    field = field.filter(ImageFilter.GaussianBlur(0.75))
+    plate = Image.composite(gray.point(lambda v: min(v, 214)), Image.new("L", img.size, 255), field)
+    # Fade the cropped edges of the vignette into the ground.
+    ramp = Image.new("L", (img.width, 1))
+    ramp.putdata([max(0, 185 - 6 * min(x, img.width - 1 - x)) for x in range(img.width)])
+    plate = ImageChops.add(plate, ramp.resize(img.size))
+    return trace_tones(plate, ink)
+
+
+def trace_isolated(crop: Image.Image, ink: str) -> str:
+    """Keep light fabric and faces opaque, while leaving open sky for the gold disc."""
+    gray = crop.convert("L")
+    # Close fine gaps between hatch marks before finding the large unprinted areas.
+    white = gray.point(lambda value: 255 if value > 246 else 0)
+    gaps = white.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.MaxFilter(7))
+    air = _components(*gray.size, gaps.tobytes(), gaps.tobytes(), 11000)
+    field = Image.frombytes("L", gray.size, bytes(air)).point(lambda v: 0 if v else 255)
+    field = field.filter(ImageFilter.GaussianBlur(0.7))
+    tone = gray.point(lambda v: 24 + v * 0.75)
+    return trace_tones(Image.composite(tone, Image.new("L", gray.size, 255), field), ink)
+
+
+def trace_tones(plate: Image.Image, ink: str) -> str:
+    plate = plate.resize((3 * plate.width, 3 * plate.height), Image.Resampling.LANCZOS)
+    layers = []
+    for level, color in [(221, "#e5d2af"), (200, "#d5bf9c"), (181, "#c5ab84"),
+                         (161, "#ae936e"), (141, "#957c58"), (121, "#7d674a"),
+                         (101, "#665139"), (81, "#4c3b29"), (62, "#392e22"), (45, ink)]:
+        binary = plate.point(lambda v: 0 if v < level else 255).convert("1")
+        layers.append(potrace(binary, (3, 0.22)).replace('fill="#000000"', f'fill="{color}"'))
+    return "\n".join(layers)
+
+
+def potrace(binary: Image.Image, simplify: tuple) -> str:
     with tempfile.TemporaryDirectory() as td:
         bmp, svg = Path(td) / "p.bmp", Path(td) / "p.svg"
         binary.save(bmp)
         # Dense tonal art traces to a lot of path data; `simplify` trades detail for size.
-        turd, opttol = ink.get("simplify", (5, 0.5))
+        turd, opttol = simplify
         subprocess.run(["potrace", "-s", "--turdsize", str(turd), "--alphamax", "1.0",
                         "--opttolerance", str(opttol), str(bmp), "-o", str(svg)], check=True)
         traced = svg.read_text()
@@ -346,6 +432,35 @@ def caps(text, y, size, fill, track, weight="400") -> str:
 
 # ================================================================= assembly
 
+def edition(book: dict) -> str:
+    """Place the original six motifs and the new plates on the same grid."""
+    art = book["art"]
+    img = Image.open(book["src"]).convert("RGB")
+    if art.get("isolated"):
+        box = img.convert("L").point(lambda v: 255 if v < 182 else 0).getbbox()
+        if box is None:
+            raise ValueError(f"No engraved lines in {book['src']}")
+        crop = img.crop((box[0] - 4, box[1] - 4, box[2] + 4, box[3] + 4))
+        width = art["size"] * crop.width / max(crop.size)
+        y = 896
+        paths = trace_isolated(crop, WEST["ink"])
+    else:
+        crop = img.crop(art["box"])
+        # Leave space at both ends of the taller bust and spear.
+        width = min(art["width"], 780 * crop.width / crop.height)
+        y = min(900, max(850 + art.get("dy", 0), 514 + width * crop.height / crop.width / 2))
+        if "paper" in art:
+            paths = trace_engraving(crop, WEST["ink"], art)
+        else:
+            paths = "".join(trace_ink(crop, layer).replace(
+                'fill="#000000"', 'fill="' + book["palette"][layer["color"]] + '"')
+                for layer in art["inks"])
+    scale = width / (crop.width * 3)
+    left, top = (W - width) / 2, y - width * crop.height / crop.width / 2
+    art_svg = f'<g transform="translate({left:.1f} {top:.1f}) scale({scale:.5f})">\n{paths}\n</g>'
+    return frame(book["author"], book["title"], art_svg)
+
+
 def render(book: dict) -> str:
     pal = dict(book["palette"])
     pal.setdefault("accent", pal["ink"])
@@ -397,9 +512,12 @@ def render(book: dict) -> str:
                    f'r="{d["r"]}"/></clipPath><g clip-path="url(#med)">')
     if art:
         out.append(f'<g transform="translate({ax:.1f} {ay:.1f}) scale({scale:.5f})">')
-        for ink in art["inks"]:                # first ink first: it sits underneath
-            out.append(trace_ink(crop, ink, art.get("max_side"))
-                       .replace('fill="#000000"', f'fill="{C(ink["color"])}"'))
+        if "paper" in art:
+            out.append(trace_engraving(crop, C("ink"), art))
+        else:
+            for ink in art["inks"]:           # first ink first: it sits underneath
+                out.append(trace_ink(crop, ink, art.get("max_side"))
+                           .replace('fill="#000000"', f'fill="{C(ink["color"])}"'))
         out.append('</g>')
         if art.get("clip"):
             out.append('</g>')
@@ -431,7 +549,10 @@ def render(book: dict) -> str:
     else:
         t = L["title2"]
         size = min(fit(line, t["size"], t["track"], 900) for line in title)
-        for line, y in zip(title, t["y"]):
+        # Tall first lines need clearance beneath the lower point of the star.
+        first, second = t["y"]
+        first = max(first, st["y"] + st["r"] + book.get("title_clearance", 0) * size)
+        for line, y in zip(title, (first, second)):
             out.append(caps(line, y, size, C("ink"), t["track"], weight="500"))
 
     # foot
@@ -452,7 +573,7 @@ def main() -> int:
             print(f"no recipe for {slug}; have {', '.join(BOOKS)}", file=sys.stderr)
             return 2
         out = HERE / f"{slug}.svg"
-        out.write_text(render(BOOKS[slug]))
+        out.write_text((render if slug == "meditations-es" else edition)(BOOKS[slug]))
         print(f"{out.relative_to(ROOT)}  ({out.stat().st_size/1024:.0f} KB)")
     return 0
 

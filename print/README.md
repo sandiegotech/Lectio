@@ -42,35 +42,34 @@ tool or a text editor.
 brew install potrace
 python3 print/covers/build_covers.py                 # every recipe
 python3 print/covers/build_covers.py iliad           # one
+python3 print/covers/export_app_covers.py iliad      # refresh the app copy
 ```
 
-**Every cover is the same cover.** `LAYOUT` in `covers/build_covers.py` holds the whole
-design — board, double rule frame, author over a rubricated star, title, one motif in a
-medallion at the centre, two rails with fleurons down the sides, `A NEW TRANSLATION`, a
-laurel, the imprint line — and it is not per-book. A recipe in `BOOKS` carries only what is
-genuinely this book's: which motif, how it separates from its ground, how big it sits, and
-which of the two series palettes (`WEST`, `EAST`) it belongs to. Titles set on one line, or
-two when they are long (`("NICOMACHEAN", "ETHICS")`). `variant()` re-skins a recipe with
-different wording — that is how the Spanish sample gets its cover.
+**The twenty published covers** share one parchment frame, embossed linen pattern,
+gold sun, corner ornament, title area and imprint in `covers/edition_frame.py`.
+Baskerville and Big Caslon are used for the live text. Render on macOS with these
+fonts installed to match the app. Each recipe in `covers/build_covers.py` maps the
+work to its artwork and title lines. Use the final component of its work ID as the
+slug, including `genesis` and `mark`. Run both commands without a slug for all twenty.
 
-**The planned shelves are derived, not authored.** The ten published works get hand-tuned
-recipes; the ~200 works you can browse but not yet read cannot — nobody maintains 200
-recipes. `covers/build_planned.py` derives one from the master artwork instead: the seam as
-the darkest column, the board as the tone of the plain margins, the medallion as the longest
-run of rows whose *coverage* is not board colour (edge energy can't tell a line of type from
-a picture — both are dense; coverage can), the inks from whether the board is dark. Title and
-author come from the collection JSON. Implausible detections fall back to the band the family
-always draws the medallion in, and the art is clipped to the medallion, so a generous crop
-never shows. Their SVGs are gitignored — 180 MB of intermediate; the committed artifact is
-the JPEG the app reads.
+**Artwork sources** live under `covers/source/`. Meditations, The Iliad and The Odyssey
+keep their original JPEG linework. The Aeneid, The Republic and Nicomachean Ethics
+use PNG proofs with hand-set crops and preserved paper highlights. The other fourteen
+use isolated PNG engravings generated with OpenAI ImageGen for the corresponding
+works. Their scenes are traced from the illustration alone. The sky is open for the
+shared sun, while light areas inside the figures keep their paper tone. Both PNG
+workflows trace ten tones at 3× with Potrace. SVGs contain paths and editable text.
+The app JPEGs are 1320 × 2040 at quality 95. The print pipeline reads the SVGs
+directly. The local book site and website take their copies from the JPEGs.
 
-**Boards vary, ink does not.** `board(family, sample)` pulls the family paper part of the
-way toward the tone of that book's own artwork and derives the vignette and edge from it.
-One ink, one rubrication red-brown, one gold across the whole library; only the board
-shifts. That is what keeps a shelf of them from looking generated without breaking the set.
+**Moving covers** are silent 16-second loops. The selected book downloads its own
+compact HEVC clip for the overview and full-screen preview. The library, reader
+and zoomed artwork stay still. The app ships only the stills and a small manifest.
+See [rendering and publishing the animations](motion/README.md).
 
-The artwork is traced from the existing raster cover. Each recipe lists its **inks**, and
-each ink is a mask over the crop:
+**Planned shelves and the Spanish sample** retain the earlier layout and palettes.
+`covers/build_planned.py` derives crops and colours from planned artwork.
+The earlier linework recipes use these ink masks.
 
 | kind | what it separates | used by |
 | --- | --- | --- |
@@ -83,11 +82,6 @@ work lands on top. Each mask is hysteresis-thresholded (a blob survives only if 
 the strict threshold, which kills the paper-texture speckle), upsampled 3×, then traced.
 `simplify=(turdsize, opttolerance)` trades detail for file size on dense art;
 `clip="medallion"` clips the artwork to the disc, which is how a vignette is drawn.
-
-The app still reads `content/works/<id>/cover.jpg` — SwiftUI has no runtime SVG decoder — so
-these covers are the print pipeline's, not the library grid's. If the vector cover should
-become the app's too, raster it and replace the JPEG (and drop the SVG in the masters folder
-as the new master); the bundle keeps shipping JPEG either way.
 
 ## Editions that aren't in the bundle
 
