@@ -25,6 +25,7 @@ struct ReaderView: View {
 
     @StateObject private var docent = DocentService()
     @StateObject private var definer = WordDefiner()
+    @ObservedObject private var spoken = AudiobookPlayer.shared.cursor
     @State private var compareScrollTarget: String?
     @State private var syncCmpSegId: String?
     @State private var panel: SidePanel?
@@ -227,6 +228,7 @@ struct ReaderView: View {
         }
         .onAppear {
             audiobook = Audiobook.installed(for: work)
+            AudiobookPlayer.shared.readerWorkId = work.id
             if currentEditionId == nil { currentEditionId = work.defaultEditionId }
             // Resume where the reader left off, and show the intro expanded only the first time.
             if !didRestore {
@@ -259,6 +261,10 @@ struct ReaderView: View {
                     if let seg = firstSegment(containing: term) { restorePosition(anchor: seg) }
                 case nil:
                     if let anchor = st?.segmentId ?? st?.sectionId { restorePosition(anchor: anchor) }
+                }
+                // Opened while this book is being read aloud: land on the spoken paragraph.
+                if listeningHere, let id = spoken.segmentId, sectionIndex(containing: id) != nil {
+                    restorePosition(anchor: id)
                 }
             }
             #if DEBUG
@@ -336,7 +342,10 @@ struct ReaderView: View {
             }
             #endif
         }
-        .onDisappear { persist() }
+        .onDisappear {
+            persist()
+            if AudiobookPlayer.shared.readerWorkId == work.id { AudiobookPlayer.shared.readerWorkId = nil }
+        }
         .onChange(of: scenePhase) { _, phase in
             if phase != .active { persist() }
             // Apple Intelligence may have been switched on while the app was away.
@@ -637,14 +646,14 @@ struct ReaderView: View {
             editionMenu
             Spacer(minLength: 0)
             if hSize != .regular { chapterMenu.fixedSize().layoutPriority(1) }
-            bookmarkMenu
             // The one persistent control row: these switch (and light up) the side
             // panel; the panel itself carries only a title and a close button.
             if hSize == .regular, editionInfos.count > 1 { panelButton(.compare) }
             // The Docent hides entirely where it can't run; its panel's marks
             // stay reachable through the Margin panel instead.
             panelButton(docent.isAvailable ? .ask : .marks)
-            panelButton(.info)
+            moreMenu
+            if audiobook != nil { listenButton }
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 6)
@@ -683,7 +692,7 @@ struct ReaderView: View {
 
     // Bookmarks, plural: drop one wherever you are, and jump between them — for
     // reading in several places at once, or finding your way back.
-    private var bookmarkMenu: some View {
+    private var moreMenu: some View {
         let marks = reading.bookmarks(work.id)
         return Menu {
             // Resolved when the menu opens, so "here" is wherever the reader is now
@@ -706,11 +715,88 @@ struct ReaderView: View {
                     }
                 }
             }
+            Divider()
+            Button { togglePanel(.info) } label: {
+                Label("About this edition and text size", systemImage: "info.circle")
+            }
         } label: {
-            Image(systemName: marks.isEmpty ? "bookmark" : "bookmark.fill")
+            Image(systemName: "ellipsis.circle")
                 .font(.body.weight(.medium))
-                .foregroundColor(marks.isEmpty ? pal.inkSoft : pal.accent)
+                .foregroundColor(panel == .info ? pal.accent : pal.inkSoft)
+                .frame(minWidth: 26, minHeight: 30)
         }
+        .accessibilityLabel("Bookmarks and more")
+    }
+
+    // MARK: read along
+
+    /// The recording is loaded for the edition on screen.
+    private var listeningHere: Bool {
+        spoken.workId == work.id && spoken.editionId == currentEditionId
+    }
+
+    // Headphones, top right: start the recording at the paragraph being read, or
+    // pause and resume it once it is going.
+    private var listenButton: some View {
+        let on = spoken.workId == work.id
+        return Button { listenTapped() } label: {
+            Image(systemName: "headphones")
+                .font(.body.weight(.medium))
+                .foregroundColor(on && spoken.playing ? pal.accent : pal.inkSoft)
+                .frame(minWidth: 26, minHeight: 30)
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(!on ? "Listen from here" : spoken.playing ? "Pause the audiobook" : "Play the audiobook")
+        .accessibilityIdentifier("reader.listen")
+    }
+
+    private func listenTapped() {
+        guard let audiobook else { return }
+        let player = AudiobookPlayer.shared
+        if spoken.workId == work.id {
+            // Going already. In another translation, come back to the recorded text.
+            if currentEditionId != audiobook.editionId { switchEdition(to: audiobook.editionId) }
+            else { player.toggle() }
+            return
+        }
+        var start: String?
+        if currentEditionId == audiobook.editionId {
+            start = recordedSegment(atOrAfter: firstVisibleSegmentId, in: audiobook)
+        } else {
+            // The recording is of the Lectio edition: switch to it, at this chapter.
+            let sections = library.edition(audiobook.editionId)?.sections ?? []
+            if sections.indices.contains(currentBookIndex) {
+                let id = sections[currentBookIndex].id
+                start = audiobook.tracks.first { $0.sectionId == id }?.marks.first?.segmentId
+            }
+            switchEdition(to: audiobook.editionId)
+        }
+        player.listen(audiobook, from: start, library: library, reading: reading)
+    }
+
+    // The first recorded paragraph at or after this one in its chapter (headings and
+    // notes are not read aloud), or the chapter's first.
+    private func recordedSegment(atOrAfter id: String?, in book: Audiobook) -> String? {
+        guard let id, let ed = currentEdition, let n = sectionIndex(containing: id) else { return nil }
+        let section = ed.sections[n]
+        guard let track = book.tracks.first(where: { $0.sectionId == section.id }) else { return nil }
+        let recorded = Set(track.marks.map(\.segmentId))
+        let from = section.segments.firstIndex { $0.id == id } ?? 0
+        return section.segments[from...].first { recorded.contains($0.id) }?.id ?? track.marks.first?.segmentId
+    }
+
+    // Follow the voice while the reader is following it: the page moves on when the
+    // paragraph that was being read is still on screen. Scroll away and it stays put.
+    private func spokenMoved(from old: String?, to new: String?) {
+        guard listeningHere, let new else { return }
+        if old == nil || scratch.visible.contains(old!) { showSpoken(new) }
+    }
+
+    private func showSpoken(_ id: String?) {
+        guard listeningHere, let id else { return }
+        if let idx = sectionIndex(containing: id) { currentBookIndex = idx }
+        scrollTarget = nil
+        DispatchQueue.main.async { scrollTarget = id }
     }
 
     private func bookmarkTitle(_ segId: String) -> String {
@@ -866,14 +952,24 @@ struct ReaderView: View {
                                 },
                                 onTap: {
                                     if selPopup != nil || selRange != nil { dismissPopups() }
-                                    else { syncFromMain(segment.id) }
+                                    else {
+                                        syncFromMain(segment.id)
+                                        // Listening: a tap on a paragraph plays from it.
+                                        if listeningHere { AudiobookPlayer.shared.jump(to: segment.id) }
+                                    }
                                 }
                             )
                             .background(
                                 RoundedRectangle(cornerRadius: 6)
-                                    .fill(compare && syncMainSegId == segment.id ? pal.accent.opacity(0.13) : .clear)
+                                    .fill(compare && syncMainSegId == segment.id ? pal.accent.opacity(0.13)
+                                          : listeningHere && spoken.segmentId == segment.id ? pal.accent.opacity(0.07) : .clear)
                                     .padding(.horizontal, -6).padding(.vertical, -3)
                             )
+                            .overlay(alignment: .leading) {
+                                if listeningHere, spoken.segmentId == segment.id {
+                                    Rectangle().fill(pal.accent).frame(width: 2).offset(x: -12)
+                                }
+                            }
                             .overlay(alignment: .topLeading) {
                                 if reading.isBookmarked(work.id, segmentId: segment.id) {
                                     Image(systemName: "bookmark.fill")
@@ -908,6 +1004,8 @@ struct ReaderView: View {
                     animateScroll = true
                 }
             }
+            .onChange(of: spoken.segmentId) { old, new in spokenMoved(from: old, to: new) }
+            .onChange(of: spoken.recenter) { _, _ in showSpoken(spoken.segmentId) }
             .onChange(of: currentEditionId) { oldValue, _ in
                 scratch.visible.removeAll()
                 // Stay on the same book when the user switches translation — but not on

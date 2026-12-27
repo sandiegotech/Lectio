@@ -6,7 +6,6 @@ struct LectioApp: App {
     @StateObject private var saved = SavedStore()
     @StateObject private var reading = ReadingState()
     @StateObject private var theme = AppTheme()
-    @ObservedObject private var audio = AudiobookPlayer.shared
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -14,7 +13,6 @@ struct LectioApp: App {
             LibraryView()
                 // The audiobook belongs to the app, not a screen: it plays on under any page.
                 .safeAreaInset(edge: .bottom, spacing: 0) { MiniPlayer() }
-                .sheet(isPresented: $audio.presented) { ListeningView() }
                 .environmentObject(library)
                 .environmentObject(saved)
                 .environmentObject(reading)

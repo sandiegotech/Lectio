@@ -110,7 +110,11 @@ struct AudiobookLink: View {
         let detail = continuing
             ? "\(shelfTitle == nil ? "" : track.title + " · ")\(clockLabel(seconds)) of \(clockLabel(track.duration.rounded()))"
             : (sectionId == nil ? "\(extent) · \(book.lengthLabel) · AI narration" : book.narrator)
-        Button { AudiobookPlayer.shared.open(book, index: index, library: library, reading: reading) } label: {
+        Button {
+            AudiobookPlayer.shared.listen(book, from: sectionId == nil ? nil : track.marks.first?.segmentId,
+                                          library: library, reading: reading)
+            AudiobookPlayer.shared.show()
+        } label: {
             HStack(spacing: 13) {
                 Image(systemName: "headphones").font(.title3).foregroundStyle(pal.accent)
                 VStack(alignment: .leading, spacing: 5) {
@@ -132,11 +136,24 @@ struct AudiobookLink: View {
         #if DEBUG
         .onAppear {
             if shelfTitle == nil && sectionId == nil && ProcessInfo.processInfo.environment["LECTIO_DEBUG_AUDIO"] != nil {
-                AudiobookPlayer.shared.open(book, index: index, library: library, reading: reading)
+                AudiobookPlayer.shared.listen(book, library: library, reading: reading)
+                AudiobookPlayer.shared.show()
             }
         }
         #endif
     }
+}
+
+/// What the reader watches. It changes once a paragraph, not four times a second,
+/// so the page is not laid out again on every tick of the clock.
+@MainActor
+final class ReadAlong: ObservableObject {
+    @Published fileprivate(set) var workId: String?
+    @Published fileprivate(set) var editionId: String?
+    @Published fileprivate(set) var segmentId: String?
+    @Published fileprivate(set) var playing = false
+    /// Bumped when the reader should bring the spoken paragraph back on screen.
+    @Published fileprivate(set) var recenter = 0
 }
 
 /// One player for the whole app. It owns the audio, the checkpoint and the lock
@@ -153,8 +170,12 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
     @Published private(set) var failure: String?
     @Published private(set) var completed = false
     @Published private(set) var title = ""
-    @Published var presented = false
-    var scrubbing = false
+    /// A book to open at the spoken paragraph; the home screen's stack takes it.
+    @Published var route: ReaderRoute?
+    let cursor = ReadAlong()
+    /// The book whose reader is on screen, so the bar can tell "scroll there" from "open it".
+    var readerWorkId: String?
+    private var pendingStart: Double?
     var track: Audiobook.Track? {
         guard let book, book.tracks.indices.contains(index) else { return nil }
         return book.tracks[index]
@@ -187,17 +208,58 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
         })
     }
 
-    /// Show the player. A chapter that is already loaded keeps playing where it is.
-    func open(_ book: Audiobook, index: Int, library: Library, reading: ReadingState) {
+    /// Start listening: from a paragraph when one is given, otherwise from the saved
+    /// place. A chapter that is already loaded moves to the paragraph and keeps playing.
+    func listen(_ book: Audiobook, from segmentId: String? = nil, library: Library, reading: ReadingState) {
         self.library = library
         self.reading = reading
-        presented = true
-        if self.book?.editionId == book.editionId, self.index == index, player != nil { return }
+        var target = 0
+        var start: Double?
+        if let segmentId,
+           let n = book.tracks.firstIndex(where: { $0.marks.contains { $0.segmentId == segmentId } }) {
+            target = n
+            start = book.tracks[n].marks.first { $0.segmentId == segmentId }?.t
+        } else if let place = history.place(in: book), !place.finished,
+                  let n = book.tracks.firstIndex(where: { $0.sectionId == place.section }) {
+            target = n
+        }
+        if self.book?.editionId == book.editionId, index == target, player != nil {
+            if let start { seek(start) }
+            if !playing { play() }
+            return
+        }
         stop()
         self.book = book
-        self.index = index
+        index = target
+        pendingStart = start
         title = library.work(id: book.workId)?.title ?? book.narrator
+        sync()
         load()
+    }
+
+    /// Move to a paragraph of the book that is loaded. False when it was not recorded.
+    @discardableResult
+    func jump(to segmentId: String) -> Bool {
+        guard let book, let library, let reading,
+              book.tracks.contains(where: { $0.marks.contains { $0.segmentId == segmentId } }) else { return false }
+        listen(book, from: segmentId, library: library, reading: reading)
+        return true
+    }
+
+    /// Bring the spoken paragraph in front of the reader: scroll to it when the book
+    /// is open, open the book at it when it is not.
+    func show() {
+        guard let book else { return }
+        if readerWorkId == book.workId { cursor.recenter += 1 }
+        else { route = ReaderRoute(workId: book.workId, target: .edition(book.editionId)) }
+    }
+
+    private func sync() {
+        let segment = player == nil ? nil : track.flatMap { $0.marks.indices.contains(active) ? $0.marks[active].segmentId : nil }
+        if cursor.workId != book?.workId { cursor.workId = book?.workId }
+        if cursor.editionId != book?.editionId { cursor.editionId = book?.editionId }
+        if cursor.segmentId != segment { cursor.segmentId = segment }
+        if cursor.playing != playing { cursor.playing = playing }
     }
 
     func reload() { load() }
@@ -239,11 +301,13 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
             player = audio
             audio.delegate = self
             let saved = history.place(in: book)
-            time = saved?.section == sectionID && saved?.finished == false ? saved?.seconds ?? 0 : 0
+            time = pendingStart ?? (saved?.section == sectionID && saved?.finished == false ? saved?.seconds ?? 0 : 0)
+            pendingStart = nil
             audio.currentTime = time
             paragraphs = lines
             installControls()
             play()
+            sync()
             if playing {
                 reading?.markOpened(book.workId)
                 save()
@@ -261,6 +325,7 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
     private func tick() {
         guard playing, let audio = player, audio.isPlaying else { return }
         time = audio.currentTime
+        sync()
         if abs(time - lastSaved) >= 2 { save(mirror: abs(time - lastMirrored) >= 45) }
     }
 
@@ -277,6 +342,7 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
         completed = false
         time = min(track.duration - 0.01, max(0, seconds))
         audio.currentTime = time
+        sync()
         if commit { save(); updateNowPlaying() }
     }
 
@@ -290,6 +356,7 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
             playing = audio.play()
             interrupted = false
             if playing { startTicker() } else { failure = "Playback could not start." }
+            sync()
             updateNowPlaying()
         } catch { failure = "Playback could not start." }
     }
@@ -299,12 +366,16 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
         audio.pause()
         playing = false
         ticker?.cancel()
+        sync()
         save()
         updateNowPlaying()
         try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
     }
 
-    func toggle() { playing ? pause() : play() }
+    func toggle() {
+        if player == nil { if failure != nil { load() } }   // a failed download: try it again
+        else if playing { pause() } else { play() }
+    }
 
     func changeTrack(_ next: Int) {
         guard let book, index != next, book.tracks.indices.contains(next) else { return }
@@ -317,7 +388,7 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func close() {
         stop()
         book = nil
-        presented = false
+        sync()
         for (command, token) in commands { command.removeTarget(token) }
         commands.removeAll()
         MPNowPlayingInfoCenter.default().nowPlayingInfo = nil
@@ -333,6 +404,8 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
         paragraphs = []
         completed = false
         failure = nil
+        pendingStart = nil
+        sync()
     }
 
     private func startTicker() {
@@ -341,7 +414,7 @@ final class AudiobookPlayer: NSObject, ObservableObject, AVAudioPlayerDelegate {
             while !Task.isCancelled {
                 try? await Task.sleep(for: .milliseconds(250))
                 guard let self, self.playing, !Task.isCancelled else { return }
-                if !self.scrubbing { self.tick() }
+                self.tick()
             }
         }
     }
@@ -418,13 +491,13 @@ struct MiniPlayer: View {
     @Environment(\.colorScheme) private var scheme
 
     var body: some View {
-        if let track = player.track, !player.presented {
+        if let track = player.track {
             let pal = Palette.forScheme(scheme)
             let status = player.failure != nil ? "Audio unavailable"
                 : player.paragraphs.isEmpty ? "Loading"
                 : "\(clockLabel(player.time)) of \(clockLabel(track.duration.rounded()))"
             HStack(spacing: 4) {
-                Button { player.presented = true } label: {
+                Button { player.show() } label: {
                     HStack(spacing: 12) {
                         Image(systemName: "headphones").foregroundStyle(pal.accent)
                         VStack(alignment: .leading, spacing: 2) {
@@ -438,8 +511,12 @@ struct MiniPlayer: View {
                     .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("Open audiobook player")
+                .accessibilityLabel("Show the paragraph being read")
                 .accessibilityValue("\(track.title), \(status)")
+                Button { player.seek(player.time - 15) } label: {
+                    Image(systemName: "gobackward.15").font(.body).frame(width: 40, height: 44)
+                }
+                .accessibilityLabel("Back 15 seconds")
                 Button { player.toggle() } label: {
                     Image(systemName: player.playing ? "pause.fill" : "play.fill").font(.title3)
                         .frame(width: 44, height: 44)
@@ -455,122 +532,6 @@ struct MiniPlayer: View {
             .padding(.leading, 18).padding(.trailing, 6).padding(.vertical, 5)
             .background(pal.rail)
             .overlay(alignment: .top) { Rectangle().fill(pal.rule).frame(height: 1) }
-        }
-    }
-}
-
-struct ListeningView: View {
-    @ObservedObject private var session = AudiobookPlayer.shared
-    @Environment(\.colorScheme) private var scheme
-    @Environment(\.dismiss) private var dismiss
-    private var pal: Palette { .forScheme(scheme) }
-    private var time: Double { session.time }
-    private var active: Int { session.active }
-    private var paragraphs: [String] { session.paragraphs }
-
-    var body: some View {
-        if let book = session.book, let track = session.track {
-            content(book, track)
-        }
-    }
-
-    private func content(_ book: Audiobook, _ track: Audiobook.Track) -> some View {
-        VStack(spacing: 16) {
-            HStack {
-                VStack(alignment: .leading, spacing: 4) {
-                    if book.tracks.count > 1 {
-                        Menu {
-                            ForEach(book.tracks.indices, id: \.self) { n in
-                                Button { session.changeTrack(n) } label: {
-                                    if n == session.index { Label(track.title, systemImage: "checkmark") }
-                                    else { Text(book.tracks[n].title) }
-                                }
-                            }
-                        } label: {
-                            Label("\(track.title) · \(session.index + 1) of \(book.tracks.count)", systemImage: "list.bullet").font(.headline)
-                        }
-                    } else {
-                        Text(track.title).font(.system(.title2, design: .serif))
-                    }
-                    Text(book.narrator).font(.caption).foregroundStyle(pal.inkSoft)
-                    Link("How we re-created the voice with AI", destination: book.notesURL)
-                        .font(.caption)
-                }
-                Spacer()
-                Button { dismiss() } label: {
-                    Image(systemName: "chevron.down.circle.fill").font(.title2)
-                        .frame(width: 44, height: 44)
-                }.accessibilityLabel("Hide player")
-            }
-            if let failure = session.failure {
-                ContentUnavailableView {
-                    Label("Audio unavailable", systemImage: "headphones")
-                } description: {
-                    Text(failure)
-                } actions: {
-                    Button("Try again") { session.reload() }
-                }
-            } else if paragraphs.isEmpty {
-                Spacer()
-                ProgressView("Loading " + track.title + " · " + ByteCountFormatter.string(fromByteCount: Int64(track.bytes), countStyle: .file))
-                Spacer()
-            } else {
-                transcript(track)
-                VStack(spacing: 2) {
-                    Slider(value: Binding(get: { time }, set: { session.seek($0, commit: false) }),
-                           in: 0...track.duration, onEditingChanged: { editing in
-                        session.scrubbing = editing
-                        if !editing { session.seek(time) }
-                    })
-                        .accessibilityLabel("Playback position").accessibilityValue(clockLabel(time))
-                    HStack {
-                        Text(clockLabel(time))
-                        Spacer()
-                        Text(clockLabel(track.duration.rounded()))
-                    }.font(.caption.monospacedDigit()).foregroundStyle(pal.inkSoft)
-                    HStack(spacing: 36) {
-                        Button { session.seek(time - 15) } label: { Image(systemName: "gobackward.15") }
-                            .accessibilityLabel("Back 15 seconds")
-                        Button { session.toggle() } label: {
-                            Image(systemName: session.playing ? "pause.circle.fill" : "play.circle.fill")
-                                .font(.system(size: 56))
-                        }.accessibilityLabel(session.playing ? "Pause" : "Play")
-                        Button { session.seek(time + 15) } label: { Image(systemName: "goforward.15") }
-                            .accessibilityLabel("Forward 15 seconds")
-                    }.font(.title2).buttonStyle(.borderless)
-                }
-            }
-        }
-        .padding(22).background(pal.paper).foregroundStyle(pal.ink).tint(pal.accent)
-    }
-
-    private func transcript(_ track: Audiobook.Track) -> some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
-                    ForEach(paragraphs.indices, id: \.self) { i in
-                        Button {
-                            session.seek(track.marks[i].t)
-                            if !session.playing { session.play() }
-                        } label: {
-                            Text(paragraphs[i].replacingOccurrences(of: "_", with: "")).font(.system(.body, design: .serif))
-                                .lineSpacing(6).multilineTextAlignment(.leading)
-                                .foregroundStyle(i == active ? pal.ink : pal.inkSoft)
-                                .padding(.leading, 14)
-                                .overlay(alignment: .leading) {
-                                    if i == active { Rectangle().fill(pal.accent).frame(width: 2) }
-                                }
-                        }
-                        .buttonStyle(.plain).id(i)
-                        .accessibilityHint("Play from this paragraph")
-                    }
-                }
-            }
-            .id(track.sha256)
-            .onAppear { proxy.scrollTo(active, anchor: .top) }
-            .onChange(of: active) { _, index in
-                withAnimation { proxy.scrollTo(index, anchor: .top) }
-            }
         }
     }
 }

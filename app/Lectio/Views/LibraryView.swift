@@ -58,6 +58,12 @@ struct LibraryView: View {
             .navigationDestination(for: Concept.self) { ConceptDetailView(concept: $0) }
             .navigationDestination(for: WordStudy.self) { WordStudyView(study: $0) }
         }
+        // "Listen" on a book that is not open: the reader opens at the spoken paragraph.
+        .onReceive(AudiobookPlayer.shared.$route) { route in
+            guard let route else { return }
+            AudiobookPlayer.shared.route = nil
+            path.append(route)
+        }
         .overlay { BookOpeningOverlay() }
         .environmentObject(opener)
         // A search result opens on this stack, once the sheet is gone, so every link
@@ -339,6 +345,17 @@ struct BookCoverArt: View {
             .clipShape(RoundedRectangle(cornerRadius: 6))
             .overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.black.opacity(0.18), lineWidth: 0.5))
             .overlay { if let progress, progress > 0 { ProgressRibbon(progress: progress) } }
+            // A recording exists for this book.
+            .overlay(alignment: .bottomTrailing) {
+                if Audiobook.installed(for: work) != nil {
+                    Image(systemName: "headphones")
+                        .font(.system(size: 11, weight: .semibold)).foregroundStyle(.white)
+                        .frame(width: 24, height: 24)
+                        .background(.black.opacity(0.55), in: Circle())
+                        .padding(6)
+                        .accessibilityLabel("Has an audiobook")
+                }
+            }
             .shadow(color: .black.opacity(shadow ? 0.28 : 0), radius: 9, x: 0, y: 5)
     }
 }

@@ -72,7 +72,11 @@ struct BookOverviewView: View {
                 if let coverWidth { featuredCover(width: coverWidth) }
                 introduction
                 if let audiobook {
-                    AudiobookLink(book: audiobook, pal: pal)
+                    VStack(spacing: 8) {
+                        AudiobookLink(book: audiobook, pal: pal)
+                        Link("How we re-created the voice with AI", destination: audiobook.notesURL)
+                            .font(.caption).tint(pal.accent)
+                    }
                 }
                 HStack(spacing: 12) {
                     Rectangle().fill(pal.rule).frame(height: 1)
