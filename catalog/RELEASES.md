@@ -27,26 +27,26 @@ Stages: ingest → draft → review → fix → read → ready. A book ships whe
 | Hamlet | William Shakespeare | read | patch ready for the editor |
 | The Gospel of Mark | Anonymous · attributed to Mark | read | patch ready for the editor |
 | Genesis | Anonymous · Ancient Israel | read | patch ready for the editor |
-| Apology, Crito & Phaedo | Plato | ingest |  |
-| The Art of War | Sun Tzu | ingest |  |
-| The Golden Sayings | Epictetus | ingest |  |
+| Apology, Crito & Phaedo | Plato | read | patch ready for the editor |
+| The Art of War | Sun Tzu | read | patch ready for the editor |
+| The Golden Sayings | Epictetus | read | patch ready for the editor |
 
 ## Weekly
 
 | Date | Book | Author | Stage | Note |
 |---|---|---|---|---|
-| 2027-01-04 | The Rubaiyat | Omar Khayyam | ingest |  |
-| 2027-01-11 | On Friendship & On Old Age | Cicero | ingest |  |
-| 2027-01-18 | Candide | Voltaire | ingest |  |
-| 2027-01-25 | The Consolation of Philosophy | Boethius | ingest |  |
-| 2027-02-01 | Utopia | Sir Thomas More | ingest |  |
-| 2027-02-08 | In Praise of Folly | Erasmus | ingest |  |
-| 2027-02-15 | The Imitation of Christ | Thomas à Kempis | ingest |  |
-| 2027-02-22 | Discourse on Method | René Descartes | ingest |  |
-| 2027-03-01 | The Social Contract | Jean-Jacques Rousseau | ingest |  |
-| 2027-03-08 | The Poems of Sappho | Sappho | ingest |  |
-| 2027-03-15 | The Enuma Elish | Babylon | ingest |  |
-| 2027-03-22 | The Yoga Sutras | Patanjali | ingest |  |
+| 2027-02-15 | The Rubaiyat | Omar Khayyam | ingest |  |
+| 2027-02-22 | On Friendship & On Old Age | Cicero | ingest |  |
+| 2027-03-01 | Candide | Voltaire | ingest |  |
+| 2027-03-08 | The Consolation of Philosophy | Boethius | ingest |  |
+| 2027-03-15 | Utopia | Sir Thomas More | ingest |  |
+| 2027-03-22 | In Praise of Folly | Erasmus | ingest |  |
+| 2027-03-29 | The Imitation of Christ | Thomas à Kempis | ingest |  |
+| 2027-04-05 | Discourse on Method | René Descartes | ingest |  |
+| 2027-04-12 | The Social Contract | Jean-Jacques Rousseau | ingest |  |
+| 2027-04-19 | The Poems of Sappho | Sappho | ingest |  |
+| 2027-04-26 | The Enuma Elish | Babylon | ingest |  |
+| 2027-05-03 | The Yoga Sutras | Patanjali | ingest |  |
 
 ## The rest of the register, in order
 

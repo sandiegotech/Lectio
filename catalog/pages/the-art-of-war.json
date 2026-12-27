@@ -1,0 +1,100 @@
+{
+  "description": "The Lectio Edition of Sun Tzu's Art of War: thirteen short chapters in plain current English made from the Chinese, with the terms it fixes, its opening, and its review record.",
+  "what": "A short manual for generals, written in China about 2,500 years ago and ascribed to Sun Wu, called Master Sun. Thirteen chapters on how to win at the least cost: weigh the two sides before fighting, deceive the enemy, strike where he is weak, and do not keep an army in the field longer than you must.",
+  "why_title": "Sun Tzu is blunt. The Edwardian English is not.",
+  "why": [
+    "Lionel Giles's translation of 1910 was the first English Art of War a scholar could trust, and it is careful. It is also about twice as long as the Chinese. Four characters become \"All warfare is based on deception.\" He numbers the sayings himself and puts lists in brackets.",
+    "Giles also names the book's working terms loosely. The same word that the Tao Te Ching calls the Way is \"The Moral Law\" in his first chapter. The force an army has from its position is \"energy\". The straight and the surprising are \"direct\" and \"indirect\" methods. A reader cannot follow a term from one chapter to the next.",
+    "The Lectio Edition was made from the Chinese, with Giles as a check on meaning. It keeps each saying about the size the Chinese keeps it, and gives each key term one English word. Giles stays in the app beside it, without his commentary."
+  ],
+  "choices_lede": "A style sheet was written before the first chapter. A second reader then checked every chapter against the Chinese. Four chapters needed no change and nine needed small ones. These are the rules a reader will notice.",
+  "choices": [
+    "*Dao* is \"the Way\", as in the Lectio Tao Te Ching and Analects. It has a capital only where a ruler or general has it or cultivates it. Elsewhere it is an ordinary way or road: \"the way of deception\".",
+    "Each term the book turns on has one English word. *Xing* is \"form\". *Shi* is \"momentum\". *Qi* and *zheng* are \"surprise\" and \"the straight\". *Xu* and *shi* are \"hollow\" and \"solid\".",
+    "No explanation inside the line. No brackets, no numbered lists, none of Giles's commentary. The lists Sun Tzu counts are run as sentences.",
+    "Every chapter opens \"Master Sun said:\". The general is \"he\" and the enemy is \"he\". A general maxim may say \"you\".",
+    "The \"so\" that opens a sentence is kept. The chain of \"so\" is how the book argues.",
+    "A phrase the Chinese repeats is repeated in the same words. \"Know the other side and know yourself\" is the same in Chapters III and X. \"It must be examined\" is the same in five places.",
+    "No business language, no sports language and no modern military jargon. *Qi* in Chapter VII is \"spirit\", never \"morale\".",
+    "The base is the received Chinese text, translated as it stands. Where Giles changed a reading or a figure, the edition keeps the Chinese and a note records it. Chapter VIII never says which nine changes its title means, and the English does not supply them."
+  ],
+  "divergences": [
+    {
+      "where": "Chapter I",
+      "phrase": "道",
+      "older": "\"The Moral Law causes the people to be in complete accord with their ruler\" (Giles)",
+      "lectio": "The Way is what brings the people to one mind with those above them",
+      "why": "It is the same word the Tao Te Ching is named for. Sun Tzu defines it himself, in practical terms: whatever makes a people of one mind with its rulers. \"Moral Law\" brings in an idea the text does not have."
+    },
+    {
+      "where": "Chapter I",
+      "phrase": "兵者，詭道也",
+      "older": "\"All warfare is based on deception.\" (Giles)",
+      "lectio": "War is the way of deception.",
+      "why": "Giles's sentence is the famous one in English, but \"all\" and \"is based on\" are his. The Chinese is four words, and one of them is *dao* again, here an ordinary way of doing things."
+    },
+    {
+      "where": "Chapter II",
+      "phrase": "十去其七",
+      "older": "\"three-tenths of their incomes will be dissipated\" (Giles)",
+      "lectio": "Of what the common people have, seven parts in ten are gone.",
+      "why": "The received text says seven of ten are gone. Giles turned the figure round. The edition translates the number as it stands."
+    },
+    {
+      "where": "Chapter III",
+      "phrase": "不戰而屈人之兵，善之善者也",
+      "older": "\"supreme excellence consists in breaking the enemy’s resistance without fighting\" (Giles)",
+      "lectio": "To subdue the enemy's army without a battle is the best of the best.",
+      "why": "The Chinese phrase is \"the good of the good\". \"The best of the best\" is the same phrase in ordinary English, and the edition uses it both times the sentence does."
+    },
+    {
+      "where": "Chapter III",
+      "phrase": "知彼知己，百戰不殆",
+      "older": "\"If you know the enemy and know yourself, you need not fear the result of a hundred battles.\" (Giles)",
+      "lectio": "Know the other side and know yourself, and in a hundred battles you will not be in danger.",
+      "why": "The saying is often quoted as a promise of a hundred victories. The Chinese promises less: you will not be in danger. The first word is plain \"that one\", so the edition says \"the other side\"."
+    },
+    {
+      "where": "Chapter V",
+      "phrase": "以正合，以奇勝",
+      "older": "\"the direct method may be used for joining battle, but indirect methods will be needed in order to secure victory\" (Giles)",
+      "lectio": "In every battle you meet the enemy with the straight and win with surprise.",
+      "why": "Giles makes them sound like two routes on a map. They are the expected and the unexpected, and each turns into the other. The words agree with Chapter 57 of the Lectio Tao Te Ching, which uses the same pair."
+    },
+    {
+      "where": "Chapter VI",
+      "phrase": "避實而擊虛",
+      "older": "\"avoid what is strong and to strike at what is weak\" (Giles)",
+      "lectio": "An army in its victory avoids the solid and strikes the hollow.",
+      "why": "The pair is \"full\" and \"empty\": where the enemy is present in force and where he is not. The Chinese has other words for strong and weak and uses them for something else."
+    },
+    {
+      "where": "Chapter X",
+      "phrase": "必戰可也",
+      "older": "\"then you must fight, even though the ruler forbid it\" (Giles)",
+      "lectio": "you may fight all the same",
+      "why": "The last two words mean \"it is permitted\". Sun Tzu gives the general leave to disobey. He does not order him to. Giles's \"must\" makes it a duty."
+    }
+  ],
+  "checked": "The received Chinese text of the thirteen chapters, from Chinese Wikisource, and Giles (1910) with his commentary set aside. The Chinese commentators were read only as Giles reports them. No modern translation was open during the draft. The bamboo-slip text found in 1972 was not used.",
+  "open": [
+    "The editor's own read of all thirteen chapters.",
+    "The ruling on Chapter I: \"The general who heeds my calculations\", with Giles, or \"If you heed my plans\", Sun Tzu speaking to the king about himself. The Chinese allows both.",
+    "Chapter XIII says foreknowledge \"cannot be proved by measurement\" and leaves the word bare. The commentators' explanation is in a note. The editor may want it clearer.",
+    "The style sheet gives one phrase for the three armies, \"the whole army\". Chapter VII rightly departs from it once, and the style sheet does not yet list the exception.",
+    "The Chinese text is not in the app yet. The edition was made from it, but a reader cannot set the two side by side."
+  ],
+  "seo": {
+    "title": "The Art of War by Sun Tzu: a modern English translation · Lectio",
+    "description": "Sun Tzu's thirteen chapters on winning at the least cost, in a new plain-English translation made from the Chinese, with Giles's beside it. Beta.",
+    "author_sameas": [
+      "https://en.wikipedia.org/wiki/Sun_Tzu",
+      "https://www.wikidata.org/wiki/Q37151"
+    ]
+  },
+  "related": [
+    "tao-te-ching",
+    "analects",
+    "the-prince"
+  ]
+}

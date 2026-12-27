@@ -998,7 +998,266 @@ def tao_te_ching():
     return work, [_modern_edition(work_id, "tao-te-ching", [edition]), edition], None
 
 
+# ---------------------------------------------------------------------------
+# Apology, Crito & Phaedo — Benjamin Jowett (3rd ed., 1892), three dialogues as one work
+# ---------------------------------------------------------------------------
+def _cut_at(text: str, *openings: str) -> list[str]:
+    """Split `text` into len(openings)+1 parts, each later part beginning at the paragraph
+    that opens with the given words. Raises if an opening is missing or is not a paragraph start."""
+    parts, rest = [], text
+    for o in openings:
+        i = rest.find("\n\n" + o)
+        if i < 0:
+            raise ValueError(f"section opening not found at a paragraph start: {o!r}")
+        parts.append(rest[:i].strip("\n"))
+        rest = rest[i:].strip("\n")
+    return parts + [rest]
+
+
+def apology_crito_phaedo():
+    work_id = "work.plato.apology-crito-phaedo"
+    edition_id = "edition.apology-crito-phaedo.jowett-1892"
+
+    def text_of(gid: int, start: str) -> str:
+        body = gutenberg.strip_boilerplate(gutenberg.fetch(gid))
+        body = re.split(r"\n\s*End of (?:the |this )?Project Gutenberg", body)[0]
+        i = body.find(start)
+        if i < 0:
+            raise ValueError(f"Jowett #{gid}: text start not found")
+        return body[i:].strip("\n")           # Jowett's introduction and the cast list are cut
+
+    apology = _cut_at(text_of(1656, "How you, O Athenians"),
+                      "There are many reasons why I am not grieved",
+                      "Not much time will be gained")
+    crito = [text_of(1657, "SOCRATES:  Why have you come at this hour")]
+    phaedo = _cut_at(text_of(1658, "ECHECRATES: Were you yourself"),
+                     "Cebes answered: I agree, Socrates",
+                     "Must we not, said Socrates, ask ourselves",
+                     "When Socrates had done speaking",
+                     "Thus much, said Socrates, of Harmonia",
+                     "But then, O my friends, he said, if the soul is really immortal")
+    labels = [("Apology · The Defense", "The Defense"),
+              ("Apology · The Counter-Penalty", "The Counter-Penalty"),
+              ("Apology · The Last Words", "The Last Words"),
+              ("Crito", "Crito"),
+              ("Phaedo · The Philosopher's Death", "The Philosopher's Death"),
+              ("Phaedo · Opposites and Recollection", "Opposites and Recollection"),
+              ("Phaedo · The Soul's Kinship", "The Soul's Kinship"),
+              ("Phaedo · Two Objections", "Two Objections"),
+              ("Phaedo · The Final Argument", "The Final Argument"),
+              ("Phaedo · The True Earth and the Death", "The True Earth and the Death")]
+    bodies = apology + crito + phaedo
+    if len(bodies) != 10:
+        raise ValueError(f"Apology, Crito & Phaedo: expected 10 sections, got {len(bodies)}")
+    sections = [
+        build_section(edition_id, f"book-{i:02d}", i, label, text, form="prose", title=title)
+        for i, ((label, title), text) in enumerate(zip(labels, bodies), start=1)
+    ]
+    edition = Edition(
+        id=edition_id, workId=work_id, kind="translation", language="en", form="prose",
+        translator="Benjamin Jowett", translatorYears="1817–1893", publishedYear=1892,
+        character="The Victorian Plato — Jowett's fluent, dignified Oxford English.",
+        overview=("Benjamin Jowett, Master of Balliol, gave the English-speaking world its Plato. "
+                  "His third edition of 1892 is fluent and dignified, and for a century it was "
+                  "the Plato most people read. It is free in places and Victorian throughout: "
+                  "Jowett writes \"God\" where Socrates says \"the god\". The Apology and Crito "
+                  "are printed whole; the Phaedo is divided here at the turns of its argument, "
+                  "so that it stands beside the Lectio Edition section by section."),
+        provenance=Provenance(source="gutenberg", rightsStatus="public_domain",
+                              rightsNote="US public domain; Jowett's translation, 3rd ed. 1892.",
+                              sourceUrl="https://www.gutenberg.org/ebooks/1656",
+                              sourceId="1656, 1657, 1658", retrievedDate="2026-11-17"),
+        sections=sections,
+    )
+    modern = _modern_edition(work_id, "apology-crito-phaedo", [edition])
+    work = Work(
+        id=work_id, title="Apology, Crito & Phaedo", author="Plato", originalLang="grc",
+        composed="399–387 BCE", type="philosophy", referenceScheme="stephanus",
+        defaultEditionId=modern.id, tradition="West",
+        blurb=("The trial and death of Socrates in three dialogues: his defense before the "
+               "court, his refusal to escape from prison, and his last conversation, on "
+               "whether the soul outlives the body, on the day he drank the hemlock."),
+        collections=["collection.harvard-classics"],
+    )
+    return work, [modern, edition], None
+
+
+# ---------------------------------------------------------------------------
+# The Golden Sayings of Epictetus — Hastings Crossley (1903)
+# ---------------------------------------------------------------------------
+def _roman_value(s: str) -> int:
+    vals = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    total = 0
+    for a, b in zip(s, s[1:] + " "):
+        total += -vals[a] if b in vals and vals[b] > vals[a] else vals[a]
+    return total
+
+
+def golden_sayings():
+    work_id = "work.epictetus.golden-sayings"
+    edition_id = "edition.golden-sayings.crossley-1903"
+    body = gutenberg.strip_boilerplate(gutenberg.fetch(871))
+    body = body[body.rfind("\n\nI\n\n"):] if body.count("\n\nI\n\n") == 2 else None
+    if body is None:
+        raise ValueError("Golden Sayings: could not find the first saying and first fragment")
+    # body now starts at fragment I; take the sayings from the first "I" instead.
+    whole = gutenberg.strip_boilerplate(gutenberg.fetch(871))
+    sayings_text = whole[whole.find("\n\nI\n\n"):whole.find("\n(APPENDIX A)\n", whole.find("\n\nI\n\n"))]
+    frag_text = body[:body.find("\nNote.—")]                      # Crossley's note is apparatus
+    hymn = whole[whole.find("The Hymn of Cleanthes", whole.find("\n(APPENDIX B)\n", whole.find("\n\nI\n\n"))):]
+    hymn = hymn[len("The Hymn of Cleanthes"):].strip("\n")
+
+    def numbered(text: str, expect: int) -> list[tuple[int, str]]:
+        """[(n, body)] for a run of sayings headed by a roman numeral on its own line."""
+        out = []
+        for blk in re.split(r"\n(?=[IVXLC]+[ \t]*\n)", "\n" + text.strip("\n")):
+            blk = blk.strip("\n")
+            if not blk:
+                continue
+            head, _, rest = blk.partition("\n")
+            n = _roman_value(head.strip())
+            if n != len(out) + 1:
+                raise ValueError(f"Golden Sayings: saying {head.strip()} out of order after {len(out)}")
+            # A saying is one paragraph in the Lectio; here Crossley's own paragraphs are kept,
+            # and the number leads the first, so the two editions can be read side by side.
+            out.append((n, f"{head.strip()}. " + rest.strip("\n")))
+        if len(out) != expect:
+            raise ValueError(f"Golden Sayings: expected {expect} sayings, got {len(out)}")
+        return out
+
+    sayings = numbered(sayings_text, 189)
+    fragments = numbered(frag_text, 24)
+    ranges = [(1, 25), (26, 52), (53, 68), (69, 83), (84, 109), (110, 135), (136, 157), (158, 189)]
+    sections = []
+    for i, (lo, hi) in enumerate(ranges, start=1):
+        text = "\n\n".join(t for n, t in sayings if lo <= n <= hi)
+        label = f"Sayings {sayings[lo-1][1].split('.')[0]}–{sayings[hi-1][1].split('.')[0]}"
+        sections.append(build_section(edition_id, f"book-{i:02d}", i, label, text, form="prose"))
+    sections.append(build_section(edition_id, "book-09", 9, "Fragments",
+                                  "\n\n".join(t for _, t in fragments), form="prose",
+                                  title="Fragments Attributed to Epictetus"))
+    sections.append(build_section(edition_id, "book-10", 10, "The Hymn of Cleanthes", hymn,
+                                  form="verse", title="The Hymn of Cleanthes"))
+    edition = Edition(
+        id=edition_id, workId=work_id, kind="translation", language="en", form="prose",
+        translator="Hastings Crossley", translatorYears=None, publishedYear=1903,
+        character="The Harvard Classics Epictetus — Crossley's selection, in biblical English.",
+        overview=("Hastings Crossley chose 189 passages from Arrian's record of Epictetus, added "
+                  "twenty-four fragments and the Hymn of Cleanthes, and put them into a "
+                  "deliberately scriptural English of \"thou\" and \"hath\". Charles Eliot "
+                  "reprinted the selection in the Harvard Classics in 1909, and it is how many "
+                  "readers first met the Stoic teacher. Crossley joins and trims passages freely; "
+                  "the Lectio Edition keeps his order and numbering and takes the words from "
+                  "the Greek."),
+        provenance=Provenance(source="gutenberg", rightsStatus="public_domain",
+                              rightsNote="US public domain; Crossley's selection and translation, 1903.",
+                              sourceUrl="https://www.gutenberg.org/ebooks/871",
+                              sourceId="871", retrievedDate="2026-11-17"),
+        sections=sections,
+    )
+    modern = _modern_edition(work_id, "golden-sayings", [edition])
+    work = Work(
+        id=work_id, title="The Golden Sayings", author="Epictetus", originalLang="grc",
+        composed="c. 108 CE", type="philosophy", referenceScheme="saying",
+        defaultEditionId=modern.id, tradition="West",
+        blurb=("The classroom talk of a freed slave who became the great Stoic teacher: what is "
+               "up to us and what is not, and how to be free while owning nothing. The book "
+               "Marcus Aurelius learned from."),
+        collections=["collection.harvard-classics"],
+    )
+    return work, [modern, edition], None
+
+
+# ---------------------------------------------------------------------------
+# The Art of War — Lionel Giles (1910), the text without his commentary
+# ---------------------------------------------------------------------------
+_GILES_SAYINGS = [26, 20, 18, 20, 23, 34, 37, 14, 45, 31, 68, 22, 27]
+
+
+def _giles_text(chapter: str, expect: int, name: str) -> str:
+    """One chapter of Giles with his bracketed commentary removed. Giles sets his notes and
+    his digest of the Chinese commentators in square brackets after each numbered saying,
+    often over several paragraphs. A paragraph is commentary from the one that opens with
+    "[" until the brackets close or the next numbered saying begins. The count and order of
+    the numbered sayings are checked."""
+    kept, depth, seen = [], 0, []
+    # A few sayings begin on the line after a note, with no blank line between.
+    chapter = re.sub(r"\n(?=\d{1,2}(?:, \d{1,2})?\.? [A-Z(_\"“])", "\n\n", chapter)
+    for blk in re.split(r"\n{2,}", chapter):
+        b = " ".join(blk.split())
+        if not b:
+            continue
+        m = re.match(r"^(\d+)(?:(?:, |-)(\d+))?\.? ", b)
+        if m and int(m.group(1)) != (seen[-1] + 1 if seen else 1):
+            m = None                             # a number inside a note, not the next saying
+        if m:
+            depth = 0                            # the next saying always ends a note
+        opens, closes = b.count("["), b.count("]")
+        if depth > 0 or b.startswith("[") or closes > opens:
+            depth = max(0, depth + opens - closes)   # his brackets nest and do not always balance
+            continue
+        b = re.sub(r"\s*\[[^\[\]]*\]", "", b).strip()      # a short note inside a saying
+        if not b:
+            continue
+        if m:
+            seen.extend(range(int(m.group(1)), int(m.group(2) or m.group(1)) + 1))
+        if kept and not m and b[0].islower():
+            kept[-1] += " " + b                  # a sentence a note had cut in two
+        else:
+            kept.append(b)
+    if seen != list(range(1, expect + 1)):
+        raise ValueError(f"Art of War {name}: expected sayings 1–{expect}, got "
+                         f"{len(seen)} ending at {seen[-1] if seen else 0}")
+    text = "\n\n".join(kept)
+    if "[" in text or "]" in text:
+        raise ValueError(f"Art of War {name}: commentary bracket left in the text")
+    return text
+
+
+def the_art_of_war():
+    work_id = "work.sun-tzu.the-art-of-war"
+    edition_id = "edition.the-art-of-war.giles-1910"
+    body = gutenberg.strip_boilerplate(gutenberg.fetch(132))
+    raw = gutenberg.split_sections(body, heading_re=r"^Chapter [IVX]+\. [A-ZŒ ]+[ \t]*$")
+    if len(raw) != 13:
+        raise ValueError(f"The Art of War: expected 13 chapters, got {len(raw)}")
+    sections = []
+    for i, (head, text) in enumerate(raw, start=1):
+        title = head.split(". ", 1)[1].strip().title().replace("Œ", "œ")
+        sections.append(build_section(
+            edition_id, f"book-{i:02d}", i, f"Chapter {_ROMAN[i-1]}",
+            _giles_text(text, _GILES_SAYINGS[i - 1], _ROMAN[i - 1]), form="prose", title=title))
+    edition = Edition(
+        id=edition_id, workId=work_id, kind="translation", language="en", form="prose",
+        translator="Lionel Giles", translatorYears="1875–1958", publishedYear=1910,
+        character="The first scholarly English Sun Tzu — Giles's exact Edwardian prose.",
+        overview=("Lionel Giles, keeper of Chinese books at the British Museum, made the first "
+                  "English Art of War that a scholar could trust, working from the Chinese with "
+                  "the traditional commentators at his elbow. He numbered the sayings himself and "
+                  "wrapped each in long notes. Those notes are his, not Sun Tzu's, and are left "
+                  "out here: this is his translation of the thirteen chapters alone."),
+        provenance=Provenance(source="gutenberg", rightsStatus="public_domain",
+                              rightsNote=("Public domain; Giles's translation, 1910 (Giles died "
+                                          "1958). His commentary is omitted."),
+                              sourceUrl="https://www.gutenberg.org/ebooks/132",
+                              sourceId="132", retrievedDate="2026-11-17"),
+        sections=sections,
+    )
+    modern = _modern_edition(work_id, "the-art-of-war", [edition])
+    work = Work(
+        id=work_id, title="The Art of War", author="Sun Tzu", originalLang="lzh",
+        composed="c. 500–400 BCE", type="philosophy", referenceScheme="chapter",
+        defaultEditionId=modern.id, tradition="East",
+        blurb=("Thirteen short chapters on winning: know the enemy and know yourself, strike "
+               "where he is empty, and count the cost before you march. The best victory is "
+               "the one that needs no battle."),
+        collections=["collection.eastern-canon"],
+    )
+    return work, [modern, edition], None
+
+
 RECIPES = [meditations, iliad, odyssey, aeneid, republic,
            nicomachean_ethics, the_prince, analects, confessions, hamlet, gilgamesh,
            divine_comedy, bible_mark, bible_genesis,
-           bhagavad_gita, dhammapada, tao_te_ching]
+           bhagavad_gita, dhammapada, tao_te_ching,
+           apology_crito_phaedo, the_art_of_war, golden_sayings]

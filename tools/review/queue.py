@@ -14,7 +14,8 @@ ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
 # The order works are read for release. Edit this list to steer the burn.
 ORDER = ["meditations", "iliad", "odyssey", "republic", "aeneid", "the-prince", "analects",
          "tao-te-ching", "dhammapada", "bhagavad-gita", "gilgamesh", "nicomachean-ethics",
-         "confessions", "divine-comedy", "hamlet", "bible-mark", "bible-genesis"]
+         "confessions", "divine-comedy", "hamlet", "bible-mark", "bible-genesis",
+         "apology-crito-phaedo", "the-art-of-war", "golden-sayings"]
 
 def slug_of(edition_id):
     return edition_id.split(".")[1]
@@ -52,6 +53,10 @@ def patched(slug):
     for f in glob.glob(os.path.join(ROOT, "review/*/%s/patch*.json" % slug)):
         for p in json.load(open(f)):
             done.add(int(p["section"]))
+    # A book corrected in drafts/ before it was ingested has no patch to apply: its
+    # applied.json lists the sections whose fixes are already in the text (see APPLIED*.md).
+    for f in glob.glob(os.path.join(ROOT, "review/*/%s/applied.json" % slug)):
+        done.update(int(n) for n in json.load(open(f)))
     return done
 
 def main():

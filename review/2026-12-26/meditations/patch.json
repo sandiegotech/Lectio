@@ -1,0 +1,26 @@
+[
+ {
+  "section": 3,
+  "seg": "seg-0011",
+  "severity": "low",
+  "old": "self-sufficiency, and the rest.",
+  "new": "self-sufficiency, and the rest?",
+  "why": "the change turned this into a direct question, but the sentence still ends with a period."
+ },
+ {
+  "section": 8,
+  "seg": "seg-0050",
+  "severity": "low",
+  "old": "to flee to for refuge and to be forever unassailable",
+  "new": "to flee to for refuge and so be forever unassailable",
+  "why": "\"and to be forever unassailable\" no longer attaches to anything after the new \"a man has nothing\"; the sentence does not parse."
+ },
+ {
+  "section": 8,
+  "seg": "seg-0003",
+  "severity": "low",
+  "old": "their causes, their substance, and their ruling minds",
+  "new": "their causes and their substance, and their ruling minds",
+  "why": "missing \"and\" in the list, so \"their ruling minds\" reads as a third item before the sentence breaks into a new clause."
+ }
+]

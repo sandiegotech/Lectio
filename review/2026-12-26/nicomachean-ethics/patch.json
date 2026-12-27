@@ -1,0 +1,34 @@
+[
+ {
+  "section": 2,
+  "seg": "seg-0026",
+  "severity": "low",
+  "old": "than pleasures: the mean is temperance",
+  "new": "than pleasures — the mean is temperance",
+  "why": "the aside opens with a dash but closes with a colon, leaving the dash orphaned."
+ },
+ {
+  "section": 3,
+  "seg": "seg-0040",
+  "severity": "low",
+  "old": "Next, temperance, which seems",
+  "new": "Next is temperance, which seems",
+  "why": "the sentence has no main verb."
+ },
+ {
+  "section": 7,
+  "seg": "seg-0005",
+  "severity": "low",
+  "old": "the weak-willed man yields against",
+  "new": "the weak-willed man acts against",
+  "why": "\"yields against\" is not a grammatical construction (one yields to, or acts against)."
+ },
+ {
+  "section": 9,
+  "seg": "seg-0004",
+  "severity": "low",
+  "old": "once they had it",
+  "new": "once he had it",
+  "why": "the first \"they\" is the Sophists, the second is the buyer, but it now reads as the Sophists too."
+ }
+]

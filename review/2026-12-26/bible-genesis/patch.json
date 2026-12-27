@@ -1,0 +1,18 @@
+[
+ {
+  "section": 10,
+  "seg": "seg-0004",
+  "severity": "low",
+  "old": "Shem, the older brother of Japheth, the father of all the sons of Eber.",
+  "new": "Shem, the father of all the sons of Eber and the older brother of Japheth.",
+  "why": "\"the father of all the sons of Eber\" now attaches to Japheth instead of Shem."
+ },
+ {
+  "section": 21,
+  "seg": "seg-0005",
+  "severity": "low",
+  "old": "and with the land where",
+  "new": "and to the land where",
+  "why": "\"show kindness to me and with the land\" does not parse; \"with\" is left over from the old wording \"keep faith with me and with the land\"."
+ }
+]

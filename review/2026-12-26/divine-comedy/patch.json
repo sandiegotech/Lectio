@@ -1,0 +1,18 @@
+[
+ {
+  "section": 81,
+  "seg": "seg-0027",
+  "severity": "low",
+  "old": "But Beatrice, so beautiful and smiling,\nappeared to me, that I must leave her",
+  "new": "But Beatrice appeared to me\nso beautiful and smiling that I must leave her",
+  "why": "\"so ... that\" is split by the old commas, so \"that I must leave her\" hangs loose and the sentence does not parse."
+ },
+ {
+  "section": 39,
+  "seg": "seg-0022",
+  "severity": "low",
+  "old": "so long as \"I cannot\" does not cut off \"I will.\"",
+  "new": "so long as 'I cannot' does not cut off 'I will.'",
+  "why": "double quotes nested inside a speech already in double quotes; \"I will.\" reads as closing the speech, which runs on into the next tercet. The edition uses single quotes inside speeches."
+ }
+]

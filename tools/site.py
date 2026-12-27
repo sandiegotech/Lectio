@@ -1137,7 +1137,7 @@ def sec_label(sec: dict) -> str:
 
 def sec_slug(sec: dict) -> str:
     out = []
-    for tok in re.findall(r"[a-z0-9]+", sec_label(sec).lower()):
+    for tok in re.findall(r"[a-z0-9]+", re.sub(r"['’]", "", sec_label(sec).lower())):
         n = _roman(tok)
         out.append(str(n) if n else tok)
     return "-".join(out)
@@ -1190,6 +1190,9 @@ def chapter_seo(b: dict, ch: dict) -> tuple[str, str]:
     if ch["title"]:
         cands += [f"{head}: {ch['title']} · Lectio Edition", f"{head}: {ch['title']} · Lectio"]
     cands += [f"{head} · Lectio modern {kind}", f"{head} · Lectio Edition", f"{head} · Lectio"]
+    if " · " in ch["label"]:          # the label names its own work (Phaedo · The Final Argument)
+        cands += [f"{ch['label']} · {person} · Lectio Edition", f"{ch['label']} · {person} · Lectio",
+                  f"{ch['label']} · Lectio"]
     seo_title = next((c for c in cands if len(c) <= 65), cands[-1])
     lead = f"{ch['label']} of {title}{' by ' + person if person else ''}, in plain modern English. "
     flat = " ".join(seg_text(g["text"]).replace("[", "").replace("]", "").split() and
@@ -1775,7 +1778,7 @@ def check(library: list[dict]) -> None:
         # words that must not appear
         low = raw.lower()
         for word in ("todo", "lorem", "human-reviewed", "download now"):
-            if word in low:
+            if re.search(r"\b%s\b" % re.escape(word), low):      # whole words: Aeantodorus is a name
                 bad(rel, f"contains {word!r}")
         if re.search(r'<a\b[^>]*>[^<]*App Store|App Store[^<]{0,80}<a\b|href="[^"]*apps\.apple\.com', raw):
             bad(rel, "'App Store' beside a link")

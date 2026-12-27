@@ -1,0 +1,10 @@
+[
+ {
+  "section": 7,
+  "seg": "seg-0004",
+  "severity": "low",
+  "old": "without sign, his track cannot",
+  "new": "without sign—his track cannot",
+  "why": "The change dropped the dash that closed the long opening phrase, so \"The one whose..., his track cannot be followed\" no longer parses."
+ }
+]

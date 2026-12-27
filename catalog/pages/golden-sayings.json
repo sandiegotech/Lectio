@@ -1,0 +1,102 @@
+{
+  "description": "The Lectio Edition of The Golden Sayings of Epictetus: Crossley's selection in plain current English made from the Greek, its opening, and its review record.",
+  "what": "A selection of 189 passages from Epictetus, who was born a slave, was freed, and taught philosophy in a small town in Greece. He wrote nothing. His student Arrian took down what he said in class. Hastings Crossley chose the passages in 1903 and added twenty-four fragments and a hymn by the earlier Stoic Cleanthes.",
+  "why_title": "A teacher talking should not sound like scripture.",
+  "why": [
+    "Many readers met Epictetus in Hastings Crossley's selection of 1903, which the Harvard Classics reprinted. Crossley wrote it in the English of the King James Bible: \"Thou art but a poor soul laden with a lifeless body.\" Epictetus was a teacher in a classroom. He asks short questions and gives shorter answers, and he is blunt.",
+    "Crossley also tidies. He writes \"God\" where the Greek names Zeus. He folds a rude word into a polite phrase. In several places he translates a corrected Greek text where the manuscripts say something harder.",
+    "The Lectio Edition keeps Crossley's selection, his order and his numbering, and takes the words from the Greek. Where he softened, it follows the Greek. Crossley stays in the app beside it."
+  ],
+  "choices_lede": "A style sheet was written before the first saying was drafted. These are its main rules. They agree with the Lectio Meditations, because Marcus Aurelius quotes this book and the two stand side by side.",
+  "choices": [
+    "Crossley decides which passage a saying is and where it begins and ends. The words come from Schenkl's Greek text of 1916. Where Crossley skipped, the edition skips, and prints no dots.",
+    "*Prohairesis*, the word the book turns on, is \"the will\". What we control is \"what lies within the will\", and the rest is \"outside the will\".",
+    "God is \"God\", the gods are \"the gods\", and Zeus is \"Zeus\". None stands in for another. The *daimon* is \"the divinity within\", the same words the Lectio Meditations uses.",
+    "One Greek word gets one English word. Epictetus strings together free, unhindered, unimpeded and uncompelled. Each is always the same word, in the order he has them.",
+    "His ways of addressing a student stay the same every time: \"Man,\", \"slave\", \"poor wretch\".",
+    "Nothing of Crossley's apparatus enters a saying: no brackets, notes, italics or headings. A name stays bare. What a reader needs to know goes in a note.",
+    "A line that Marcus also quotes is printed in the same words in both books. \"You are a little soul carrying around a corpse\" is one.",
+    "The Hymn of Cleanthes is given as four plain prose paragraphs, made from Cleanthes' Greek and not from Crossley's hexameters. Zeus is \"you\"."
+  ],
+  "divergences": [
+    {
+      "where": "Saying XI",
+      "phrase": "ἀκούσας ψόφον τῆς θυρίδος",
+      "older": "\"I heard a noise at the door\" (Crossley)",
+      "lectio": "I heard a noise at the window",
+      "why": "The Greek word is a window. Epictetus has just used the same word for the window where a man airs his fine clothes and tempts the thief."
+    },
+    {
+      "where": "Saying XXXVII",
+      "phrase": "ἐπίτροπον ἑκάστῳ παρέστησεν τὸν ἑκάστου δαίμονα",
+      "older": "\"Yet God hath placed by the side of each a man’s own Guardian Spirit\" (Crossley)",
+      "lectio": "he has set beside each man a guardian, the divinity within him",
+      "why": "The subject is Zeus, named in the sentence before. Crossley writes \"God\". The *daimon* is rendered as the Lectio Meditations renders it, and Epictetus says in the next breath that it is within."
+    },
+    {
+      "where": "Saying XLI",
+      "phrase": "φεύγεις δὲ δουλείαν, φυλάσσου τὸ δουλεύεσθαι",
+      "older": "\"You shun slavery—beware of enslaving others\" (Crossley)",
+      "lectio": "You avoid slavery: take care not to be served by slaves.",
+      "why": "The Greek verb is passive: to be slaved for. The maxim is against keeping slaves, not only against making them. It comes from a collection of maxims passed down under Epictetus's name and may not be his."
+    },
+    {
+      "where": "Saying LIV",
+      "phrase": "καὶ οὕτως κατέστρεψε τὸ πραγμάτιον",
+      "older": "\"And so he ended the case.\" (Crossley)",
+      "lectio": "And that is how he wrecked his case.",
+      "why": "The verb means to overturn. Epictetus tells the story against the man's bravado in court, not in praise of it."
+    },
+    {
+      "where": "Saying LXXVII",
+      "phrase": "ὡς τοὺς Διοσκόρους ἐν χειμῶνι οἱ πλέοντες",
+      "older": "\"call upon Him to aid thee, like a comrade that stands beside thee in the fight\" (Crossley)",
+      "lectio": "Call on him to help you and stand beside you, as sailors call on the Dioscuri in a storm.",
+      "why": "Crossley stopped in the middle of the sentence and made a soldier's image of it. The Greek comparison is the sailors' prayer to Castor and Pollux. The edition gives the sentence whole."
+    },
+    {
+      "where": "Saying CIII",
+      "phrase": "σκώφθητί ποτε, περίβλεψαι, ἐνσείσθητι",
+      "older": "\"at length think; look around thee; bestir thyself\" (Crossley)",
+      "lectio": "Let yourself be mocked for once; look around you; give yourself a shake",
+      "why": "The manuscripts say \"be jeered at\". A man who leaves the chorus and walks alone will be laughed at, and should let it happen. Crossley translated an old correction that reads \"consider\". Schenkl keeps the manuscripts and so does the edition."
+    },
+    {
+      "where": "Saying CXXX",
+      "phrase": "οὐκέτι οὖν ἔσομαι; οὐκ ἔσει· ἀλλ' ἄλλο τι, οὗ νῦν ὁ κόσμος χρείαν ἔχει",
+      "older": "\"Not so; thou wilt be; but something different, of which the World now hath need.\" (Crossley)",
+      "lectio": "\"So I will no longer exist?\" You will not; but something else will, which the universe now needs.",
+      "why": "Schenkl's text gives a flat no. Crossley follows a corrected text that turns it into survival in another form. Marcus Aurelius read the passage the hard way too."
+    },
+    {
+      "where": "Saying CLXXIII",
+      "phrase": "ἐπὶ πολὺ ἀποπατεῖν, ὀχεύειν",
+      "older": "\"long over other bodily functions\" (Crossley)",
+      "lectio": "spend a long time relieving yourself and making love",
+      "why": "Epictetus names two things and Crossley folded them into one polite phrase. The English is as plain as the edition's register allows. The Greek is blunter still."
+    }
+  ],
+  "checked": "Schenkl's Greek text (1916) and Crossley (1903). The Greek is not in the bundle. It was read from the Perseus files of Schenkl and a scan of his volume. Eighteen short paragraphs had no Greek to hand and were checked only against Crossley and George Long (1877). Two lines of the hymn were missing from the Greek copy used.",
+  "open": [
+    "The editor has not read it. No full read-aloud of the 217 paragraphs has been done.",
+    "Eighteen paragraphs were made without the Greek: Sayings LXII, LXV, XCVI, CXLIII, CLXXXI and CLXXXII, and twelve of the twenty-four fragments. Schenkl leaves them out as not Epictetus's. They were made from Crossley's English with Long's version as a second witness, about 330 words in all. They need Schweighäuser's Greek before the edition is called ready.",
+    "Lines 26 and 27 of the hymn were missing from the Greek copy used and were rendered from memory of the standard text. The reading behind \"without sense\" is unsettled. Both must be checked against a full text. Lines 4 and 14 rest on editors' repairs to a damaged manuscript.",
+    "Saying LXXXIII says \"free will\" to match the Lectio Meditations, which quotes the same line. The Greek does not say \"free\", and everywhere else this book says \"the will\". The editor has to decide which book changes.",
+    "In Sayings XII, XCVII and CXXXIII the edition finishes a Greek sentence that Crossley cut short, and in LIX it restores three questions he skipped. The style sheet says to skip where he skipped. Either these are trimmed or the rule is widened.",
+    "The note on Saying IV names the scholars behind two ways of filling a gap in the Greek. Those names were not verified.",
+    "Crossley's death date was not checked. The 1903 book is in the public domain in the United States. No claim is made yet for other countries."
+  ],
+  "seo": {
+    "title": "The Golden Sayings of Epictetus in modern English · Lectio",
+    "description": "Crossley's selection of Epictetus in a new plain-English edition made from the Greek, with his 1903 translation beside it. Beta.",
+    "author_sameas": [
+      "https://en.wikipedia.org/wiki/Epictetus",
+      "https://www.wikidata.org/wiki/Q183144"
+    ]
+  },
+  "related": [
+    "meditations",
+    "nicomachean-ethics",
+    "tao-te-ching"
+  ]
+}

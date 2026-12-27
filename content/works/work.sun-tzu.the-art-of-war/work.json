@@ -1,0 +1,19 @@
+{
+  "id": "work.sun-tzu.the-art-of-war",
+  "title": "The Art of War",
+  "author": "Sun Tzu",
+  "originalLang": "lzh",
+  "composed": "c. 500–400 BCE",
+  "type": "philosophy",
+  "referenceScheme": "chapter",
+  "defaultEditionId": "edition.the-art-of-war.lectio-modern",
+  "blurb": "Thirteen short chapters on winning: know the enemy and know yourself, strike where he is empty, and count the cost before you march. The best victory is the one that needs no battle.",
+  "tradition": "East",
+  "collections": [
+    "collection.eastern-canon"
+  ],
+  "editionIds": [
+    "edition.the-art-of-war.lectio-modern",
+    "edition.the-art-of-war.giles-1910"
+  ]
+}

@@ -32,6 +32,16 @@
       "workId": "work.augustine.confessions",
       "note": "",
       "part": ""
+    },
+    {
+      "workId": "work.plato.apology-crito-phaedo",
+      "note": "",
+      "part": ""
+    },
+    {
+      "workId": "work.epictetus.golden-sayings",
+      "note": "",
+      "part": ""
     }
   ],
   "planned": [
@@ -64,26 +74,6 @@
       "tradition": "West",
       "cover": "collections/book-covers/lectio-penn-fruits-of-solitude.jpg",
       "originalCover": "collections/book-covers/harvard-classics-red-penn-fruits-of-solitude.jpg"
-    },
-    {
-      "title": "Apology, Crito & Phaedo",
-      "author": "Plato",
-      "era": "399–387 BCE",
-      "part": "",
-      "note": "The trial, imprisonment, and death of Socrates — the founding drama of the examined life.",
-      "tradition": "West",
-      "cover": "collections/book-covers/lectio-plato-apology-crito-phaedo.jpg",
-      "originalCover": "collections/book-covers/harvard-classics-red-plato-apology-crito-phaedo.jpg"
-    },
-    {
-      "title": "The Golden Sayings",
-      "author": "Epictetus",
-      "era": "108 CE",
-      "part": "",
-      "note": "The Stoic handbook of the slave-philosopher: master what is yours, accept what is not.",
-      "tradition": "West",
-      "cover": "collections/book-covers/lectio-epictetus-golden-sayings.jpg",
-      "originalCover": "collections/book-covers/harvard-classics-red-epictetus-golden-sayings.jpg"
     },
     {
       "title": "Essays, Civil and Moral",

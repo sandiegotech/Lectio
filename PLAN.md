@@ -17,8 +17,8 @@ edition that has been checked against its sources, with the older translations o
 Nothing in it is a placeholder or a pointer to something unreleased. A new book appears
 every week.
 
-**When.** As soon as Apple approves SDIT's developer account and the launch editions are
-fixed. Nothing else is in the way.
+**When.** Monday, 2027-01-18 (set 2026-12-26; see "The launch" below). Apple approved SDIT's
+developer account on 2026-12-23 and build 1.0 (1) is on TestFlight.
 
 ### Decided (2026-11-17)
 
@@ -51,10 +51,10 @@ fixed. Nothing else is in the way.
    other: the Homer uses typographic quotes, most others straight. Rule: typographic quotes
    and apostrophes, closed-up em dashes, American spelling, in every Lectio edition. One
    scripted pass, then rebuild.
-3. **Finish the launch shelf.** Genesis 35–50, *The Art of War*, Epictetus and Plato's
-   *Apology, Crito & Phaedo* are drafted in `drafts/`. Each needs ingest, integration and its
-   review before it joins the shelf. Genesis is held out of the app until then. The three
-   Eastern works have interim covers taken from the shelf art; give them proper masters.
+3. **Finish the launch shelf.** Done 2026-12-26: *The Art of War*, *The Golden Sayings* and
+   *Apology, Crito & Phaedo* are ingested and Genesis is complete, so the shelf is 20
+   (`review/2026-12-26/RUN.md`). Still owed: proper cover masters for these three and the
+   three Eastern works, which carry interim covers taken from the shelf art.
 4. **Store side**, the day Apple approves:
    - team id into `app/project.yml`; register the bundle id; create the app record
    - privacy policy and support pages on sandiegotech.org (both URLs are required)
@@ -63,6 +63,24 @@ fixed. Nothing else is in the way.
    - review note: books appear on their release dates; say so plainly
 5. **TestFlight** for a week with a handful of readers, on the smallest iPhone as well.
 6. **Submit.**
+
+### The launch (set 2026-12-26)
+
+Twenty books, on Monday 2027-01-18. Every edition carries a beta mark until the editor has
+read it and approved it; Meditations is read first, because it is the book a new reader sees.
+
+| When | What | Who |
+|---|---|---|
+| to Jan 3 | Use the app and send notes. Read and approve Meditations. | editor |
+| to Jan 3 | Store listing, screenshots, privacy answers, the beta mark in the app. | Claude |
+| by Jan 3 | Apple's free apps agreement, EU trader status, age rating answers. | editor |
+| Jan 4–10 | Fixes from the review; build 2; a few readers on TestFlight, one small iPhone. | both |
+| Mon Jan 11 | Submit, set to manual release. | editor |
+| Jan 11–17 | Apple's review. One rejection fits in this week. | Apple |
+| Mon Jan 18 | Release. The site and the newsletter announce it. | editor |
+
+Before any build goes to Apple: `python3 -m pipeline.build`, `python3 tools/review/gate.py`,
+`python3 tools/site.py --check`, then `tools/appstore_build.sh --upload`.
 
 ### Not in V1
 
@@ -142,8 +160,9 @@ in release order. It holds only what a person decides: the order, the release da
 the editor has approved it, and its print record. `tools/release.py` reads the rest from the
 repo and writes `catalog/RELEASES.md`.
 
-**Launch**: 20 books. **Then one book every Monday**, from 2027-01-04, announced in the
-newsletter. The first twelve weeks are dated; the rest of the register follows in order.
+**Launch**: 20 books, 2027-01-18. **Then one book every Monday**, from 2027-02-15, announced
+in the newsletter. The first twelve weeks are dated (to 2027-05-03); the rest of the register
+follows in order.
 Short works come first so the weekly rhythm is real before the long ones are attempted.
 
 **How a book gets out.** The bundle carries each work's release date; the app shows the work
@@ -168,8 +187,21 @@ The newsletter piece is short: what the book is, why read it now, one passage fr
 Lectio edition, the link. It is drafted from the book's own introduction and divergence notes
 (`internal/daily/draft.py`), and the editor rewrites it in his own voice.
 
-**Being four weeks ahead is the whole discipline.** Twenty at launch plus twelve dated means
-the first book that has to be drafted from scratch on a deadline is due in January.
+**Being four weeks ahead is the whole discipline.** None of the twelve dated books is drafted
+yet (2026-12-26), so the first, *The Rubaiyat*, has seven weeks. Each book moves through the
+same four steps, counted back from its Monday:
+
+| Weeks before | Step | Who |
+|---|---|---|
+| 6 | Sources and style sheet; draft from the original | burn run |
+| 5 | Review against the sources; fixes checked and applied; the gate passes | burn run |
+| 3 | The editor reads it and approves it | editor |
+| 2 | It goes into the month's app update (until 1.1), its page is built | Claude |
+| 0 | It appears in the app; the page and the newsletter go out | editor |
+
+The first four (to 2027-03-08) must be approved before the February 15 date is announced.
+If the editor's hour a week cannot be kept, change to a book every two weeks before
+announcing, not after.
 
 ### The Bible: its own track (decided 2026-12-26)
 

@@ -1,0 +1,19 @@
+{
+  "id": "work.epictetus.golden-sayings",
+  "title": "The Golden Sayings",
+  "author": "Epictetus",
+  "originalLang": "grc",
+  "composed": "c. 108 CE",
+  "type": "philosophy",
+  "referenceScheme": "saying",
+  "defaultEditionId": "edition.golden-sayings.lectio-modern",
+  "blurb": "The classroom talk of a freed slave who became the great Stoic teacher: what is up to us and what is not, and how to be free while owning nothing. The book Marcus Aurelius learned from.",
+  "tradition": "West",
+  "collections": [
+    "collection.harvard-classics"
+  ],
+  "editionIds": [
+    "edition.golden-sayings.lectio-modern",
+    "edition.golden-sayings.crossley-1903"
+  ]
+}

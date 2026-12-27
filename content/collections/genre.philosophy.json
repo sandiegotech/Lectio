@@ -29,6 +29,16 @@
       "workId": "work.laozi.tao-te-ching",
       "note": "",
       "part": ""
+    },
+    {
+      "workId": "work.plato.apology-crito-phaedo",
+      "note": "",
+      "part": ""
+    },
+    {
+      "workId": "work.epictetus.golden-sayings",
+      "note": "",
+      "part": ""
     }
   ],
   "planned": [
@@ -249,26 +259,6 @@
       "cover": "collections/book-covers/lectio-the-second-sex.jpg",
       "rights": "in-copyright",
       "opens": 2045
-    },
-    {
-      "title": "Apology, Crito & Phaedo",
-      "author": "Plato",
-      "era": "399–387 BCE",
-      "part": "",
-      "note": "The trial, imprisonment, and death of Socrates — the founding drama of the examined life.",
-      "tradition": "West",
-      "cover": "collections/book-covers/lectio-plato-apology-crito-phaedo.jpg",
-      "originalCover": "collections/book-covers/harvard-classics-red-plato-apology-crito-phaedo.jpg"
-    },
-    {
-      "title": "The Golden Sayings",
-      "author": "Epictetus",
-      "era": "108 CE",
-      "part": "",
-      "note": "The Stoic handbook of the slave-philosopher: master what is yours, accept what is not.",
-      "tradition": "West",
-      "cover": "collections/book-covers/lectio-epictetus-golden-sayings.jpg",
-      "originalCover": "collections/book-covers/harvard-classics-red-epictetus-golden-sayings.jpg"
     },
     {
       "title": "On Friendship & On Old Age",

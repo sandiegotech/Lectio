@@ -5,7 +5,7 @@
     {
       "id": "collection.lectio",
       "title": "The Lectio Collection",
-      "checksum": "5a1eb49a24d6eb20"
+      "checksum": "dabe87d54e5b4eb3"
     },
     {
       "id": "collection.great-books",
@@ -15,12 +15,12 @@
     {
       "id": "collection.eastern-canon",
       "title": "Great Books of the Eastern World",
-      "checksum": "877d4415428fc35b"
+      "checksum": "1510f8251975b077"
     },
     {
       "id": "collection.harvard-classics",
       "title": "The Harvard Classics",
-      "checksum": "86df655b427f6d9c"
+      "checksum": "8288560ac5541ca7"
     },
     {
       "id": "collection.beyond",
@@ -40,7 +40,7 @@
     {
       "id": "genre.philosophy",
       "title": "Philosophy",
-      "checksum": "1617a8afe88023c9"
+      "checksum": "fb7c5b17f62beea2"
     },
     {
       "id": "genre.history-biography",
@@ -55,7 +55,7 @@
     {
       "id": "genre.politics-economics",
       "title": "Politics & Economics",
-      "checksum": "12a6df283f2d0753"
+      "checksum": "ab5e2ad0abca1acb"
     },
     {
       "id": "genre.fiction",
@@ -97,7 +97,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "b6fcea0f786e7ab3"
+          "checksum": "655ccb8f9276e78a"
         },
         {
           "id": "edition.meditations.long-1862",
@@ -191,7 +191,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "79bebca260da279e"
+          "checksum": "315aacae86f9d6ac"
         },
         {
           "id": "edition.odyssey.butler-1900",
@@ -257,7 +257,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "61cf613163e120eb"
+          "checksum": "f935e67fdd62157e"
         },
         {
           "id": "edition.republic.jowett-1871",
@@ -289,7 +289,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "5a3ee88346ca1e12"
+          "checksum": "010512ef77a11eb4"
         },
         {
           "id": "edition.nicomachean-ethics.chase-1911",
@@ -387,7 +387,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "ca826fa32ed0dd5a"
+          "checksum": "06828fd767a082c0"
         },
         {
           "id": "edition.confessions.pusey-1838",
@@ -451,7 +451,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "bf5009dbdadd4a4e"
+          "checksum": "f750576d8f66f3ec"
         }
       ],
       "hasAlignment": false,
@@ -474,7 +474,7 @@
           "form": "verse",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "41109060ae774e8e"
+          "checksum": "a9ab15107b9f29e9"
         },
         {
           "id": "edition.divine-comedy.longfellow-1867",
@@ -541,7 +541,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "cd9aedd3db113548"
+          "checksum": "02d881c6999571b3"
         },
         {
           "id": "edition.bible-genesis.kjv-1611",
@@ -605,7 +605,7 @@
           "form": "prose",
           "kind": "modern",
           "character": "Plain modern English — the sense of the original, made to read with ease today.",
-          "checksum": "55c84e758608bd48"
+          "checksum": "1a4a2ae3a52aae53"
         },
         {
           "id": "edition.dhammapada.muller-1881",
@@ -651,6 +651,102 @@
       ],
       "hasAlignment": true,
       "checksum": "865274ced8c7b1ea"
+    },
+    {
+      "id": "work.plato.apology-crito-phaedo",
+      "title": "Apology, Crito & Phaedo",
+      "author": "Plato",
+      "referenceScheme": "stephanus",
+      "defaultEditionId": "edition.apology-crito-phaedo.lectio-modern",
+      "collections": [
+        "collection.harvard-classics"
+      ],
+      "editions": [
+        {
+          "id": "edition.apology-crito-phaedo.lectio-modern",
+          "translator": null,
+          "publishedYear": null,
+          "form": "prose",
+          "kind": "modern",
+          "character": "Plain modern English — the sense of the original, made to read with ease today.",
+          "checksum": "25593e666c322fc6"
+        },
+        {
+          "id": "edition.apology-crito-phaedo.jowett-1892",
+          "translator": "Benjamin Jowett",
+          "publishedYear": 1892,
+          "form": "prose",
+          "kind": "translation",
+          "character": "The Victorian Plato — Jowett's fluent, dignified Oxford English.",
+          "checksum": "3ba264cf7a1a788c"
+        }
+      ],
+      "hasAlignment": true,
+      "checksum": "0cb34c62063eb177"
+    },
+    {
+      "id": "work.sun-tzu.the-art-of-war",
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "referenceScheme": "chapter",
+      "defaultEditionId": "edition.the-art-of-war.lectio-modern",
+      "collections": [
+        "collection.eastern-canon"
+      ],
+      "editions": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern",
+          "translator": null,
+          "publishedYear": null,
+          "form": "prose",
+          "kind": "modern",
+          "character": "Plain modern English — the sense of the original, made to read with ease today.",
+          "checksum": "976a56b9ce2132dc"
+        },
+        {
+          "id": "edition.the-art-of-war.giles-1910",
+          "translator": "Lionel Giles",
+          "publishedYear": 1910,
+          "form": "prose",
+          "kind": "translation",
+          "character": "The first scholarly English Sun Tzu — Giles's exact Edwardian prose.",
+          "checksum": "2686c04c0c33a99c"
+        }
+      ],
+      "hasAlignment": true,
+      "checksum": "a3d39eb9c652a97c"
+    },
+    {
+      "id": "work.epictetus.golden-sayings",
+      "title": "The Golden Sayings",
+      "author": "Epictetus",
+      "referenceScheme": "saying",
+      "defaultEditionId": "edition.golden-sayings.lectio-modern",
+      "collections": [
+        "collection.harvard-classics"
+      ],
+      "editions": [
+        {
+          "id": "edition.golden-sayings.lectio-modern",
+          "translator": null,
+          "publishedYear": null,
+          "form": "prose",
+          "kind": "modern",
+          "character": "Plain modern English — the sense of the original, made to read with ease today.",
+          "checksum": "adc961a0a484b083"
+        },
+        {
+          "id": "edition.golden-sayings.crossley-1903",
+          "translator": "Hastings Crossley",
+          "publishedYear": 1903,
+          "form": "prose",
+          "kind": "translation",
+          "character": "The Harvard Classics Epictetus — Crossley's selection, in biblical English.",
+          "checksum": "e5eaf1f8943e68cd"
+        }
+      ],
+      "hasAlignment": true,
+      "checksum": "2a59f1babc835317"
     }
   ],
   "dictionaries": []

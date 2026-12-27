@@ -32,6 +32,11 @@
       "workId": "work.laozi.tao-te-ching",
       "note": "",
       "part": ""
+    },
+    {
+      "workId": "work.sun-tzu.the-art-of-war",
+      "note": "",
+      "part": ""
     }
   ],
   "planned": [
@@ -205,15 +210,6 @@
       "note": "The Book of Changes — the oracle and cosmology at the root of Chinese thought.",
       "tradition": "East",
       "cover": "collections/book-covers/eastern-i-ching.jpg"
-    },
-    {
-      "title": "The Art of War",
-      "author": "Sun Tzu",
-      "era": "500–401 BCE",
-      "part": "China",
-      "note": "Thirteen chapters: the supreme excellence is to win without fighting, and every battle is decided before it is joined.",
-      "tradition": "East",
-      "cover": "collections/book-covers/eastern-art-of-war.jpg"
     },
     {
       "title": "The Mozi",

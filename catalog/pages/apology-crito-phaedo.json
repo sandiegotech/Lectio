@@ -1,0 +1,101 @@
+{
+  "description": "The Lectio Edition of Plato's Apology, Crito and Phaedo: the trial and death of Socrates in plain current English made from the Greek, with its opening, its choices, and its review record.",
+  "what": "Three dialogues by Plato about one event. In 399 BCE Athens tried Socrates, then seventy, and sentenced him to death. In the Apology he defends himself. In the Crito a friend offers him an escape and he refuses it. In the Phaedo he spends his last day arguing that the soul does not die, and then drinks the poison.",
+  "why_title": "Socrates says \"the god\". The old translation says \"God\".",
+  "why": [
+    "Benjamin Jowett's translation of 1892 is the one most people have read free. It is fluent and Victorian. Socrates addresses the court as \"O Athenians\", and wherever Plato writes \"the god\" Jowett prints \"God\". He adds words of his own: the Crito ends with Socrates leaving \"to fulfil the will of God\", which is not in the Greek.",
+    "The Greek is plainer than that. The god of the Apology is Apollo at Delphi. The last words of Socrates are a small debt and an order to pay it. Plato does not explain them, and he does not raise his voice at the death.",
+    "The Lectio Edition was made from Burnet's Greek text, with Jowett as a check on the meaning. It prints nothing Plato did not write and leaves out nothing he did. Jowett stays in the app beside it."
+  ],
+  "choices_lede": "A style sheet was written before the first section. These are the rules a reader will notice.",
+  "choices": [
+    "Nothing is added to Plato's sentence: no brackets, no gloss after a name, no moral. Nothing is left out either, down to the small words, the \"perhaps\" and the \"I think\".",
+    "It is \"the god\" and \"the gods\", never \"God\". The oaths stay Greek: by Zeus, by the dog, by Hera.",
+    "One English word for each key term, the same every time. *Psyche* is \"soul\". *Arete* is \"virtue\". *Sophrosyne* is \"self-command\", as in the Lectio *Republic*. *Eidos* is \"form\", in lower case.",
+    "The court is \"judges\" and \"the court\", not a jury. Socrates calls them \"men of Athens\" all through the trial. He calls them \"judges\" only at the end, and only those who voted to acquit him.",
+    "Speech is set without quotation marks, as in the *Republic*. The Crito, which is direct drama, names each speaker. The Apology is not contracted, because it is a speech to a court. Short exchanges of talk are.",
+    "The poison is \"the poison\". Plato never names it, so the edition does not either.",
+    "The close of the Apology and the death scene are translated as nearly word for word as English allows, in Plato's order, with nothing heightened.",
+    "Names of institutions stay as they are, with no explanation: the Council, the Eleven, the Thirty, the Prytaneum."
+  ],
+  "divergences": [
+    {
+      "where": "Apology 24b–c",
+      "phrase": "ἕτερα δὲ δαιμόνια καινά",
+      "older": "\"but has other new divinities of his own\" (Jowett)",
+      "lectio": "but in other, new divine things",
+      "why": "*Daimonia* is a neuter adjective, divine things. It is not a word for gods. Kept loose, it lets the questioning of Meletus work in English as it does in Greek: whoever believes in divine doings must believe in divine beings."
+    },
+    {
+      "where": "Apology 38a",
+      "phrase": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ",
+      "older": "\"the unexamined life is not worth living\" (Jowett)",
+      "lectio": "the unexamined life is not worth living for a human being",
+      "why": "Jowett's famous wording is kept, and the last word he dropped is put back. The claim is about what a human life is."
+    },
+    {
+      "where": "Apology 40a",
+      "phrase": "ὦ ἄνδρες δικασταί",
+      "older": "\"O my judges—for you I may truly call judges\" (Jowett)",
+      "lectio": "judges — and in calling you judges I would be calling you by your right name",
+      "why": "Until now Socrates has said \"men of Athens\" and never \"judges\", the usual address to a court. He gives the title only here, to those who voted to acquit. The edition keeps the two addresses apart so the moment can be seen."
+    },
+    {
+      "where": "Apology 42a",
+      "phrase": "ἄδηλον παντὶ πλὴν ἢ τῷ θεῷ",
+      "older": "\"Which is better God only knows.\" (Jowett)",
+      "lectio": "Which of us goes to the better thing is clear to no one but the god.",
+      "why": "Jowett's close is an English idiom and a Christian one. The Greek says it is unclear to everyone except the god, the one who has stood behind the whole speech. The edition keeps the order, with the god last."
+    },
+    {
+      "where": "Crito 49c",
+      "phrase": "οὔτε ἄρα ἀνταδικεῖν δεῖ οὔτε κακῶς ποιεῖν οὐδένα ἀνθρώπων",
+      "older": "\"Then we ought not to retaliate or render evil for evil to any one, whatever evil we may have suffered from him.\" (Jowett)",
+      "lectio": "Then one must not do wrong in return, or do harm to any human being, whatever one suffers at their hands.",
+      "why": "\"Render evil for evil\" borrows the wording of the New Testament. Plato has two plain verbs, built on the verbs of the steps before. The edition repeats them so the argument can be followed link by link."
+    },
+    {
+      "where": "Phaedo 85e–86a",
+      "phrase": "ἡ μὲν ἁρμονία ἀόρατον καὶ ἀσώματον",
+      "older": "\"harmony is a thing invisible, incorporeal, perfect, divine, existing in the lyre which is harmonized\" (Jowett)",
+      "lectio": "the attunement is something invisible and bodiless and altogether beautiful and divine in the tuned lyre",
+      "why": "*Harmonia* is not chords sounding together. It is the tuning of the strings. The edition says \"attunement\" and \"tuned\" throughout, so the reply to Simmias reads as an argument about the same thing."
+    },
+    {
+      "where": "Phaedo 117e",
+      "phrase": "ἐν εὐφημίᾳ χρὴ τελευτᾶν",
+      "older": "\"a man should die in peace\" (Jowett)",
+      "lectio": "a man should die in reverent silence",
+      "why": "*Euphemia* is the hush kept at a sacrifice, when nothing ill-omened may be said. Socrates is not asking for calm. He is treating his death as a rite."
+    },
+    {
+      "where": "Phaedo 118a",
+      "phrase": "τῷ Ἀσκληπιῷ ὀφείλομεν ἀλεκτρυόνα· ἀλλὰ ἀπόδοτε καὶ μὴ ἀμελήσητε",
+      "older": "\"Crito, I owe a cock to Asclepius; will you remember to pay the debt?\" (Jowett)",
+      "lectio": "Crito, we owe a cock to Asclepius. Pay it, and do not neglect it.",
+      "why": "The verbs are plural: we owe, and pay it, said to all of them. Jowett makes the debt Socrates' own and turns the order into a request. What Socrates means by it the Greek does not say, and the edition does not say either."
+    }
+  ],
+  "checked": "Burnet's Greek text (Oxford, 1900), from the Perseus Digital Library, and Jowett (1892). A second reader checked all ten sections against the Greek. It graded one A and nine B, and fifty-five fixes were applied.",
+  "open": [
+    "The editor's own read of all three dialogues.",
+    "Burnet's brackets. He marks some words as not Plato's. From Phaedo 78b on, the edition leaves them out, at seven places. Before that it follows no one policy, and three passages (Apology 40a, Crito 52b, Phaedo 72e) have not been checked against the printed page.",
+    "Two of those omissions change the meaning, at Phaedo 100d–e and 115a. They should be looked at again if the edition ever follows a later Greek text.",
+    "Contractions in the questioning of Meletus. The style sheet allows them only in the short questions and answers. The draft also has them in Socrates' longer turns there. Either the rule is widened or those turns are changed.",
+    "Phaedo 94e: Simmias answers \"I think so\" to a two-sided question, and it is not plain which side he agrees with. The Greek is just as loose. Jowett recasts the question. It was left.",
+    "The review proposed changes to the style sheet that have not been ruled on: \"kind\" for *eidos* where it is not a form, and \"released\" in the prison image."
+  ],
+  "seo": {
+    "title": "Plato's Apology, Crito and Phaedo: a modern translation · Lectio",
+    "description": "Plato's three dialogues on the trial and death of Socrates, in a new plain-English translation made from the Greek, with Jowett's beside it. Beta.",
+    "author_sameas": [
+      "https://en.wikipedia.org/wiki/Plato",
+      "https://www.wikidata.org/wiki/Q859"
+    ]
+  },
+  "related": [
+    "republic",
+    "nicomachean-ethics",
+    "meditations"
+  ]
+}

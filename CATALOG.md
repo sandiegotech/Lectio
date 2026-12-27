@@ -2,7 +2,7 @@
 
 _Generated from the content bundle by `tools/catalog.py` — regenerate after any build._
 
-**17 works ingested** · **17/17 with covers** · **17/17 with a complete Lectio edition**
+**20 works ingested** · **20/20 with covers** · **20/20 with a complete Lectio edition**
 
 > Lectio (Vernacular) editions are first-pass **drafts pending human review** (BIBLE non-negotiable). The *Translated* column is the model + date that produced each one — revise when it predates the current translation method.
 
@@ -17,14 +17,17 @@ _Generated from the content bundle by `tools/catalog.py` — regenerate after an
 | The Analects | Confucius | East | ✅ | ✅ 20 books | Fable 5 · 2026-07-07 | Lectio |
 | The Divine Comedy | Dante Alighieri | West | ✅ | ✅ 100 cantos | Opus 4.8 · 2026-06-24 | Lectio |
 | The Dhammapada | Early Buddhist tradition | East | ✅ | ✅ 26 chapters | Opus 4.8 · 2026-06-26 | Lectio |
+| The Golden Sayings | Epictetus | West | ✅ | ✅ 10 sections | claude-fable-5-2 · 2026-11-17 | Lectio |
 | The Epic of Gilgamesh | Anonymous · Sumer & Akkad | East | ✅ | ✅ 11 tablets | Opus 4.8 · 2026-06-23 | Lectio |
 | The Iliad | Homer | West | ✅ | ✅ 24 books | Opus 4.8 · 2026-06-15 | Lectio |
 | The Odyssey | Homer | West | ✅ | ✅ 24 books | Opus 4.8 · 2026-06-16 | Lectio |
 | The Tao Te Ching | Laozi | East | ✅ | ✅ 81 chapters | Opus 4.8 · 2026-06-27 | Lectio |
 | The Prince | Niccolò Machiavelli | West | ✅ | ✅ 26 chapters | Fable 5 · 2026-07-07 | Lectio |
 | Meditations | Marcus Aurelius | West | ✅ | ✅ 12 books | Opus 4.8 · 2026-06-15 | Lectio |
+| Apology, Crito & Phaedo | Plato | West | ✅ | ✅ 10 sections | claude-fable-5-2 · 2026-11-17 | Lectio |
 | The Republic | Plato | West | ✅ | ✅ 10 books | Fable 5 · 2026-07-07 | Lectio |
 | Hamlet | William Shakespeare | West | ✅ | ✅ 5 acts | Opus 4.8 · 2026-06-24 | original |
+| The Art of War | Sun Tzu | East | ✅ | ✅ 13 chapters | claude-fable-5-2 · 2026-11-17 | Lectio |
 | The Aeneid | Virgil | West | ✅ | ✅ 12 books | Opus 4.8 · 2026-06-16 | Lectio |
 | The Bhagavad Gita |  | East | ✅ | ✅ 18 chapters | Opus 4.8 · 2026-06-26 | Lectio |
 
@@ -67,6 +70,10 @@ _Generated from the content bundle by `tools/catalog.py` — regenerate after an
   - **Lectio (Vernacular)** — Opus 4.8, 2026-06-26; base: `muller-1881` — 26 chapters
   - F. Max Müller 1881 — 26 chapters
 
+**The Golden Sayings** · `work.epictetus.golden-sayings`
+  - **Lectio (Vernacular)** — claude-fable-5-2, 2026-11-17; base: `crossley-1903` — 10 sections
+  - Hastings Crossley 1903 — 10 sections
+
 **The Epic of Gilgamesh** · `work.gilgamesh`
   - **Lectio (Vernacular)** — Opus 4.8, 2026-06-23 — 11 tablets
 
@@ -93,6 +100,10 @@ _Generated from the content bundle by `tools/catalog.py` — regenerate after an
   - George Long 1862 — 12 books
   - Original (grc) — 12 books
 
+**Apology, Crito & Phaedo** · `work.plato.apology-crito-phaedo`
+  - **Lectio (Vernacular)** — claude-fable-5-2, 2026-11-17; base: `jowett-1892` — 10 sections
+  - Benjamin Jowett 1892 — 10 sections
+
 **The Republic** · `work.plato.republic`
   - **Lectio (Vernacular)** — Fable 5, 2026-07-07; base: `jowett-1871` — 10 books
   - Benjamin Jowett 1871 — 10 books
@@ -100,6 +111,10 @@ _Generated from the content bundle by `tools/catalog.py` — regenerate after an
 **Hamlet** · `work.shakespeare.hamlet`
   - **Lectio (Vernacular)** — Opus 4.8, 2026-06-24; base: `original` — 5 acts
   - Original (en) — 5 acts
+
+**The Art of War** · `work.sun-tzu.the-art-of-war`
+  - **Lectio (Vernacular)** — claude-fable-5-2, 2026-11-17; base: `giles-1910` — 13 chapters
+  - Lionel Giles 1910 — 13 chapters
 
 **The Aeneid** · `work.virgil.aeneid`
   - **Lectio (Vernacular)** — Opus 4.8, 2026-06-16; base: `dryden-1697` — 12 books

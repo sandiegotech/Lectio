@@ -1,0 +1,2947 @@
+{
+  "id": "edition.the-art-of-war.lectio-modern",
+  "workId": "work.sun-tzu.the-art-of-war",
+  "kind": "modern",
+  "language": "en",
+  "form": "prose",
+  "provenance": {
+    "source": "lectio",
+    "rightsStatus": "lectio-original",
+    "rightsNote": "Lectio Edition (SDIT): clear modern English of Sun Tzu's Art of War, drafted from the received Chinese text of the thirteen chapters with Lionel Giles's translation (1910) as a control on meaning; a style sheet was written first, and a second reader checked every chapter against the Chinese. Modern translations not consulted during the draft and not quoted.",
+    "retrievedDate": "2026-11-17",
+    "aiModel": "claude-fable-5-2",
+    "aiSourceEditionId": "edition.the-art-of-war.giles-1910",
+    "aiProfile": "plain_modern",
+    "sourcesCited": [
+      "孫子兵法, the received text of the thirteen chapters, in traditional characters (Chinese Wikisource)",
+      "Lionel Giles, Sun Tzŭ on the Art of War (1910, public domain)",
+      "The Chinese commentators (Ts'ao Ts'ao, Tu Mu, Mei Yao-ch'en, Chang Yü and others) as reported in Giles's notes"
+    ],
+    "tokensEstimated": 26283,
+    "vintage": 2026,
+    "revised": "2026-11-17"
+  },
+  "character": "Plain modern English — the sense of the original, made to read with ease today.",
+  "overview": "The Lectio Edition gives the thirteen chapters in plain modern English made from the Chinese, as short and as blunt as the original, with none of the commentary that later centuries wrapped around them.",
+  "introduction": "The Art of War is a short manual for generals, written in China around 2,500 years ago and attributed to Sun Wu, called Master Sun. It is about how to win at the least cost: weigh the two sides before fighting, deceive the enemy, strike where he is weak, and never keep an army in the field longer than you must. It has been read ever since by soldiers, and by many people who are not.",
+  "divergences": [
+    {
+      "locus": "I.4–6, the first of the five factors",
+      "phrase": "The Way is what brings the people to one mind with those above them",
+      "older": "Giles (1910): \"The Moral Law causes the people to be in complete accord with their ruler, so that they will follow him regardless of their lives, undismayed by any danger.\"",
+      "lectio": "The Way is what brings the people to one mind with those above them, so that they will die with them and live with them and not fear danger.",
+      "note": "The Chinese is 道者，令民與上同意，可與之死，可與之生，而不畏危也. The word is 道, the same word the Lectio Tao Te Ching and Analects print as \"the Way\", and we keep it. Sun Tzu defines it himself in the next breath, in purely practical terms: whatever makes a people of one mind with its rulers. Giles's \"Moral Law\" brings in a Western idea the text does not have, and his \"follow him regardless of their lives\" flattens the two balanced clauses, \"die with them\" and \"live with them\"."
+    },
+    {
+      "locus": "I.15",
+      "phrase": "The general who heeds my calculations",
+      "older": "Giles (1910): \"The general that hearkens to my counsel and acts upon it, will conquer:—let such a one be retained in command! The general that hearkens not to my counsel nor acts upon it, will suffer defeat:—let such a one be dismissed!\"",
+      "lectio": "The general who heeds my calculations will win if he is given the command: keep him. The general who does not heed my calculations will lose if he is given the command: dismiss him.",
+      "note": "將聽吾計，用之必勝，留之. The first word, 將, can be the noun \"general\" or the particle \"if\". On the second reading Sun Tzu is speaking to the king of Wu about himself: \"If you heed my plans and use me, you will win, and I will stay; if not, I will go.\" Many commentators prefer that. We read \"general\" with Giles, because 將 has just been named as one of the five factors and the sentence then needs no unstated \"you\" and \"I\". The other reading is live and the editor may prefer it."
+    },
+    {
+      "locus": "I.18",
+      "phrase": "War is the way of deception.",
+      "older": "Giles (1910): \"All warfare is based on deception.\"",
+      "lectio": "War is the way of deception.",
+      "note": "兵者，詭道也: four words, \"war: a deceiving way\". Giles's sentence is the famous one in English, but \"all\" and \"is based on\" are his. The Chinese uses 道 again, here in its ordinary sense of a way of doing things, so the English keeps \"way\" in lower case and lets the reader hear the echo of the first factor."
+    },
+    {
+      "locus": "I.26, the close",
+      "phrase": "the count in the temple",
+      "older": "Giles (1910): \"Now the general who wins a battle makes many calculations in his temple ere the battle is fought. The general who loses a battle makes but few calculations beforehand.\"",
+      "lectio": "The one who wins the count in the temple before the battle has more points on his side.",
+      "note": "未戰而廟算勝者，得算多也. Before a campaign the ruler and his ministers met in the ancestral temple and reckoned the two sides' chances with counting rods, one rod for each point in a side's favor. 算 is both the reckoning and the rods. So the sentence says that whoever comes out ahead in that count has more of the factors on his side, not, as Giles has it, that the winner does more arithmetic. The seven questions above are the count."
+    },
+    {
+      "locus": "II.5",
+      "phrase": "clumsy haste … a clever delay",
+      "older": "Giles (1910): \"Thus, though we have heard of stupid haste in war, cleverness has never been seen associated with long delays.\"",
+      "lectio": "So in war one has heard of clumsy haste, but has never seen a clever delay.",
+      "note": "故兵聞拙速，未睹巧之久也. 拙 is clumsy or unpolished, the opposite of 巧, skilled. The point is not that haste is good in itself but that a quick, rough campaign has at least been known to work, and a long, artful one never has. The English keeps the two words as a pair and the two verbs, \"heard\" and \"seen\"."
+    },
+    {
+      "locus": "II.13–14",
+      "phrase": "seven parts in ten are gone … six parts in ten are gone",
+      "older": "Giles (1910): \"three-tenths of their incomes will be dissipated; while Government expenses … will amount to four-tenths of its total revenue.\"",
+      "lectio": "Of what the common people have, seven parts in ten are gone. Of what the government has, six parts in ten are gone",
+      "note": "The received text says 百姓之費，十去其七 and 公家之費 … 十去其六: \"of ten, seven are gone\" and \"of ten, six are gone\". Giles turned the first figure round (seven-tenths lost became three-tenths) and gave the second as four-tenths. We translate the figures as they stand. The first clause, 力屈財殫，中原內虛於家, is cramped and probably damaged; we take 中原 as the field and 內 as home, which is how most commentators divide it."
+    },
+    {
+      "locus": "II.16",
+      "phrase": "What makes them take the enemy's goods is reward.",
+      "older": "Giles (1910): \"Now in order to kill the enemy, our men must be roused to anger; that there may be advantage from defeating the enemy, they must have their rewards.\"",
+      "lectio": "What makes men kill the enemy is anger. What makes them take the enemy's goods is reward.",
+      "note": "故殺敵者，怒也；取敵之利者，貨也. Two matched clauses of the form \"what does X is Y\". The second explains the rule that follows about captured chariots: men seize the enemy's goods when they are paid to. Giles's version says the same at twice the length and turns two observations into two orders."
+    },
+    {
+      "locus": "III.2",
+      "phrase": "To subdue the enemy's army without a battle is the best of the best.",
+      "older": "Giles (1910): \"Hence to fight and conquer in all your battles is not supreme excellence; supreme excellence consists in breaking the enemy's resistance without fighting.\"",
+      "lectio": "That is why a hundred victories in a hundred battles is not the best of the best. To subdue the enemy's army without a battle is the best of the best.",
+      "note": "是故百戰百勝，非善之善者也；不戰而屈人之兵，善之善者也. The Chinese says \"a hundred battles, a hundred victories\", and the number is kept because the chapter ends on \"a hundred battles\" again. 善之善者 is \"the good of the good\"; \"the best of the best\" is the same phrase in ordinary English and is used again in Chapter IV. 屈 is to bend or make submit, and its object is 兵, the enemy's army, not his \"resistance\"."
+    },
+    {
+      "locus": "III.3",
+      "phrase": "The next attacks his alliances.",
+      "older": "Giles (1910): \"Thus the highest form of generalship is to baulk the enemy's plans; the next best is to prevent the junction of the enemy's forces\"",
+      "lectio": "So the highest kind of war attacks the enemy's strategy. The next attacks his alliances. The next attacks his army. The lowest attacks his walled cities.",
+      "note": "故上兵伐謀，其次伐交，其次伐兵，其下攻城. One verb, 伐, \"attack\", is used three times, and the English keeps it three times. 交 is relations between states: most of the Chinese commentators take 伐交 as breaking up the enemy's alliances, and that is how the word is used in Chapters VII, VIII and XI. Giles took it as the joining of the enemy's forces in the field."
+    },
+    {
+      "locus": "III.8",
+      "phrase": "With two to his one, divide him.",
+      "older": "Giles (1910): \"if twice as numerous, to divide our army into two.\"",
+      "lectio": "With two to his one, divide him.",
+      "note": "倍則分之. The 之 at the end of each clause in this list is the enemy: surround him, attack him, divide him. Giles, following Ts'ao Ts'ao, read this one clause as dividing one's own army, so that one half meets the enemy and the other falls on his rear. We keep the pronoun the same through the list. In the fifth clause the cached text reads 守之, \"hold out against him\"; other editions read 逃之, \"get away from him\", which Giles translated (\"we can avoid the enemy\")."
+    },
+    {
+      "locus": "III.18, the close",
+      "phrase": "in a hundred battles you will not be in danger",
+      "older": "Giles (1910): \"If you know the enemy and know yourself, you need not fear the result of a hundred battles.\"",
+      "lectio": "Know the other side and know yourself, and in a hundred battles you will not be in danger.",
+      "note": "知彼知己，百戰不殆. The saying is usually quoted in English as a promise of a hundred victories. The Chinese promises less: 殆 is danger, and 不殆 is \"not imperiled\". The words 彼 and 己 are \"that one\" and \"oneself\"; \"the other side\" keeps the plainness of 彼. The same sentence returns at the end of Chapter X and is given there in the same words."
+    },
+    {
+      "locus": "the title, and the last line (IV.20)",
+      "phrase": "That is form.",
+      "older": "Giles (1910): title \"Tactical Dispositions\"; \"The onrush of a conquering force is like the bursting of pent-up waters into a chasm a thousand fathoms deep. So much for tactical dispositions.\"",
+      "lectio": "When the winner sends his people into battle, it is like letting pent-up water loose into a gorge a thousand fathoms deep. That is form.",
+      "note": "The chapter's one-word title is 形, and its last word is 形也, \"this is 形\". The word means shape or form: the visible arrangement of an army and, behind it, the whole shape of its strength. The chapter's image for it is water held back behind a dam: nothing has moved yet, and the outcome is already settled. Giles made the word a technical term and the last sentence a chapter ending. We print \"form\" everywhere, so that Chapter VI can say that the height of form is to be formless."
+    },
+    {
+      "locus": "IV.4",
+      "phrase": "victory can be known, but it cannot be made",
+      "older": "Giles (1910): \"Hence the saying: One may know how to conquer without being able to do it.\"",
+      "lectio": "So it is said: victory can be known, but it cannot be made.",
+      "note": "勝可知，而不可為. The subject is victory, not the general: you can see that a victory is there to be had, but you cannot manufacture one, because the opening has to come from the enemy. In Chapter VI the text says the opposite in the same words, 勝可為也, \"victory can be made\", speaking there of an enemy who has been divided. The two lines are left to stand against each other, as they do in the Chinese."
+    },
+    {
+      "locus": "IV.6",
+      "phrase": "You defend when your strength falls short; you attack when you have strength to spare.",
+      "older": "Giles (1910): \"Standing on the defensive indicates insufficient strength; attacking, a superabundance of strength.\"",
+      "lectio": "You defend when your strength falls short; you attack when you have strength to spare.",
+      "note": "守則不足，攻則有餘 in the received text, which we follow, as Giles did. The bamboo-slip text found at Yinqueshan in 1972 has the terms the other way round (守則有餘，攻則不足: \"defend, and you have more than enough; attack, and you fall short\"), and many scholars now think that is the older reading. It is not the text this edition is made from. In the next sentence, 九地 and 九天 are \"the ninth earth\" and \"the ninth heaven\", the deepest and the highest places there are."
+    },
+    {
+      "locus": "the title, and V.12–15, V.21–23",
+      "phrase": "momentum",
+      "older": "Giles (1910): title \"Energy\"; \"The onset of troops is like the rush of a torrent which will even roll stones along in its course.\"",
+      "lectio": "When rushing water is swift enough to carry boulders along, that is momentum.",
+      "note": "The chapter's title and key word is 勢, and it ends on the word: 勢也. It is the force a thing has because of where it stands and how it is moving: water coming down a channel, a drawn crossbow, a round stone on a mountainside. Giles used \"energy\" in most places, \"onset\" here and \"momentum\" once, in the last line. We use \"momentum\" every time, here and in Chapter I, so that the reader can see it is one idea. The companion word 節, which Giles gives as \"decision\", is the short, exact moment of the strike, and we print \"timing\"."
+    },
+    {
+      "locus": "V.3, V.5, V.10–11",
+      "phrase": "you meet the enemy with the straight and win with surprise",
+      "older": "Giles (1910): \"In all fighting, the direct method may be used for joining battle, but indirect methods will be needed in order to secure victory.\"",
+      "lectio": "In every battle you meet the enemy with the straight and win with surprise.",
+      "note": "凡戰者，以正合，以奇勝. 正 is what is straight, regular, expected; 奇 is what is odd, irregular, unexpected. Giles's \"direct and indirect\" makes them sound like two routes on a map. They are two kinds of force, and each turns into the other: a surprise the enemy has learned to expect has become the straight. The Lectio Tao Te Ching already renders the same pair in its Chapter 57 as \"what is straight\" and \"surprise\" (\"Wage war with surprise\"), and this edition agrees with it."
+    },
+    {
+      "locus": "V.17",
+      "phrase": "Disorder is born of order",
+      "older": "Giles (1910): \"Simulated disorder postulates perfect discipline; simulated fear postulates courage; simulated weakness postulates strength.\"",
+      "lectio": "Disorder is born of order, fear is born of courage, weakness is born of strength.",
+      "note": "亂生於治，怯生於勇，弱生於強. The Chinese says only that each thing \"is born from\" its opposite. Giles, following the commentators Tu Mu and Chang Yü, took it as advice about pretending: to feign disorder you must first be well ordered. That may be what is meant, since the next paragraph is about showing the enemy a false form. It may also be a warning that order slides into disorder. The Chinese does not choose, and the English does not choose for it."
+    },
+    {
+      "locus": "the title, and VI.29–30",
+      "phrase": "avoids the solid and strikes the hollow",
+      "older": "Giles (1910): title \"Weak Points and Strong\"; \"So in war, the way is to avoid what is strong and to strike at what is weak.\"",
+      "lectio": "An army in its victory avoids the solid and strikes the hollow.",
+      "note": "The title is 虛實, \"empty and full\". 實 is where the enemy is present in force, supplied and ready; 虛 is where he is absent, thin or unready. \"Strong and weak\" is close, but the Chinese has other words for those (強, 弱) and uses them elsewhere for something different. \"Hollow\" and \"solid\" keep the picture the chapter is built on: water finding the low, empty places, and the grindstone and the egg of Chapter V."
+    },
+    {
+      "locus": "VI.5",
+      "phrase": "Appear where he cannot hurry to meet you.",
+      "older": "Giles (1910): \"Appear at points which the enemy must hasten to defend; march swiftly to places where you are not expected.\"",
+      "lectio": "Appear where he cannot hurry to meet you. Hurry to where he does not expect you.",
+      "note": "The received text reads 出其所不趨, \"come out where he does not [cannot] hurry\". Giles adopted an emendation, 必趨, \"where he must hurry\", on the strength of the line in VI.11 about attacking what the enemy must rescue. We translate the text as it stands; it fits the next sentence, about marching where there is no one. Likewise in VI.7 we keep 守其所不攻, \"defend what he does not attack\", where Giles has \"positions that cannot be attacked\"."
+    },
+    {
+      "locus": "VI.21",
+      "phrase": "victory can be made",
+      "older": "Giles (1910): \"Though according to my estimate the soldiers of Yüeh exceed our own in number, that shall advantage them nothing in the matter of victory. I say then that victory can be achieved.\"",
+      "lectio": "By my reckoning, though the soldiers of Yüeh are many, what good will that do them in winning or losing? So I say: victory can be made.",
+      "note": "故曰：勝可為也. Chapter IV says 勝可知，而不可為, \"victory can be known, but it cannot be made\". Here, having shown how an enemy can be divided until he is few at every point, Sun Tzu says it can. The same two words, 可為, are given the same English in both places so that the reader can see the turn. Yüeh was the southern neighbor and enemy of Wu, the state Sun Tzu is said to have served; this is one of only two places where the book names Yüeh; the other is the boat crossed by the men of Wu and the men of Yüeh in Chapter XI. The cached text notes a variant, 擅 for 為; we read 為 with the received editions."
+    },
+    {
+      "locus": "VI.32",
+      "phrase": "an army has no settled momentum and no lasting form",
+      "older": "Giles (1910): \"Therefore, just as water retains no constant shape, so in warfare there are no constant conditions.\"",
+      "lectio": "So an army has no settled momentum and no lasting form.",
+      "note": "The text followed here reads 故兵無成勢，無恒形, with both halves said of the army. Giles's text read 兵無常勢，水無常形, \"an army has no constant momentum, water has no constant form\", which is the common reading in later editions and is why his sentence brings the water back. In the next sentence 謂之神 is \"is called 神\", spirit-like, more than human; Giles's \"heaven-born captain\" adds a captain the Chinese does not mention."
+    },
+    {
+      "locus": "VII.2",
+      "phrase": "makes camp face to face with the enemy",
+      "older": "Giles (1910): \"Having collected an army and concentrated his forces, he must blend and harmonise the different elements thereof before pitching his camp.\"",
+      "lectio": "brings the army together and gathers the troops, and makes camp face to face with the enemy",
+      "note": "交和而舍. Giles took 和 in its common sense of harmony and got a sentence about blending the army's parts. Ts'ao Ts'ao and most later commentators explain 和 here as the name for the gate of a camp: 交和 is \"gates facing\", the two armies encamped opposite each other. That reading gives the chapter its starting point, two armies in place and the race for position about to begin, and we follow it."
+    },
+    {
+      "locus": "the title, and VII.3–4, VII.22",
+      "phrase": "the roundabout and the direct",
+      "older": "Giles (1910): title \"Manœuvring\"; \"The difficulty of tactical manœuvering consists in turning the devious into the direct, and misfortune into gain.\"",
+      "lectio": "What is hard in the contest of armies is making the roundabout road the direct one, and turning trouble into advantage.",
+      "note": "The title, 軍爭, is \"armies contending\": the race between two armies for the better position before any battle is fought. \"Manoeuvring\" names the means and loses the contest. The pair in this sentence is 迂 and 直, the winding and the straight road. The English says \"roundabout\" and \"direct\" so that \"the straight\" is kept for 正, the partner of surprise in Chapter V, which is a different word and a different idea."
+    },
+    {
+      "locus": "VII.20",
+      "phrase": "share it among your men",
+      "older": "Giles (1910): \"When you plunder a countryside, let the spoil be divided amongst your men; when you capture new territory, cut it up into allotments for the benefit of the soldiery.\"",
+      "lectio": "When you plunder the countryside, share it among your men. When you widen your territory, share out the gains.",
+      "note": "掠鄉分衆，廓地分利. Each half is four words and each can be read two ways: \"divide [the spoil among] the many\" or \"divide your troops [to do the plundering]\"; \"divide the gains\" or \"divide [your forces to hold] the points of advantage\". We read both as sharing out, with Giles, because the two halves are built alike and the second most naturally means sharing. Giles's \"cut it up into allotments\" is more than the Chinese says. Some old editions read 指向分衆 in the first half, \"to point the way, divide your troops\"."
+    },
+    {
+      "locus": "VII.26",
+      "phrase": "use many gongs and drums",
+      "older": "Giles (1910): \"In night-fighting, then, make much use of signal-fires and drums, and in fighting by day, of flags and banners, as a means of influencing the ears and eyes of your army.\"",
+      "lectio": "So in fighting at night use many gongs and drums, and in fighting by day many flags and banners, to suit the men's ears and eyes.",
+      "note": "The cached text reads 夜戰多金鼓, \"gongs and drums\", repeating the pair from the quotation; Giles's text read 火鼓, \"fires and drums\". The last clause, 所以變人之耳目也, is literally \"the means of changing men's ears and eyes\". It can mean changing the signal to suit what one's own men can hear and see, which is how we take it, or confusing the ears and eyes of the enemy."
+    },
+    {
+      "locus": "the title, and VIII.2–6",
+      "phrase": "the nine changes",
+      "older": "Giles (1910): title \"Variation of Tactics\"; \"The general who thoroughly understands the advantages that accompany variation of tactics knows how to handle his troops.\"",
+      "lectio": "So the general who sees through to the advantages of the nine changes knows how to wage war.",
+      "note": "The title is 九變, \"the nine changes\", and the text speaks of them three times without ever saying which nine they are. What stands before the phrase is a list of five kinds of ground and a list of five things not to do, ten items in all; the opening sentence repeats the opening of Chapter VII; and the five grounds reappear in Chapter XI. The chapter has clearly been damaged or patched. Giles decided that \"nine\" meant only \"many\" and translated the number away. We keep the number, as the Chinese does, and do not try to find the nine."
+    },
+    {
+      "locus": "VIII.6",
+      "phrase": "though he knows the advantages of the ground",
+      "older": "Giles (1910): \"So, the student of war who is unversed in the art of war of varying his plans, even though he be acquainted with the Five Advantages, will fail to make the best use of his men.\"",
+      "lectio": "One who commands troops and does not know the art of the nine changes, though he knows the advantages of the ground, cannot get the use of his men.",
+      "note": "The cached text reads 雖知地利, \"though he knows the advantages of the ground\". Giles's text read 五利, \"the five advantages\", which the commentators refer back to the five things not to do. The difference is one character and the sense of the sentence is the same either way: knowing the fixed rules is not enough without knowing when they change."
+    },
+    {
+      "locus": "VIII.12, the five dangers",
+      "phrase": "If he is proud of his clean name, he can be shamed. If he loves his people, he can be harried.",
+      "older": "Giles (1910): \"(4) a delicacy of honour which is sensitive to shame; (5) over-solicitude for his men, which exposes him to worry and trouble.\"",
+      "lectio": "If he is bent on dying, he can be killed. If he is bent on living, he can be captured. If he is quick to anger, he can be goaded. If he is proud of his clean name, he can be shamed. If he loves his people, he can be harried.",
+      "note": "必死，可殺也；必生，可虜也；忿速，可侮也；廉潔，可辱也；愛民，可煩也. Five clauses of one shape: a quality, then what an enemy can do to a man who has it. Three of the five (readiness to die, integrity, love of the people) are virtues, and that is the point: any fixed trait is a handle. 廉潔 is being upright and clean-handed. 愛民 is \"loving the people\", which may mean his soldiers or the population he is defending; the English leaves it as wide as the Chinese."
+    },
+    {
+      "locus": "IX.2 and IX.6",
+      "phrase": "Face the sunlit side and camp high.",
+      "older": "Giles (1910): \"Camp in high places, facing the sun.\" and \"Moor your craft higher up than the enemy, and facing the sun.\"",
+      "lectio": "Face the sunlit side and camp high.",
+      "note": "視生處高, four words, said twice in the same form. 視生 is literally \"look toward life\"; the commentators explain 生 as the sunny, open, south-facing side, the side of growing things, as against the dark side, which is 死, death. The chapter uses the same pair again for level land: 前死後生, \"death in front and life behind\". Giles translated the phrase one way for mountains and another way, with boats that are not in the Chinese, for rivers. It is given here in the same words both times."
+    },
+    {
+      "locus": "IX.35",
+      "phrase": "When the general talks to his men slowly, in a low and anxious voice, he has lost them.",
+      "older": "Giles (1910): \"The sight of men whispering together in small knots or speaking in subdued tones points to disaffection amongst the rank and file.\"",
+      "lectio": "When the general talks to his men slowly, in a low and anxious voice, he has lost them.",
+      "note": "諄諄翕翕，徐與人言者，失衆也. The two doubled words describe a manner of speaking, earnest and subdued; 徐與人言 is \"slowly speaking with the men\"; 失衆 is \"has lost the many\". Giles made the soldiers the speakers. But the one who can \"lose the many\" is the commander, and the signs on either side of this one (too many rewards, too many punishments, harshness followed by fear of the men) are all about him. So the general is taken as the speaker, as most of the Chinese commentators take him."
+    },
+    {
+      "locus": "IX.40",
+      "phrase": "gather your strength, read the enemy and take him",
+      "older": "Giles (1910): \"If our troops are no more in number than the enemy, that is amply sufficient; it only means that no direct attack can be made. What we can do is simply to concentrate all our available strength, keep a close watch on the enemy, and obtain reinforcements.\"",
+      "lectio": "In war more men are not better. Only do not advance on force alone. It is enough to gather your strength, read the enemy and take him; that is all.",
+      "note": "兵非貴益多也，惟無武進，足以併力、料敵、取人而已. The first clause says that in war numbers are not what is prized. 武進 is advancing on mere fighting strength, without thought. 取人, \"take men\", is the difficulty: it has been read as \"take the enemy\", as \"win the trust of your own men\", and by Giles as getting reinforcements. We read \"take the enemy\", because the next sentence answers it: the careless general is 擒於人, \"taken by the enemy\". The second reading is also possible and leads well into the paragraph that follows."
+    },
+    {
+      "locus": "IX.43",
+      "phrase": "command them by gentle means and bring them into line by force",
+      "older": "Giles (1910): \"Therefore soldiers must be treated in the first instance with humanity, but kept under control by means of iron discipline. This is a certain road to victory.\"",
+      "lectio": "So command them by gentle means and bring them into line by force. This is called being sure to win.",
+      "note": "故令之以文，齊之以武. 文 and 武 are the old pair \"civil\" and \"martial\": on one side teaching, courtesy and reward, on the other arms and punishment. The sentence has the same build as Analects II.3, where the Lectio edition has \"Lead them with virtue and level them with ritual\". \"Humanity\" is kept in this edition for 仁, which is not the word here, and \"iron\" is Giles's own."
+    },
+    {
+      "locus": "X.1–12, the six kinds of terrain",
+      "phrase": "open, snaring, a standoff, narrow, steep or distant",
+      "older": "Giles (1910): \"(1) Accessible ground; (2) entangling ground; (3) temporising ground; (4) narrow passes; (5) precipitous heights; (6) positions at a great distance from the enemy.\"",
+      "lectio": "Terrain may be open, snaring, a standoff, narrow, steep or distant.",
+      "note": "The six are single words in Chinese: 通, 掛, 支, 隘, 險, 遠. 通 is \"going through\", ground both sides can cross freely. 掛 is \"to hang\" or \"catch on a hook\": ground you can go down into and cannot easily get back from. 支 is \"to prop\", two sides holding each other up, neither able to move first without loss. Each is given one plain English word and Sun Tzu's own definition, which follows at once, does the rest."
+    },
+    {
+      "locus": "X.23",
+      "phrase": "you may fight all the same … you may decline to fight",
+      "older": "Giles (1910): \"If fighting is sure to result in victory, then you must fight, even though the ruler forbid it; if fighting will not result in victory, then you must not fight even at the ruler's bidding.\"",
+      "lectio": "So if the way of the battle is sure victory and the ruler says not to fight, you may fight all the same. If the way of the battle is not victory and the ruler says you must fight, you may decline to fight.",
+      "note": "主曰無戰，必戰可也 … 主曰必戰，無戰可也. The last two words of each half are 可也, \"it is permissible\". Sun Tzu gives the general leave to disobey; he does not command him to. Giles's \"must\" twice makes it a duty. The milder wording matters, because the next sentence praises the general who acts this way without thought for his own name or safety, and Chapter VIII has already said there are orders from the ruler that are not to be accepted."
+    },
+    {
+      "locus": "X.25",
+      "phrase": "Look on your soldiers as infants",
+      "older": "Giles (1910): \"Regard your soldiers as your children, and they will follow you into the deepest valleys; look on them as your own beloved sons, and they will stand by you even unto death.\"",
+      "lectio": "Look on your soldiers as infants, and they will go with you into the deepest gorges. Look on your soldiers as your own beloved sons, and they will die with you.",
+      "note": "視卒如嬰兒 … 視卒如愛子. 嬰兒 is a baby, a child at the breast, which is a step tenderer than \"children\"; the second clause rises to \"beloved sons\". 與之俱死 is \"die together with him\", the same thought as the first chapter's \"they will die with them and live with them\", and it is put as plainly here."
+    },
+    {
+      "locus": "the title, and XI.1–14, the nine grounds",
+      "phrase": "scattering ground, light ground, contested ground, meeting ground, crossroads ground, heavy ground, rough ground, hemmed-in ground and death ground",
+      "older": "Giles (1910): title \"The Nine Situations\"; \"(1) Dispersive ground; (2) facile ground; (3) contentious ground; (4) open ground; (5) ground of intersecting highways; (6) serious ground; (7) difficult ground; (8) hemmed-in ground; (9) desperate ground.\"",
+      "lectio": "There is scattering ground, light ground, contested ground, meeting ground, crossroads ground, heavy ground, rough ground, hemmed-in ground and death ground.",
+      "note": "The title is 九地, \"nine grounds\", and each name is one word before 地. 散 is \"scatter\": at home the men are near their families and slip away. 輕 and 重 are \"light\" and \"heavy\", a shallow and a deep entry into enemy land, and the pair is kept as a pair. 交 is where two sides' roads meet; \"open\" is used in this edition for the first terrain of Chapter X, which has the same definition but a different name. 衢 is a crossroads. 圮 is ruined, broken country. 死地 is \"death ground\"; Giles's \"desperate\" softens the word. The same names are used for the five grounds listed in Chapter VIII."
+    },
+    {
+      "locus": "XI.28",
+      "phrase": "the courage of Chu and Kuei",
+      "older": "Giles (1910): \"But let them once be brought to bay, and they will display the courage of a Chu or a Kuei.\"",
+      "lectio": "But throw them where there is nowhere to go, and they have the courage of Chu and Kuei.",
+      "note": "諸、劌之勇. The text gives one syllable of each name and so does the English. Chu is Chuan Chu, who killed King Liao of Wu in 515 BC with a dagger hidden in a cooked fish and was cut down on the spot. Kuei is Ts'ao Kuei of Lu, who in 681 BC held a dagger to Duke Huan of Ch'i at a treaty meeting and made him give back the land Lu had lost. Both were bywords for the courage of a man with nothing left to lose. The first clause repeats 投之無所往 from earlier in the chapter and is given the same English."
+    },
+    {
+      "locus": "XI.38",
+      "phrase": "When the commander brings them to the appointed hour",
+      "older": "Giles (1910): \"At the critical moment, the leader of an army acts like one who has climbed up a height and then kicks away the ladder behind him. He carries his men deep into hostile territory before he shows his hand.\"",
+      "lectio": "When the commander brings them to the appointed hour, it is like climbing a height and kicking away the ladder. The commander leads them deep into the land of the princes and releases the trigger.",
+      "note": "帥與之期，如登高而去其梯；帥與之深入諸侯之地，而發其機. 期 is an appointed time: the moment the general has fixed for the fight and told no one. 發其機 is \"releases the trigger\", the crossbow image of Chapter V, where momentum is the drawn bow and timing the release; Giles's \"shows his hand\" changes the picture. \"He burns the boats and breaks the cooking pots\" (焚舟破釜) stands in the cached text and in Giles's, but is missing from some old editions and may be a later addition."
+    },
+    {
+      "locus": "XI.53",
+      "phrase": "one of these four or five",
+      "older": "Giles (1910): \"To be ignorant of any one of the following four or five principles does not befit a warlike prince.\"",
+      "lectio": "Whoever does not know one of these four or five does not have the army of an overlord.",
+      "note": "四五者，不知一，非霸王之兵也. Nobody knows what \"the four or five\" are. Giles pointed the phrase forward. Ts'ao Ts'ao took it as \"the four and the five\", that is, the nine grounds, and some editors emend to 此三者, \"these three\", meaning the three sentences just repeated from Chapter VII. We translate the words as they stand and point them back at what has just been said. 霸王 is a ruler strong enough to command the other princes; \"overlord\" says that without Giles's \"warlike\"."
+    },
+    {
+      "locus": "XI.60 and XI.67",
+      "phrase": "pretending to go along with the enemy's intentions … Walk the marked line and follow the enemy",
+      "older": "Giles (1910): \"Success in warfare is gained by carefully accommodating ourselves to the enemy's purpose.\" and \"Walk in the path defined by rule, and accommodate yourself to the enemy until you can fight a decisive battle.\"",
+      "lectio": "So the business of war lies in pretending to go along with the enemy's intentions.",
+      "note": "In XI.60 the cached text reads 佯順敵之意, \"feigning to follow the enemy's intent\"; Giles's text had 順詳, which he took as \"carefully accommodating\". The pretending fits what follows: the enemy is led on, then struck from one direction. In XI.67 踐墨 is literally \"tread the ink line\", the line a carpenter snaps onto wood to cut by. It has been explained as keeping to the rules of war, as keeping to one's plan in silence, and, with a different first character (剗), as throwing the rules away. We keep the image and do not decide."
+    },
+    {
+      "locus": "XII.1",
+      "phrase": "to burn columns on the march",
+      "older": "Giles (1910): \"the fifth is to hurl dropping fire amongst the enemy.\"",
+      "lectio": "the fifth, to burn columns on the march",
+      "note": "五曰火隊. The first four objects are plain: men, stores, baggage trains, storehouses. The fifth, 隊, is a body of troops in line, so \"burn the columns\"; some commentators read the character as 隧, a road or tunnel, and take it as burning the enemy's supply routes. Giles followed Tu Yu, who explained it as shooting fire arrows into the enemy's ranks. We translate the word and leave the method out."
+    },
+    {
+      "locus": "XII.4",
+      "phrase": "the Winnowing Basket, the Wall, the Wings or the Chariot Board",
+      "older": "Giles (1910): \"the special days are those when the moon is in the constellations of the Sieve, the Wall, the Wing or the Cross-bar\"",
+      "lectio": "The days are when the moon is in the Winnowing Basket, the Wall, the Wings or the Chariot Board.",
+      "note": "箕、壁、翼、軫 are four of the twenty-eight \"lodges\", the star groups through which the moon passes in the course of a month. They lie roughly in Sagittarius, Pegasus, Crater and Corvus. A night when the moon stood in one of them was held to bring wind. The names are translated, not transliterated: 箕 is a winnowing basket, 壁 a wall, 翼 wings, and 軫 the board at the back of a chariot."
+    },
+    {
+      "locus": "XII.15",
+      "phrase": "It is named \"waste and delay.\"",
+      "older": "Giles (1910): \"Unhappy is the fate of one who tries to win his battles and succeed in his attacks without cultivating the spirit of enterprise; for the result is waste of time and general stagnation.\"",
+      "lectio": "To win battles and take what you attack, and not follow up what you have achieved, is ill-omened. It is named \"waste and delay.\"",
+      "note": "夫戰勝攻取，而不修其功者凶，命曰「費留」. The victories in this sentence have already been won; what is condemned is failing to 修其功, to tend or secure the result, whether by rewarding the men, as Ts'ao Ts'ao thought, or by turning the victory to account. Giles put the fault before the victory and brought in \"the spirit of enterprise\". 費留 is given as a name, a term of the trade, and the English keeps it in quotation marks as the Chinese text does: 費 is expense, 留 is staying on."
+    },
+    {
+      "locus": "XIII.7, the five kinds of spy",
+      "phrase": "local spies, inside spies, turned spies, dead spies and living spies",
+      "older": "Giles (1910): \"(1) Local spies; (2) inward spies; (3) converted spies; (4) doomed spies; (5) surviving spies.\"",
+      "lectio": "So there are five kinds of spy to use: local spies, inside spies, turned spies, dead spies and living spies.",
+      "note": "鄉間, 內間, 反間, 死間, 生間. The last two are named with the plainest pair in the language, 死 and 生, death and life, and the English keeps the pair: the dead spy is the one fed false information and sent where he will be caught and killed for it, the living spy the one who comes home. 反 is \"turned round\": an enemy spy now working for us. For the first, the cached text reads 鄉間, \"village spies\", which is what Giles translated; many editions print 因間 here, a reading the definition that follows (因其鄉人) shows to be a slip."
+    },
+    {
+      "locus": "XIII.5",
+      "phrase": "It cannot be proved by measurement.",
+      "older": "Giles (1910): \"Now this foreknowledge cannot be elicited from spirits; it cannot be obtained inductively from experience, nor by any deductive calculation.\"",
+      "lectio": "Foreknowledge cannot be had from ghosts and spirits. It cannot be drawn from the likeness of past events. It cannot be proved by measurement.",
+      "note": "不可取於鬼神，不可象於事，不可驗於度. Three ways of knowing the future are ruled out. The first is asking the spirits. The second, 象於事, is reasoning by likeness from other events. The third, 驗於度, is \"verifying by measures\", which the commentators explain as the measured movements of sun, moon and stars, that is, astrology; Giles's \"deductive calculation\" makes it a point of logic. The English says \"measurement\" and leaves the heavens to this note, since naming them in the line would put the commentators' explanation into Sun Tzu's sentence; \"calculation\" is kept for 計."
+    },
+    {
+      "locus": "XIII.26",
+      "phrase": "I Chih was in Hsia … Lü Ya was in Yin",
+      "older": "Giles (1910): \"Of old, the rise of the Yin dynasty was due to I Chih who had served under the Hsia. Likewise, the rise of the Chou dynasty was due to Lü Ya who had served under the Yin.\"",
+      "lectio": "In ancient times, when the Yin rose, I Chih was in Hsia. When the Chau rose, Lü Ya was in Yin.",
+      "note": "昔殷之興也，伊摯在夏；周之興也，呂牙在殷. The Chinese says only that each man \"was in\" the state that was about to fall, and lets the reader draw the conclusion; \"was due to\" is Giles's. I Chih is I Yin, the minister of T'ang, founder of the Yin (Shang); the Lectio Analects calls him I Yin, and this edition keeps the name the text uses. Lü Ya is Lü Shang, known as T'ai Kung, adviser to the founders of the Chau, spelled here as the Lectio Analects spells that dynasty. Giles's sentence is quoted from the 1910 text, not from the cached working copy, where a bracket fault cuts it short."
+    }
+  ],
+  "sections": [
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-01",
+      "order": 1,
+      "label": "Chapter I",
+      "title": "First Calculations",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: War is the great business of the state, the ground of life and death, the road to survival or ruin. It must be examined.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0588"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "So measure it by five things, and compare the two sides by calculation, to find out how matters really stand. The first is the Way; the second, heaven; the third, earth; the fourth, the general; the fifth, the rules.",
+          "spine": {
+            "from": "0.0588",
+            "to": "0.1176"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "The Way is what brings the people to one mind with those above them, so that they will die with them and live with them and not fear danger.",
+          "spine": {
+            "from": "0.1176",
+            "to": "0.1765"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "Heaven is dark and light, cold and heat, and the turning of the seasons.",
+          "spine": {
+            "from": "0.1765",
+            "to": "0.2353"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "Earth is high and low, far and near, rough and easy, wide and narrow, ground where you die and ground where you live.",
+          "spine": {
+            "from": "0.2353",
+            "to": "0.2941"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "The general is wisdom, good faith, humanity, courage and strictness.",
+          "spine": {
+            "from": "0.2941",
+            "to": "0.3529"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "The rules are the ordering of the units, the ranks of the officers, and the charge of supplies.",
+          "spine": {
+            "from": "0.3529",
+            "to": "0.4118"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "There is no general who has not heard of these five. The one who knows them wins; the one who does not know them does not win.",
+          "spine": {
+            "from": "0.4118",
+            "to": "0.4706"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So compare the two sides by seven calculations, to find out how matters really stand. Ask: Which ruler has the Way? Which general has the ability? Which side has heaven and earth? Whose rules and orders are carried out? Whose army is stronger? Whose officers and men are better trained? Whose rewards and punishments are clearer? By these I know who will win and who will lose.",
+          "spine": {
+            "from": "0.4706",
+            "to": "0.5294"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "The general who heeds my calculations will win if he is given the command: keep him. The general who does not heed my calculations will lose if he is given the command: dismiss him.",
+          "spine": {
+            "from": "0.5294",
+            "to": "0.5882"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "When the calculations show an advantage and have been heeded, build momentum on them, to help them from outside. Momentum is using what is to your advantage to tip the balance.",
+          "spine": {
+            "from": "0.5882",
+            "to": "0.6471"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "War is the way of deception.",
+          "spine": {
+            "from": "0.6471",
+            "to": "0.7059"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "So when you are able, appear unable. When you are about to use your troops, appear not to be. When you are near, appear far; when you are far, appear near.",
+          "spine": {
+            "from": "0.7059",
+            "to": "0.7647"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "If he wants gain, lure him. If he is in disorder, take him. If he is solid, prepare for him. If he is strong, avoid him. If he is angry, provoke him. If he is humble, make him proud. If he is rested, wear him out. If his men are close to one another, divide them.",
+          "spine": {
+            "from": "0.7647",
+            "to": "0.8235"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Attack where he is unprepared. Appear where he does not expect you.",
+          "spine": {
+            "from": "0.8235",
+            "to": "0.8824"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "This is how those who know war win, and it cannot be handed on beforehand.",
+          "spine": {
+            "from": "0.8824",
+            "to": "0.9412"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-01.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "The one who wins the count in the temple before the battle has more points on his side. The one who loses the count in the temple before the battle has fewer. Many points win and few points do not; how much less, then, with no points at all? When I look at it this way, victory and defeat are plain to see.",
+          "spine": {
+            "from": "0.9412",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-02",
+      "order": 2,
+      "label": "Chapter II",
+      "title": "Waging War",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The rule in war is this. With a thousand fast four-horse chariots, a thousand leather-covered wagons, a hundred thousand men in armor, and grain carried a thousand li, the costs at home and in the field, the entertaining of guests, the glue and lacquer, the upkeep of chariots and armor will come to a thousand pieces of gold a day. Only then can an army of a hundred thousand be raised.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0769"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "When you fight, what counts is winning. If it goes on long, weapons grow dull and the men lose their edge. Attack walled cities and your strength is spent. Keep the army long in the field and the state's means will not be enough.",
+          "spine": {
+            "from": "0.0769",
+            "to": "0.1538"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "When your weapons are dull and your edge is gone, your strength spent and your wealth used up, the other princes will rise to take advantage of your weakness. Then even a wise man cannot make what follows come out well.",
+          "spine": {
+            "from": "0.1538",
+            "to": "0.2308"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "So in war one has heard of clumsy haste, but has never seen a clever delay. No state has ever gained from a long war.",
+          "spine": {
+            "from": "0.2308",
+            "to": "0.3077"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "So whoever does not know all the harm in waging war cannot know all the advantage in it.",
+          "spine": {
+            "from": "0.3077",
+            "to": "0.3846"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "One skilled in war does not call up his men a second time or haul grain a third time. He brings his equipment from home and takes his grain from the enemy. So the army has enough to eat.",
+          "spine": {
+            "from": "0.3846",
+            "to": "0.4615"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "A state is made poor by its army when supplies are carried far; carry supplies far and the common people grow poor. Near an army prices rise; when prices rise the people's money runs out, and when their money runs out they are pressed hard for levies.",
+          "spine": {
+            "from": "0.4615",
+            "to": "0.5385"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "Strength is spent and wealth used up in the field, and at home the houses stand empty. Of what the common people have, seven parts in ten are gone. Of what the government has, six parts in ten are gone, on broken chariots and worn-out horses, armor and helmets, arrows and crossbows, halberds and shields and siege screens, oxen and heavy wagons.",
+          "spine": {
+            "from": "0.5385",
+            "to": "0.6154"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So the wise general makes a point of feeding on the enemy. One measure of the enemy's grain is worth twenty of our own; one load of his fodder is worth twenty of ours.",
+          "spine": {
+            "from": "0.6154",
+            "to": "0.6923"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "What makes men kill the enemy is anger. What makes them take the enemy's goods is reward.",
+          "spine": {
+            "from": "0.6923",
+            "to": "0.7692"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "So in a chariot fight, when ten chariots or more are captured, reward the man who took the first. Change the flags and banners on them, mix the chariots in with your own and ride them. Treat the captured soldiers well and keep them. This is called beating the enemy and growing stronger.",
+          "spine": {
+            "from": "0.7692",
+            "to": "0.8462"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "So in war what counts is winning, not lasting long.",
+          "spine": {
+            "from": "0.8462",
+            "to": "0.9231"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-02.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "So the general who understands war is the master of the people's fate, the one on whom the safety or danger of the state depends.",
+          "spine": {
+            "from": "0.9231",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-03",
+      "order": 3,
+      "label": "Chapter III",
+      "title": "Attack by Strategy",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The rule in war is this. To take a state whole is best; to break it is second best. To take an army whole is best; to break it is second best. To take a battalion whole is best; to break it is second best. To take a company whole is best; to break it is second best. To take a squad of five whole is best; to break it is second best.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "That is why a hundred victories in a hundred battles is not the best of the best. To subdue the enemy's army without a battle is the best of the best.",
+          "spine": {
+            "from": "0.0667",
+            "to": "0.1333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "So the highest kind of war attacks the enemy's strategy. The next attacks his alliances. The next attacks his army. The lowest attacks his walled cities.",
+          "spine": {
+            "from": "0.1333",
+            "to": "0.2000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "The rule for attacking cities is to do it only when there is no other choice. To build the great shields and the covered assault wagons and make the gear ready takes three months. To pile the earth ramps against the walls takes three months more.",
+          "spine": {
+            "from": "0.2000",
+            "to": "0.2667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "The general, unable to master his anger, sends his men swarming up the walls like ants. A third of them are killed and the city still does not fall. This is the disaster of attacking cities.",
+          "spine": {
+            "from": "0.2667",
+            "to": "0.3333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "So one skilled in war subdues the enemy's army, but not by battle. He takes the enemy's cities, but not by assault. He destroys the enemy's state, but not by a long war. He always contends for the world by keeping things whole. So his weapons are not blunted and his gain can be kept whole. This is the rule for attack by strategy.",
+          "spine": {
+            "from": "0.3333",
+            "to": "0.4000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "So the rule in war is this. With ten to his one, surround him. With five to his one, attack him. With two to his one, divide him. If you are his equal, be able to fight him. If you are fewer, be able to hold out against him. If you are no match for him, be able to keep away from him.",
+          "spine": {
+            "from": "0.4000",
+            "to": "0.4667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "So a small force that stands fast becomes the captive of a large one.",
+          "spine": {
+            "from": "0.4667",
+            "to": "0.5333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "The general is the brace of the state. If the brace fits tight, the state will surely be strong. If there is a gap in it, the state will surely be weak.",
+          "spine": {
+            "from": "0.5333",
+            "to": "0.6000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "So there are three ways a ruler brings trouble on his army. Not knowing that the army cannot advance, he tells it to advance; not knowing that it cannot retreat, he tells it to retreat. This is called hobbling the army.",
+          "spine": {
+            "from": "0.6000",
+            "to": "0.6667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "Not knowing the army's business, he takes a share in running it. Then the officers and men are confused.",
+          "spine": {
+            "from": "0.6667",
+            "to": "0.7333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "Not knowing how an army weighs its chances, he takes a share in its command. Then the officers and men are full of doubt.",
+          "spine": {
+            "from": "0.7333",
+            "to": "0.8000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Once the whole army is confused and doubting, trouble will come from the other princes. This is called throwing his own army into disorder and giving the victory away.",
+          "spine": {
+            "from": "0.8000",
+            "to": "0.8667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "So there are five ways to know who will win. The one who knows when to fight and when not to fight wins. The one who understands the use of many and of few wins. The one whose high and low want the same thing wins. The one who is prepared and waits for the unprepared wins. The one whose general is able and whose ruler does not interfere wins. These five are the way to know victory.",
+          "spine": {
+            "from": "0.8667",
+            "to": "0.9333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-03.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "So it is said: Know the other side and know yourself, and in a hundred battles you will not be in danger. Know yourself but not the other side, and you will win one and lose one. Know neither the other side nor yourself, and in every battle you will be in danger.",
+          "spine": {
+            "from": "0.9333",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-04",
+      "order": 4,
+      "label": "Chapter IV",
+      "title": "Form",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The skilled fighters of old first made themselves impossible to beat, and then waited for the enemy to be beatable. Being impossible to beat lies with yourself. Being beatable lies with the enemy.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0714"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "So the skilled fighter can make himself impossible to beat, but he cannot make the enemy certain to be beaten. So it is said: victory can be known, but it cannot be made.",
+          "spine": {
+            "from": "0.0714",
+            "to": "0.1429"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Not being beaten is a matter of defense; beating the enemy is a matter of attack. You defend when your strength falls short; you attack when you have strength to spare.",
+          "spine": {
+            "from": "0.1429",
+            "to": "0.2143"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "One skilled in defense hides beneath the nine layers of the earth. One skilled in attack moves above the nine heights of heaven. So he can keep himself safe and win a whole victory.",
+          "spine": {
+            "from": "0.2143",
+            "to": "0.2857"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "To see a victory no further than everyone else can see is not the best of the best. To win a battle and have the whole world say \"Well done\" is not the best of the best.",
+          "spine": {
+            "from": "0.2857",
+            "to": "0.3571"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "Lifting a hair of autumn fur does not count as great strength. Seeing the sun and moon does not count as sharp eyes. Hearing thunder does not count as keen ears.",
+          "spine": {
+            "from": "0.3571",
+            "to": "0.4286"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Those the ancients called skilled fighters won where winning was easy. So the victories of the skilled fighter bring him no name for wisdom and no credit for courage.",
+          "spine": {
+            "from": "0.4286",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "So he wins his battles without a slip. Without a slip, because whatever he sets in place is sure to win: he beats an enemy who has already lost.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5714"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So the skilled fighter stands on ground where he cannot lose, and does not miss the moment when the enemy can.",
+          "spine": {
+            "from": "0.5714",
+            "to": "0.6429"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "That is why the winning army wins first and then looks for the battle. The losing army fights first and then looks for the win.",
+          "spine": {
+            "from": "0.6429",
+            "to": "0.7143"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "One skilled in war cultivates the Way and keeps the rules. So he can be the one who governs victory and defeat.",
+          "spine": {
+            "from": "0.7143",
+            "to": "0.7857"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "The rules of war: first, measuring; second, amounts; third, numbers; fourth, weighing; fifth, victory. The ground gives rise to measuring, measuring to amounts, amounts to numbers, numbers to weighing, and weighing to victory.",
+          "spine": {
+            "from": "0.7857",
+            "to": "0.8571"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "So a winning army is like a pound weighed against a grain. A losing army is like a grain weighed against a pound.",
+          "spine": {
+            "from": "0.8571",
+            "to": "0.9286"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-04.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "When the winner sends his people into battle, it is like letting pent-up water loose into a gorge a thousand fathoms deep. That is form.",
+          "spine": {
+            "from": "0.9286",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-05",
+      "order": 5,
+      "label": "Chapter V",
+      "title": "Momentum",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: Managing many is like managing few. It is a matter of dividing them into units. Fighting with many is like fighting with few. It is a matter of signs and signals.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0714"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "That the whole army can take the enemy's blow and not be beaten is a matter of surprise and the straight. That the army lands where it strikes like a grindstone thrown at an egg is a matter of the hollow and the solid.",
+          "spine": {
+            "from": "0.0714",
+            "to": "0.1429"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "In every battle you meet the enemy with the straight and win with surprise.",
+          "spine": {
+            "from": "0.1429",
+            "to": "0.2143"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "So one who is good at bringing out surprise is as endless as heaven and earth, as unfailing as the great rivers and the sea. He ends and begins again, like the sun and moon. He dies and comes back to life, like the four seasons.",
+          "spine": {
+            "from": "0.2143",
+            "to": "0.2857"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "There are only five notes, yet the changes of the five notes are more than can ever be heard. There are only five colors, yet the changes of the five colors are more than can ever be seen. There are only five tastes, yet the changes of the five tastes are more than can ever be tasted.",
+          "spine": {
+            "from": "0.2857",
+            "to": "0.3571"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "The momentum of battle is only surprise and the straight, yet the changes of surprise and the straight can never be followed to the end. Surprise and the straight give birth to each other, like a ring that has no end. Who can come to the end of them?",
+          "spine": {
+            "from": "0.3571",
+            "to": "0.4286"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "When rushing water is swift enough to carry boulders along, that is momentum. When a hawk's strike is swift enough to break its prey, that is timing.",
+          "spine": {
+            "from": "0.4286",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "So the skilled fighter's momentum is steep and his timing is short. Momentum is like a crossbow drawn full. Timing is like the release of the trigger.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5714"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "In the swirl and tangle the fighting is in disorder, yet he cannot be thrown into disorder. In the churn and blur his form is round, yet he cannot be beaten.",
+          "spine": {
+            "from": "0.5714",
+            "to": "0.6429"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Disorder is born of order, fear is born of courage, weakness is born of strength. Order and disorder are a matter of units. Courage and fear are a matter of momentum. Strength and weakness are a matter of form.",
+          "spine": {
+            "from": "0.6429",
+            "to": "0.7143"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "So one who is good at moving the enemy shows him a form, and the enemy is sure to follow it. He offers him something, and the enemy is sure to take it. He moves him with gain and waits for him with troops.",
+          "spine": {
+            "from": "0.7143",
+            "to": "0.7857"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "So the skilled fighter looks for victory in momentum and does not demand it of his men. So he can choose his men and rely on momentum.",
+          "spine": {
+            "from": "0.7857",
+            "to": "0.8571"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "One who relies on momentum sends his men into battle like rolling logs and stones. It is the nature of logs and stones to lie still on level ground and to move on a slope, to stop if they are square and to roll if they are round.",
+          "spine": {
+            "from": "0.8571",
+            "to": "0.9286"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-05.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "So the momentum of men well led into battle is like round stones rolled down a mountain a thousand fathoms high. That is momentum.",
+          "spine": {
+            "from": "0.9286",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-06",
+      "order": 6,
+      "label": "Chapter VI",
+      "title": "The Hollow and the Solid",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: Whoever is first on the field and waits for the enemy is rested. Whoever comes late to the field and hurries into battle is worn out. So the skilled fighter makes the enemy come to him and is not made to go to the enemy.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0435"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "What makes the enemy come of his own accord is the gain held out to him. What keeps the enemy from coming is the harm put in his way. So if the enemy is rested, he can wear him out; if well fed, he can starve him; if settled, he can make him move.",
+          "spine": {
+            "from": "0.0435",
+            "to": "0.0870"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Appear where he cannot hurry to meet you. Hurry to where he does not expect you.",
+          "spine": {
+            "from": "0.0870",
+            "to": "0.1304"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "To march a thousand li without tiring, march where there is no one. To be sure of taking what you attack, attack what he does not defend. To be sure of holding what you defend, defend what he does not attack.",
+          "spine": {
+            "from": "0.1304",
+            "to": "0.1739"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "So against one skilled in attack, the enemy does not know what to defend. Against one skilled in defense, the enemy does not know what to attack.",
+          "spine": {
+            "from": "0.1739",
+            "to": "0.2174"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "Subtle, subtle, to the point of having no form! Godlike, godlike, to the point of making no sound! So he can be the master of the enemy's fate.",
+          "spine": {
+            "from": "0.2174",
+            "to": "0.2609"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "To advance so that he cannot stop you, strike at his hollows. To withdraw so that he cannot pursue you, be too quick for him to catch.",
+          "spine": {
+            "from": "0.2609",
+            "to": "0.3043"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "So when we want to fight, the enemy, though he has high walls and deep ditches, has no choice but to fight us, because we attack what he must rescue. When we do not want to fight, though we defend nothing but a line drawn on the ground, the enemy cannot fight us, because we turn him away from where he is going.",
+          "spine": {
+            "from": "0.3043",
+            "to": "0.3478"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So if we make him show his form while we have none, we stay together and the enemy divides. We are together as one and the enemy is divided into ten, so that with ten we attack his one. Then we are many and the enemy is few.",
+          "spine": {
+            "from": "0.3478",
+            "to": "0.3913"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "If we can strike few with many, those we have to fight are hard pressed.",
+          "spine": {
+            "from": "0.3913",
+            "to": "0.4348"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "The place where we mean to fight must not be known. If it is not known, the enemy must prepare in many places; and if he prepares in many places, those we have to fight are few.",
+          "spine": {
+            "from": "0.4348",
+            "to": "0.4783"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "So if he prepares in front, he has few behind. If he prepares behind, he has few in front. If he prepares on the left, he has few on the right. If he prepares on the right, he has few on the left. If he prepares everywhere, he has few everywhere.",
+          "spine": {
+            "from": "0.4783",
+            "to": "0.5217"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Being few comes from having to prepare against others. Being many comes from making others prepare against you.",
+          "spine": {
+            "from": "0.5217",
+            "to": "0.5652"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "So if you know the place of the battle and the day of the battle, you can march a thousand li and meet for the fight. If you know neither the place nor the day, the left cannot help the right, the right cannot help the left, the front cannot help the rear, and the rear cannot help the front. How much less when the farthest are tens of li away and the nearest are several li!",
+          "spine": {
+            "from": "0.5652",
+            "to": "0.6087"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "By my reckoning, though the soldiers of Yüeh are many, what good will that do them in winning or losing? So I say: victory can be made. Though the enemy is many, he can be kept from fighting.",
+          "spine": {
+            "from": "0.6087",
+            "to": "0.6522"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "So reckon him up, to know what his plans will gain and lose. Stir him, to learn the pattern of his moving and his keeping still. Make him show his form, to learn the ground where he lives or dies. Test him, to learn where he has more than enough and where he falls short.",
+          "spine": {
+            "from": "0.6522",
+            "to": "0.6957"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "So the height of giving an army form is to arrive at no form. With no form, the deepest spy cannot see in and the wisest man cannot plan against you.",
+          "spine": {
+            "from": "0.6957",
+            "to": "0.7391"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "By form victory is set before the crowd, and the crowd cannot understand it. Everyone knows the form by which I won. No one knows the form by which I shaped the victory.",
+          "spine": {
+            "from": "0.7391",
+            "to": "0.7826"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0019",
+          "order": 19,
+          "kind": "paragraph",
+          "text": "So a way of winning a battle is not used twice. It answers to form, without end.",
+          "spine": {
+            "from": "0.7826",
+            "to": "0.8261"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0020",
+          "order": 20,
+          "kind": "paragraph",
+          "text": "The form of an army is like water. Water in its course avoids the high and runs to the low. An army in its victory avoids the solid and strikes the hollow.",
+          "spine": {
+            "from": "0.8261",
+            "to": "0.8696"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0021",
+          "order": 21,
+          "kind": "paragraph",
+          "text": "Water shapes its course by the ground. An army shapes its victory by the enemy.",
+          "spine": {
+            "from": "0.8696",
+            "to": "0.9130"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0022",
+          "order": 22,
+          "kind": "paragraph",
+          "text": "So an army has no settled momentum and no lasting form. One who can win by changing as the enemy changes is called godlike.",
+          "spine": {
+            "from": "0.9130",
+            "to": "0.9565"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-06.seg-0023",
+          "order": 23,
+          "kind": "paragraph",
+          "text": "So none of the five elements always wins, and none of the four seasons keeps its place. The days grow short and long. The moon dies and is born again.",
+          "spine": {
+            "from": "0.9565",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-07",
+      "order": 7,
+      "label": "Chapter VII",
+      "title": "The Contest of Armies",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The rule in war is this. The general receives his orders from the ruler, brings the army together and gathers the troops, and makes camp face to face with the enemy. After that, nothing is harder than the contest of armies.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0435"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "What is hard in the contest of armies is making the roundabout road the direct one, and turning trouble into advantage.",
+          "spine": {
+            "from": "0.0435",
+            "to": "0.0870"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "So take the roundabout road and lure the enemy off with gain. Set out after him and arrive before him. This is knowing the calculation of the roundabout and the direct.",
+          "spine": {
+            "from": "0.0870",
+            "to": "0.1304"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "So the contest of armies brings advantage, and the contest of armies brings danger.",
+          "spine": {
+            "from": "0.1304",
+            "to": "0.1739"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "Move the whole army to contend for an advantage and you will not get there in time. Leave the army behind to contend for it and the baggage train is lost.",
+          "spine": {
+            "from": "0.1739",
+            "to": "0.2174"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "That is why, if you roll up your armor and hurry on, not stopping day or night, covering twice the distance at a stretch, and go a hundred li to contend for an advantage, the generals of all three of your armies will be captured. The strong get there first, the tired fall behind, and the rule is that one man in ten arrives.",
+          "spine": {
+            "from": "0.2174",
+            "to": "0.2609"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Go fifty li to contend for an advantage and the general of your leading army will fall, and the rule is that half arrive. Go thirty li to contend for an advantage and two in three arrive.",
+          "spine": {
+            "from": "0.2609",
+            "to": "0.3043"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "That is why an army without its baggage train is lost, without grain and food is lost, without stores is lost.",
+          "spine": {
+            "from": "0.3043",
+            "to": "0.3478"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So whoever does not know the plans of the other princes cannot make alliances beforehand. Whoever does not know the form of the mountains and forests, the steep and blocked places, the marshes and swamps, cannot march an army. Whoever does not use local guides cannot get the advantage of the ground.",
+          "spine": {
+            "from": "0.3478",
+            "to": "0.3913"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "So war is founded on deceit, set in motion by advantage, and changed by dividing and joining.",
+          "spine": {
+            "from": "0.3913",
+            "to": "0.4348"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "So be swift as the wind and unhurried as the forest. Raid and plunder like fire; stand unmoving like a mountain. Be as hard to know as the dark, and move like a clap of thunder.",
+          "spine": {
+            "from": "0.4348",
+            "to": "0.4783"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "When you plunder the countryside, share it among your men. When you widen your territory, share out the gains. Weigh things in the balance, then move.",
+          "spine": {
+            "from": "0.4783",
+            "to": "0.5217"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "The one who first knows the calculation of the roundabout and the direct wins. This is the rule for the contest of armies.",
+          "spine": {
+            "from": "0.5217",
+            "to": "0.5652"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "The Book of Army Management says: \"Because words cannot be heard, gongs and drums are made. Because eyes cannot see one another, flags and banners are made.\"",
+          "spine": {
+            "from": "0.5652",
+            "to": "0.6087"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Gongs and drums, flags and banners are the means of making the men's ears and eyes one. Once the men are one, the brave cannot advance alone and the fearful cannot fall back alone. This is the rule for using many men.",
+          "spine": {
+            "from": "0.6087",
+            "to": "0.6522"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "So in fighting at night use many gongs and drums, and in fighting by day many flags and banners, to suit the men's ears and eyes.",
+          "spine": {
+            "from": "0.6522",
+            "to": "0.6957"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "A whole army can be robbed of its spirit. A general can be robbed of his mind.",
+          "spine": {
+            "from": "0.6957",
+            "to": "0.7391"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "For in the morning spirit is keen, by day it slackens, and at evening it turns toward home.",
+          "spine": {
+            "from": "0.7391",
+            "to": "0.7826"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0019",
+          "order": 19,
+          "kind": "paragraph",
+          "text": "So one skilled in war avoids the enemy when his spirit is keen and strikes when it has slackened and turned toward home. This is mastery of spirit.",
+          "spine": {
+            "from": "0.7826",
+            "to": "0.8261"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0020",
+          "order": 20,
+          "kind": "paragraph",
+          "text": "With order, wait for disorder. With quiet, wait for clamor. This is mastery of the mind.",
+          "spine": {
+            "from": "0.8261",
+            "to": "0.8696"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0021",
+          "order": 21,
+          "kind": "paragraph",
+          "text": "Near the field, wait for those who come from far. Rested, wait for the weary. Fed, wait for the hungry. This is mastery of strength.",
+          "spine": {
+            "from": "0.8696",
+            "to": "0.9130"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0022",
+          "order": 22,
+          "kind": "paragraph",
+          "text": "Do not cut off flags that come on in perfect order. Do not strike a formation that stands in full array. This is mastery of change.",
+          "spine": {
+            "from": "0.9130",
+            "to": "0.9565"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-07.seg-0023",
+          "order": 23,
+          "kind": "paragraph",
+          "text": "So the rule in war is this. Do not face an enemy on high ground. Do not meet one who has a hill at his back. Do not follow one who pretends to run. Do not attack his keenest troops. Do not swallow the bait he offers. Do not block an army on its way home. When you surround an army, leave a gap. Do not press a desperate enemy. This is the rule in war.",
+          "spine": {
+            "from": "0.9565",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-08",
+      "order": 8,
+      "label": "Chapter VIII",
+      "title": "The Nine Changes",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The rule in war is this. The general receives his orders from the ruler, brings the army together and gathers the troops.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.1111"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "On rough ground, do not camp. On crossroads ground, join with your allies. On cut-off ground, do not linger. On hemmed-in ground, use strategy. On death ground, fight.",
+          "spine": {
+            "from": "0.1111",
+            "to": "0.2222"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "There are roads not to be taken, armies not to be struck, cities not to be attacked, ground not to be contested, and orders from the ruler not to be accepted.",
+          "spine": {
+            "from": "0.2222",
+            "to": "0.3333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "So the general who sees through to the advantages of the nine changes knows how to wage war. The general who does not see through to the advantages of the nine changes, though he knows the terrain, cannot get the advantage of the ground. One who commands troops and does not know the art of the nine changes, though he knows the advantages of the ground, cannot get the use of his men.",
+          "spine": {
+            "from": "0.3333",
+            "to": "0.4444"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "That is why the wise man, in his thinking, always mixes advantage and harm. With the advantage mixed in, his work can be carried through. With the harm mixed in, his troubles can be undone.",
+          "spine": {
+            "from": "0.4444",
+            "to": "0.5556"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "That is why you bend the other princes with harm, keep them busy with tasks, and make them run with gain.",
+          "spine": {
+            "from": "0.5556",
+            "to": "0.6667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "So the rule in war is this. Do not count on the enemy's not coming; count on our being ready for him. Do not count on his not attacking; count on our having made ourselves impossible to attack.",
+          "spine": {
+            "from": "0.6667",
+            "to": "0.7778"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "So there are five dangers in a general. If he is bent on dying, he can be killed. If he is bent on living, he can be captured. If he is quick to anger, he can be goaded. If he is proud of his clean name, he can be shamed. If he loves his people, he can be harried.",
+          "spine": {
+            "from": "0.7778",
+            "to": "0.8889"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-08.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "These five are faults in a general and disasters in war. When an army is overturned and its general killed, it is always by these five dangers. They must be examined.",
+          "spine": {
+            "from": "0.8889",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-09",
+      "order": 9,
+      "label": "Chapter IX",
+      "title": "The Army on the March",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: On placing an army and reading the enemy. Cross mountains by keeping to the valleys. Face the sunlit side and camp high. If the fight is on a height, do not climb up to it. This is for an army in the mountains.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0417"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "After crossing a river, be sure to move far from it. When an invader crosses a river toward you, do not meet him in the water. Let half his men get across and then strike; that is to your advantage.",
+          "spine": {
+            "from": "0.0417",
+            "to": "0.0833"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "If you want to fight, do not meet the invader close beside the water. Face the sunlit side and camp high. Do not face against the current. This is for an army by the water.",
+          "spine": {
+            "from": "0.0833",
+            "to": "0.1250"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "In crossing salt marshes, only get out quickly and do not linger. If you meet an army in the middle of a salt marsh, keep close to the water and grass and put the trees at your back. This is for an army in the salt marshes.",
+          "spine": {
+            "from": "0.1250",
+            "to": "0.1667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "On level land, camp where the going is easy, with high ground to your right and rear, death in front and life behind. This is for an army on level land.",
+          "spine": {
+            "from": "0.1667",
+            "to": "0.2083"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "The advantages of these four ways of placing an army are how the Yellow Emperor defeated the four emperors.",
+          "spine": {
+            "from": "0.2083",
+            "to": "0.2500"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "An army likes the high and hates the low. It prizes the sunny side and thinks little of the shade. It looks after its health and camps on solid ground. An army free of the hundred sicknesses is called sure to win.",
+          "spine": {
+            "from": "0.2500",
+            "to": "0.2917"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "On hills and embankments, be sure to take the sunny side, with the slope to your right and rear. This is an advantage for the army and a help from the ground.",
+          "spine": {
+            "from": "0.2917",
+            "to": "0.3333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "When it has rained upstream and the water comes down foaming, if you mean to wade across, wait until it settles.",
+          "spine": {
+            "from": "0.3333",
+            "to": "0.3750"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Where the ground has sheer ravines, heaven's wells, heaven's prisons, heaven's nets, heaven's pits and heaven's cracks, leave quickly and do not go near. We keep far from them and let the enemy be near them. We face them and let the enemy have them at his back.",
+          "spine": {
+            "from": "0.3750",
+            "to": "0.4167"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "When there are steep and blocked places beside the army, ponds and hollows, reeds and rushes, woods and thick undergrowth, search them carefully, again and again. These are where ambushes and spies hide.",
+          "spine": {
+            "from": "0.4167",
+            "to": "0.4583"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "When the enemy is near and quiet, he is relying on his steep ground. When he is far and challenges you to battle, he wants you to advance. When he is camped on easy ground, there is some advantage in it for him.",
+          "spine": {
+            "from": "0.4583",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "When the trees move, he is coming. When there are many screens set up in the grass, he means to make you doubt. When birds fly up, there is an ambush. When animals bolt, a hidden force is on its way.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5417"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "When the dust rises high and sharp, chariots are coming. When it is low and wide, foot soldiers are coming. When it is scattered in thin lines, they are gathering firewood. When it is slight and comes and goes, they are making camp.",
+          "spine": {
+            "from": "0.5417",
+            "to": "0.5833"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "When his words are humble and his preparations increase, he will advance. When his words are fierce and he drives forward, he will retreat. When the light chariots come out first and take the sides, he is forming for battle. When he asks for peace with nothing agreed beforehand, he is plotting. When his men run about and the troops fall into line, the appointed moment has come. When half advance and half fall back, he is luring you.",
+          "spine": {
+            "from": "0.5833",
+            "to": "0.6250"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "When they stand leaning on their weapons, they are hungry. When those who draw water drink first, they are thirsty. When they see an advantage and do not go for it, they are worn out.",
+          "spine": {
+            "from": "0.6250",
+            "to": "0.6667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "Where birds gather, the place is empty. When they call out in the night, they are afraid. When the army is unsettled, the general has no weight. When the flags and banners shift about, there is disorder. When the officers are angry, the men are tired.",
+          "spine": {
+            "from": "0.6667",
+            "to": "0.7083"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "When they feed grain to the horses and eat meat, when the army no longer hangs up its cooking pots and the men do not go back to their quarters, they are a desperate enemy.",
+          "spine": {
+            "from": "0.7083",
+            "to": "0.7500"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0019",
+          "order": 19,
+          "kind": "paragraph",
+          "text": "When the general talks to his men slowly, in a low and anxious voice, he has lost them. When rewards come often, he is in a tight corner. When punishments come often, he is in distress. To be harsh with the men first and afraid of them afterward is the height of poor judgment.",
+          "spine": {
+            "from": "0.7500",
+            "to": "0.7917"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0020",
+          "order": 20,
+          "kind": "paragraph",
+          "text": "When his envoys come with gifts and apologies, he wants a rest. When his troops come out to face you in anger, and for a long time neither join battle nor withdraw, watch him with great care.",
+          "spine": {
+            "from": "0.7917",
+            "to": "0.8333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0021",
+          "order": 21,
+          "kind": "paragraph",
+          "text": "In war more men are not better. Only do not advance on force alone. It is enough to gather your strength, read the enemy and take him; that is all. Whoever does not think ahead and makes light of the enemy is sure to be captured by him.",
+          "spine": {
+            "from": "0.8333",
+            "to": "0.8750"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0022",
+          "order": 22,
+          "kind": "paragraph",
+          "text": "If you punish soldiers before they are attached to you, they will not submit, and if they do not submit they are hard to use. If the soldiers are attached to you and punishments are not carried out, they cannot be used.",
+          "spine": {
+            "from": "0.8750",
+            "to": "0.9167"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0023",
+          "order": 23,
+          "kind": "paragraph",
+          "text": "So command them by gentle means and bring them into line by force. This is called being sure to win.",
+          "spine": {
+            "from": "0.9167",
+            "to": "0.9583"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-09.seg-0024",
+          "order": 24,
+          "kind": "paragraph",
+          "text": "If orders are always carried out and the people are taught by them, the people submit. If orders are not always carried out and the people are taught by them, the people do not submit. When orders are always carried out, the general and his men are at one.",
+          "spine": {
+            "from": "0.9583",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-10",
+      "order": 10,
+      "label": "Chapter X",
+      "title": "Terrain",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: Terrain may be open, snaring, a standoff, narrow, steep or distant.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0455"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "Where we can go and he can come, it is called open. On open terrain, be first to take the high and sunny ground and keep your supply roads clear. Then to fight is to your advantage.",
+          "spine": {
+            "from": "0.0455",
+            "to": "0.0909"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Where it is possible to go and hard to come back, it is called snaring. On snaring terrain, if the enemy is unprepared, go out and beat him. If the enemy is prepared and you go out and do not beat him, it is hard to come back, and that is against you.",
+          "spine": {
+            "from": "0.0909",
+            "to": "0.1364"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "Where it is against us to go out and against him to go out, it is called a standoff. On standoff terrain, even if the enemy holds out a gain to us, we do not go out. We draw back and leave, and when half the enemy has come out we strike. That is to our advantage.",
+          "spine": {
+            "from": "0.1364",
+            "to": "0.1818"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "On narrow terrain, if we take it first, we must fill it and wait for the enemy. If the enemy takes it first, do not follow him in if he has filled it. Follow him in if he has not.",
+          "spine": {
+            "from": "0.1818",
+            "to": "0.2273"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "On steep terrain, if we take it first, we must hold the high and sunny ground and wait for the enemy. If the enemy takes it first, draw back and leave. Do not follow him.",
+          "spine": {
+            "from": "0.2273",
+            "to": "0.2727"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "On distant terrain, when the two sides are evenly matched, it is hard to provoke a battle, and to fight is against you.",
+          "spine": {
+            "from": "0.2727",
+            "to": "0.3182"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "These six are the way of the ground. They are the general's highest charge. They must be examined.",
+          "spine": {
+            "from": "0.3182",
+            "to": "0.3636"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So an army may run, go slack, sink, collapse, fall into disorder or be routed. These six are not disasters from heaven. They are the general's faults.",
+          "spine": {
+            "from": "0.3636",
+            "to": "0.4091"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "When the two sides are evenly matched and one is sent to strike ten, it is called running. When the soldiers are strong and the officers weak, it is called going slack. When the officers are strong and the soldiers weak, it is called sinking.",
+          "spine": {
+            "from": "0.4091",
+            "to": "0.4545"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "When the senior officers are angry and will not obey, and on meeting the enemy fight on their own out of resentment, and the general does not know what they can do, it is called collapse.",
+          "spine": {
+            "from": "0.4545",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "When the general is weak and not strict, when his teaching is not clear, when officers and soldiers have no settled duties and the troops are drawn up every which way, it is called disorder.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5455"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "When the general cannot read the enemy, sends few against many and the weak to strike the strong, and the army has no picked men at its front, it is called rout.",
+          "spine": {
+            "from": "0.5455",
+            "to": "0.5909"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "These six are the way to defeat. They are the general's highest charge. They must be examined.",
+          "spine": {
+            "from": "0.5909",
+            "to": "0.6364"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Terrain is the army's helper. To read the enemy and shape the victory, to calculate what is steep and narrow, far and near: this is the way of the highest general. One who knows this and fights is sure to win. One who does not know it and fights is sure to lose.",
+          "spine": {
+            "from": "0.6364",
+            "to": "0.6818"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "So if the way of the battle is sure victory and the ruler says not to fight, you may fight all the same. If the way of the battle is not victory and the ruler says you must fight, you may decline to fight.",
+          "spine": {
+            "from": "0.6818",
+            "to": "0.7273"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "That is why the general who advances without seeking a name and retreats without dodging blame, whose only care is to protect the people and whose gain is his ruler's gain, is the treasure of the state.",
+          "spine": {
+            "from": "0.7273",
+            "to": "0.7727"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "Look on your soldiers as infants, and they will go with you into the deepest gorges. Look on your soldiers as your own beloved sons, and they will die with you.",
+          "spine": {
+            "from": "0.7727",
+            "to": "0.8182"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0019",
+          "order": 19,
+          "kind": "paragraph",
+          "text": "But if you are generous and cannot make them work, loving and cannot give them orders, and when they are disorderly cannot bring them to order, they are like spoiled children and cannot be used.",
+          "spine": {
+            "from": "0.8182",
+            "to": "0.8636"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0020",
+          "order": 20,
+          "kind": "paragraph",
+          "text": "To know that our soldiers can strike, and not know that the enemy cannot be struck, is half a victory. To know that the enemy can be struck, and not know that our soldiers cannot strike, is half a victory. To know that the enemy can be struck, and know that our soldiers can strike, and not know that the terrain is not one to fight on, is half a victory.",
+          "spine": {
+            "from": "0.8636",
+            "to": "0.9091"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0021",
+          "order": 21,
+          "kind": "paragraph",
+          "text": "So one who knows war moves and does not lose his way, acts and is never at a loss.",
+          "spine": {
+            "from": "0.9091",
+            "to": "0.9545"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-10.seg-0022",
+          "order": 22,
+          "kind": "paragraph",
+          "text": "So it is said: Know the other side and know yourself, and victory will not be in danger. Know heaven and know earth, and victory can be whole.",
+          "spine": {
+            "from": "0.9545",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-11",
+      "order": 11,
+      "label": "Chapter XI",
+      "title": "The Nine Grounds",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: The rule in war is this. There is scattering ground, light ground, contested ground, meeting ground, crossroads ground, heavy ground, rough ground, hemmed-in ground and death ground.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0244"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "When a prince fights on his own land, it is scattering ground. When he has entered another's land, but not deeply, it is light ground. Ground that is an advantage to us if we take it and an advantage to him if he takes it is contested ground.",
+          "spine": {
+            "from": "0.0244",
+            "to": "0.0488"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "Ground where we can go and he can come is meeting ground. Ground where the lands of three princes join, so that whoever gets there first wins the multitudes of the world, is crossroads ground.",
+          "spine": {
+            "from": "0.0488",
+            "to": "0.0732"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "When he has entered deep into another's land, with many walled cities and towns at his back, it is heavy ground. Mountains and forests, steep and blocked places, marshes and swamps, all roads that are hard to travel, are rough ground.",
+          "spine": {
+            "from": "0.0732",
+            "to": "0.0976"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "Ground where the way in is narrow and the way back is roundabout, where his few can strike our many, is hemmed-in ground. Ground where you survive if you fight at once and perish if you do not is death ground.",
+          "spine": {
+            "from": "0.0976",
+            "to": "0.1220"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "That is why on scattering ground you do not fight. On light ground, do not stop. On contested ground, do not attack. On meeting ground, do not let yourself be cut off. On crossroads ground, join with your allies. On heavy ground, plunder. On rough ground, keep moving. On hemmed-in ground, use strategy. On death ground, fight.",
+          "spine": {
+            "from": "0.1220",
+            "to": "0.1463"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Those who were called skilled in war in ancient times could keep the enemy's front and rear from reaching each other, his many and his few from relying on each other, his noble and his common men from rescuing each other, those above and those below from holding together. His soldiers were scattered and could not be gathered; his troops, when they came together, could not be put in order.",
+          "spine": {
+            "from": "0.1463",
+            "to": "0.1707"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "Move when it is to your advantage; when it is not, stay where you are.",
+          "spine": {
+            "from": "0.1707",
+            "to": "0.1951"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "May I ask: \"If the enemy is many and in good order and about to come, how do we wait for him?\" I say: \"First seize what he loves, and he will listen.\"",
+          "spine": {
+            "from": "0.1951",
+            "to": "0.2195"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "So it is the nature of war that speed rules. Take the enemy before he is ready, go by roads he does not expect, and attack where he is not on guard.",
+          "spine": {
+            "from": "0.2195",
+            "to": "0.2439"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "The way of an invader is this. Go in deep and the men hold together, and the defender cannot overcome you. Plunder the rich fields and the whole army has enough to eat.",
+          "spine": {
+            "from": "0.2439",
+            "to": "0.2683"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "Look after the men with care and do not tire them. Gather their spirit and store up their strength. Move the troops and lay your plans so that no one can fathom them.",
+          "spine": {
+            "from": "0.2683",
+            "to": "0.2927"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Throw them where there is nowhere to go, and they will die before they run. If they will die, what can they not do? Officers and men will give all their strength.",
+          "spine": {
+            "from": "0.2927",
+            "to": "0.3171"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "Soldiers sunk deep in danger have no fear. With nowhere to go they stand firm. Deep in enemy land they hold together. With no choice left, they fight.",
+          "spine": {
+            "from": "0.3171",
+            "to": "0.3415"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "That is why such troops are watchful without being drilled, do what is wanted without being asked, are loyal without being bound, and can be trusted without being ordered.",
+          "spine": {
+            "from": "0.3415",
+            "to": "0.3659"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "Forbid omens and do away with doubts, and until death they will think of going nowhere.",
+          "spine": {
+            "from": "0.3659",
+            "to": "0.3902"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "If our men have no wealth to spare, it is not because they dislike goods. If they have no life to spare, it is not because they dislike long years.",
+          "spine": {
+            "from": "0.3902",
+            "to": "0.4146"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "On the day the order goes out, the tears of the men who are sitting soak their collars, and the tears of those lying down run across their cheeks. But throw them where there is nowhere to go, and they have the courage of Chu and Kuei.",
+          "spine": {
+            "from": "0.4146",
+            "to": "0.4390"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0019",
+          "order": 19,
+          "kind": "paragraph",
+          "text": "So one skilled in war is like the shuai-jan. The shuai-jan is a snake of Mount Ch'ang. Strike its head and the tail comes at you. Strike its tail and the head comes at you. Strike its middle and head and tail both come at you.",
+          "spine": {
+            "from": "0.4390",
+            "to": "0.4634"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0020",
+          "order": 20,
+          "kind": "paragraph",
+          "text": "May I ask: \"Can an army be made like the shuai-jan?\" I say: \"It can. The men of Wu and the men of Yüeh hate each other. Yet when they are crossing a river in the same boat and meet a storm, they help each other like the left hand and the right.\"",
+          "spine": {
+            "from": "0.4634",
+            "to": "0.4878"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0021",
+          "order": 21,
+          "kind": "paragraph",
+          "text": "That is why tying the horses together and burying the chariot wheels is not enough to rely on. To level their courage so that they are as one is the way of command. To get the best from both the hard and the soft is the pattern of the ground.",
+          "spine": {
+            "from": "0.4878",
+            "to": "0.5122"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0022",
+          "order": 22,
+          "kind": "paragraph",
+          "text": "So one skilled in war leads the army as if he led one man by the hand. They have no choice.",
+          "spine": {
+            "from": "0.5122",
+            "to": "0.5366"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0023",
+          "order": 23,
+          "kind": "paragraph",
+          "text": "The business of the general is to be still and so unreadable, upright and so in order.",
+          "spine": {
+            "from": "0.5366",
+            "to": "0.5610"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0024",
+          "order": 24,
+          "kind": "paragraph",
+          "text": "He can dull the ears and eyes of his officers and men and keep them without knowledge. He changes his arrangements and alters his plans, so that no one understands. He shifts his camp and takes roundabout roads, so that no one can work out what he intends.",
+          "spine": {
+            "from": "0.5610",
+            "to": "0.5854"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0025",
+          "order": 25,
+          "kind": "paragraph",
+          "text": "When the commander brings them to the appointed hour, it is like climbing a height and kicking away the ladder. The commander leads them deep into the land of the princes and releases the trigger. He burns the boats and breaks the cooking pots. He drives them like a flock of sheep, driven this way and driven that way, and none knows where they are going.",
+          "spine": {
+            "from": "0.5854",
+            "to": "0.6098"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0026",
+          "order": 26,
+          "kind": "paragraph",
+          "text": "To gather the whole army and throw it into danger: this is called the business of the general.",
+          "spine": {
+            "from": "0.6098",
+            "to": "0.6341"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0027",
+          "order": 27,
+          "kind": "paragraph",
+          "text": "The changes of the nine grounds, the advantages of drawing in and stretching out, the pattern of human feeling: these must be examined.",
+          "spine": {
+            "from": "0.6341",
+            "to": "0.6585"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0028",
+          "order": 28,
+          "kind": "paragraph",
+          "text": "The way of an invader is this. Deep in, the men hold together; shallow in, they scatter. When you leave your own state and take the army across the border, it is cut-off ground. Where roads lead out on all four sides, it is crossroads ground. When you have gone in deep, it is heavy ground. When you have gone in a little way, it is light ground. Where there are strongholds behind and a narrow way ahead, it is hemmed-in ground. Where there is nowhere to go, it is death ground.",
+          "spine": {
+            "from": "0.6585",
+            "to": "0.6829"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0029",
+          "order": 29,
+          "kind": "paragraph",
+          "text": "That is why on scattering ground I would make the men of one purpose. On light ground I would keep them close together. On contested ground I would hurry up my rear. On meeting ground I would see to my defenses. On crossroads ground I would make my alliances firm. On heavy ground I would keep the food coming. On rough ground I would press on along the road. On hemmed-in ground I would block the gap. On death ground I would show them that they will not live.",
+          "spine": {
+            "from": "0.6829",
+            "to": "0.7073"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0030",
+          "order": 30,
+          "kind": "paragraph",
+          "text": "For it is the nature of soldiers to resist when surrounded, to fight when there is no choice, and to follow when things have gone past all limit.",
+          "spine": {
+            "from": "0.7073",
+            "to": "0.7317"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0031",
+          "order": 31,
+          "kind": "paragraph",
+          "text": "That is why whoever does not know the plans of the other princes cannot make alliances beforehand. Whoever does not know the form of the mountains and forests, the steep and blocked places, the marshes and swamps, cannot march an army. Whoever does not use local guides cannot get the advantage of the ground.",
+          "spine": {
+            "from": "0.7317",
+            "to": "0.7561"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0032",
+          "order": 32,
+          "kind": "paragraph",
+          "text": "Whoever does not know one of these four or five does not have the army of an overlord.",
+          "spine": {
+            "from": "0.7561",
+            "to": "0.7805"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0033",
+          "order": 33,
+          "kind": "paragraph",
+          "text": "When the army of an overlord attacks a great state, that state cannot gather its forces. When its power bears down on the enemy, his allies cannot join him.",
+          "spine": {
+            "from": "0.7805",
+            "to": "0.8049"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0034",
+          "order": 34,
+          "kind": "paragraph",
+          "text": "That is why the overlord does not compete for the alliances of the world or build up the power of others in the world. He follows his own purposes, his power bears down on the enemy, and so the enemy's cities can be taken and his state overthrown.",
+          "spine": {
+            "from": "0.8049",
+            "to": "0.8293"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0035",
+          "order": 35,
+          "kind": "paragraph",
+          "text": "Give rewards outside the rules. Post orders outside the regulations. Drive the whole army as if you were directing one man.",
+          "spine": {
+            "from": "0.8293",
+            "to": "0.8537"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0036",
+          "order": 36,
+          "kind": "paragraph",
+          "text": "Drive them with the task; do not tell them the reasons. Drive them with the advantage; do not tell them the harm.",
+          "spine": {
+            "from": "0.8537",
+            "to": "0.8780"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0037",
+          "order": 37,
+          "kind": "paragraph",
+          "text": "Throw them onto ground where they must perish, and they will survive. Sink them in death ground, and they will live. Only when the men are sunk in harm can they decide victory and defeat.",
+          "spine": {
+            "from": "0.8780",
+            "to": "0.9024"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0038",
+          "order": 38,
+          "kind": "paragraph",
+          "text": "So the business of war lies in pretending to go along with the enemy's intentions. Bring your force against him in one direction, and from a thousand li away you kill his general. This is called accomplishing the thing by skill.",
+          "spine": {
+            "from": "0.9024",
+            "to": "0.9268"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0039",
+          "order": 39,
+          "kind": "paragraph",
+          "text": "That is why, on the day war is decided, you close the passes, break the tallies and let no envoys through. In the temple hall you press the matter hard, to settle the plan.",
+          "spine": {
+            "from": "0.9268",
+            "to": "0.9512"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0040",
+          "order": 40,
+          "kind": "paragraph",
+          "text": "When the enemy opens his door, be sure to go in at once. Get first to what he loves, and keep your hour hidden from him. Walk the marked line and follow the enemy, until the battle is decided.",
+          "spine": {
+            "from": "0.9512",
+            "to": "0.9756"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-11.seg-0041",
+          "order": 41,
+          "kind": "paragraph",
+          "text": "That is why at first you are like a maiden, and the enemy opens his door. Afterward you are like a hare let loose, and the enemy is too late to shut you out.",
+          "spine": {
+            "from": "0.9756",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-12",
+      "order": 12,
+      "label": "Chapter XII",
+      "title": "Attack by Fire",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: There are five kinds of attack by fire. The first is to burn men; the second, to burn stores; the third, to burn baggage trains; the fourth, to burn storehouses; the fifth, to burn columns on the march.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0625"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "To use fire there must be the right conditions, and the materials for fire must always be ready.",
+          "spine": {
+            "from": "0.0625",
+            "to": "0.1250"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "There is a season for setting fires and there are days for starting them. The season is when the weather is dry. The days are when the moon is in the Winnowing Basket, the Wall, the Wings or the Chariot Board. These four constellations mark the days when the wind rises.",
+          "spine": {
+            "from": "0.1250",
+            "to": "0.1875"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "In attack by fire you must answer each of the five changes of fire as it comes.",
+          "spine": {
+            "from": "0.1875",
+            "to": "0.2500"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "When fire breaks out inside, answer it early from outside.",
+          "spine": {
+            "from": "0.2500",
+            "to": "0.3125"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "When fire breaks out and the enemy's troops stay quiet, wait and do not attack. Let the fire reach its height. Then follow it up if you can, and if you cannot, stop.",
+          "spine": {
+            "from": "0.3125",
+            "to": "0.3750"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "When fire can be set from outside, do not wait for it inside. Set it when the time is right.",
+          "spine": {
+            "from": "0.3750",
+            "to": "0.4375"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "When fire is set upwind, do not attack from downwind.",
+          "spine": {
+            "from": "0.4375",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "A wind by day lasts long. A wind by night dies down.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5625"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Every army must know the five changes of fire and keep watch for them by calculation.",
+          "spine": {
+            "from": "0.5625",
+            "to": "0.6250"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "So one who uses fire to help an attack is clear-sighted. One who uses water to help an attack is strong. Water can cut an enemy off; it cannot take what he has.",
+          "spine": {
+            "from": "0.6250",
+            "to": "0.6875"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "To win battles and take what you attack, and not follow up what you have achieved, is ill-omened. It is named \"waste and delay.\"",
+          "spine": {
+            "from": "0.6875",
+            "to": "0.7500"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "So it is said: the clear-sighted ruler thinks it through, and the good general follows it up. Do not move unless there is advantage. Do not use troops unless there is something to gain. Do not fight unless you are in danger.",
+          "spine": {
+            "from": "0.7500",
+            "to": "0.8125"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "A ruler must not raise an army out of anger. A general must not give battle out of resentment. Move when it is to your advantage; when it is not, stay where you are.",
+          "spine": {
+            "from": "0.8125",
+            "to": "0.8750"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Anger can turn back to joy, and resentment can turn back to gladness. But a state that has perished cannot be brought back, and the dead cannot be brought back to life.",
+          "spine": {
+            "from": "0.8750",
+            "to": "0.9375"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-12.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "So the clear-sighted ruler is careful, and the good general is on his guard. This is the way to keep the state safe and the army whole.",
+          "spine": {
+            "from": "0.9375",
+            "to": "1.0000"
+          }
+        }
+      ]
+    },
+    {
+      "id": "edition.the-art-of-war.lectio-modern.book-13",
+      "order": 13,
+      "label": "Chapter XIII",
+      "title": "The Use of Spies",
+      "segments": [
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0001",
+          "order": 1,
+          "kind": "paragraph",
+          "text": "Master Sun said: When an army of a hundred thousand is raised and sent out a thousand li, what the common people spend and what the government provides come to a thousand pieces of gold a day. There is turmoil at home and in the field, people are worn out on the roads, and seven hundred thousand households cannot do their work.",
+          "spine": {
+            "from": "0.0000",
+            "to": "0.0556"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0002",
+          "order": 2,
+          "kind": "paragraph",
+          "text": "The two sides hold each other for years to contend for the victory of a single day. To begrudge titles, pay and a hundred pieces of gold, and so not know the enemy's condition, is the height of inhumanity. Such a man is no general of men, no help to his ruler, no master of victory.",
+          "spine": {
+            "from": "0.0556",
+            "to": "0.1111"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0003",
+          "order": 3,
+          "kind": "paragraph",
+          "text": "So what lets the clear-sighted ruler and the able general move and beat the enemy, and achieve more than the crowd, is foreknowledge.",
+          "spine": {
+            "from": "0.1111",
+            "to": "0.1667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0004",
+          "order": 4,
+          "kind": "paragraph",
+          "text": "Foreknowledge cannot be had from ghosts and spirits. It cannot be drawn from the likeness of past events. It cannot be proved by measurement. It must be had from people, people who know the enemy's condition.",
+          "spine": {
+            "from": "0.1667",
+            "to": "0.2222"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0005",
+          "order": 5,
+          "kind": "paragraph",
+          "text": "So there are five kinds of spy to use: local spies, inside spies, turned spies, dead spies and living spies.",
+          "spine": {
+            "from": "0.2222",
+            "to": "0.2778"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0006",
+          "order": 6,
+          "kind": "paragraph",
+          "text": "When all five are at work and no one knows their ways, it is called \"the godlike thread,\" and it is the ruler's treasure.",
+          "spine": {
+            "from": "0.2778",
+            "to": "0.3333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0007",
+          "order": 7,
+          "kind": "paragraph",
+          "text": "Local spies are people of the enemy's countryside, put to use. Inside spies are the enemy's officials, put to use. Turned spies are the enemy's spies, put to use.",
+          "spine": {
+            "from": "0.3333",
+            "to": "0.3889"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0008",
+          "order": 8,
+          "kind": "paragraph",
+          "text": "For dead spies, we put out false information, let our own spies learn of it, and have them pass it to the enemy's spies. Living spies are those who come back and report.",
+          "spine": {
+            "from": "0.3889",
+            "to": "0.4444"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0009",
+          "order": 9,
+          "kind": "paragraph",
+          "text": "So in all the business of the whole army, no one is closer than the spy, no reward is richer than the spy's, and no business is more secret than the spy's.",
+          "spine": {
+            "from": "0.4444",
+            "to": "0.5000"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0010",
+          "order": 10,
+          "kind": "paragraph",
+          "text": "Without a sage's wisdom you cannot use spies. Without humanity and a sense of what is right you cannot direct spies. Without subtlety you cannot get the truth from spies.",
+          "spine": {
+            "from": "0.5000",
+            "to": "0.5556"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0011",
+          "order": 11,
+          "kind": "paragraph",
+          "text": "Subtle, subtle! There is nowhere that spies are not used.",
+          "spine": {
+            "from": "0.5556",
+            "to": "0.6111"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0012",
+          "order": 12,
+          "kind": "paragraph",
+          "text": "If a spy's business is heard of before its time, the spy and those he told all die.",
+          "spine": {
+            "from": "0.6111",
+            "to": "0.6667"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0013",
+          "order": 13,
+          "kind": "paragraph",
+          "text": "Whatever army you want to strike, whatever city you want to attack, whatever man you want to kill, you must first know the names of the general in charge, his attendants, his ushers, his gatekeepers and his household men. Order your spies to find them out without fail.",
+          "spine": {
+            "from": "0.6667",
+            "to": "0.7222"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0014",
+          "order": 14,
+          "kind": "paragraph",
+          "text": "You must seek out the enemy's spies who have come to spy on you. Offer them gain, guide them, give them lodging. In this way turned spies can be had and used.",
+          "spine": {
+            "from": "0.7222",
+            "to": "0.7778"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0015",
+          "order": 15,
+          "kind": "paragraph",
+          "text": "Through what the turned spy tells you, local spies and inside spies can be had and directed. Through what he tells you, the dead spy's false information can be carried to the enemy. Through what he tells you, the living spy can be sent out and brought back on time.",
+          "spine": {
+            "from": "0.7778",
+            "to": "0.8333"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0016",
+          "order": 16,
+          "kind": "paragraph",
+          "text": "The ruler must know the business of all five kinds of spy, and knowing it depends on the turned spy. So the turned spy must be treated generously.",
+          "spine": {
+            "from": "0.8333",
+            "to": "0.8889"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0017",
+          "order": 17,
+          "kind": "paragraph",
+          "text": "In ancient times, when the Yin rose, I Chih was in Hsia. When the Chau rose, Lü Ya was in Yin.",
+          "spine": {
+            "from": "0.8889",
+            "to": "0.9444"
+          }
+        },
+        {
+          "id": "edition.the-art-of-war.lectio-modern.book-13.seg-0018",
+          "order": 18,
+          "kind": "paragraph",
+          "text": "So the clear-sighted ruler and the able general who can make spies of the wisest men are sure to achieve great things. This is the essential thing in war. It is what the whole army relies on to move.",
+          "spine": {
+            "from": "0.9444",
+            "to": "1.0000"
+          }
+        }
+      ]
+    }
+  ]
+}

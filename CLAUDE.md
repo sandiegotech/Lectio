@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 **Lectio** — an iPad-first reader whose goal is to let anyone today read a great work of the Western canon
 (the Harvard Classics) with ease. The headline feature is the **Lectio Modern Edition**: a fresh, plain-modern-
 English edition of each work produced by deep research, read by default — with one tap to any public-domain
-translation or the original language. The bundle holds 17 works; V1 ships whichever have cleared review (`PLAN.md` §1).
+translation or the original language. The bundle holds 20 works, the launch shelf (`PLAN.md` §1).
 
 One text, three editions of it — the reader, the printed book, the recording — all anchored to the
 same segment ids:

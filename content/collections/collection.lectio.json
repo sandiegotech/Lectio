@@ -80,18 +80,24 @@
       "workId": "work.laozi.tao-te-ching",
       "note": "",
       "part": ""
+    },
+    {
+      "workId": "work.plato.apology-crito-phaedo",
+      "note": "",
+      "part": ""
+    },
+    {
+      "workId": "work.sun-tzu.the-art-of-war",
+      "note": "",
+      "part": ""
+    },
+    {
+      "workId": "work.epictetus.golden-sayings",
+      "note": "",
+      "part": ""
     }
   ],
   "planned": [
-    {
-      "title": "The Art of War",
-      "author": "Sun Tzu",
-      "era": "500–401 BCE",
-      "part": "",
-      "note": "Thirteen chapters: the supreme excellence is to win without fighting, and every battle is decided before it is joined.",
-      "tradition": "East",
-      "cover": "collections/book-covers/eastern-art-of-war.jpg"
-    },
     {
       "title": "Don Quixote",
       "author": "Miguel de Cervantes",
