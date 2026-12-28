@@ -19,6 +19,12 @@ SITE_ROOT="$(cd .. && pwd)/site"
 [ -f "$SITE_ROOT/index.html" ] && [ -f "$SITE_ROOT/catalog.json" ] || {
   echo "error: no built site at $SITE_ROOT (run python3 tools/site.py --check)" >&2; exit 1; }
 
+# Every image, stylesheet and script a page asks for must be a file in the built site.
+# Stops the deploy (set -e) and names each bad reference. audio/ and motion/ are published
+# separately (see below), so references into them are not looked for on disk.
+echo "→ Checking image, stylesheet and script references"
+python3 ./check_assets.py --root "$SITE_ROOT" --elsewhere audio motion
+
 if [ "${1:-}" != "--site" ]; then
   echo "→ Deploying stack $STACK"
   aws cloudformation deploy --template-file template.yaml --stack-name "$STACK" --region "$REGION" \
