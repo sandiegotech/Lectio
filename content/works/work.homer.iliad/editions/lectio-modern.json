@@ -7,7 +7,7 @@
   "provenance": {
     "source": "lectio",
     "rightsStatus": "lectio-original",
-    "rightsNote": "Lectio Edition (SDIT): a synthesis of the full translation tradition — Pope (1715) and Lang/Leaf/Myers (1882) and Butler (1898) in the public domain, informed by the major modern renderings (Lattimore 1951, Fagles 1990, Wilson 2017) as research and checked against the Greek. No copyrighted translation is reproduced; the rendering is original modern English. Reviewed for fidelity. This is SDIT's own edition, not a historical translation.",
+    "rightsNote": "Lectio Edition (SDIT): a synthesis of the full translation tradition — Pope (1715) and Lang/Leaf/Myers (1882) and Butler (1898) in the public domain, informed by the major modern renderings (Lattimore 1951, Fagles 1990, Wilson 2023) as research and checked against the Greek. No copyrighted translation is reproduced; the rendering is original modern English. Reviewed for fidelity. This is SDIT's own edition, not a historical translation.",
     "retrievedDate": "2026-06-15",
     "aiModel": "claude-opus-4-8",
     "aiSourceEditionId": "edition.iliad.pope-1715",
@@ -18,7 +18,7 @@
       "Lang, Leaf & Myers, prose (1882, public domain)",
       "Richmond Lattimore (1951, consulted for Greek fidelity)",
       "Robert Fagles (1990, consulted for narrative energy)",
-      "Emily Wilson (2017, consulted for accuracy)",
+      "Emily Wilson (2023, consulted for accuracy)",
       "the Greek (Homeric text)"
     ],
     "tokensEstimated": 612686,
@@ -34,7 +34,7 @@
       "phrase": "μῆνις (mēnis)",
       "older": "“wrath” (Pope), “anger” (Butler)",
       "lectio": "“rage”",
-      "note": "The poem’s first word. Mēnis is a rare, heavy word Homer uses almost only for the anger of gods — a destructive, near-sacred fury, not ordinary anger. Recent translators (Lattimore, Fagles, Wilson) favor ‘rage’ for its weight; Lectio follows them."
+      "note": "The poem’s first word. Mēnis is a rare, heavy word Homer uses almost only for the anger of gods — a destructive, near-sacred fury, not ordinary anger. Lectio opens with ‘rage’ and repeats it twice in the first sentence, so the reader hears the force of Achilles’ anger before learning its cause."
     },
     {
       "locus": "throughout",
@@ -81,7 +81,7 @@
     {
       "locus": "Book 3, line 64",
       "phrase": "φιλομμειδὴς Ἀφροδίτη (philommeidēs Aphroditē)",
-      "older": "“the laughter-loving goddess” / “the laughter-loving dame” (Pope), name often Latinized to Venus (Butler)",
+      "older": "“the laughter-loving dame” (Pope), name often Latinized to Venus (Butler)",
       "lectio": "“Aphrodite, who loves laughter”",
       "note": "A fixed epithet of the goddess, kept here as Book I keeps Homer’s recurring epithets rather than smoothing them away. It lands with a chill in this book: the goddess of laughter and desire is the one who breaks the duel and bullies Helen into bed. Following Book I, the Latin god-names of the source prose (Venus, Jove, Mars, Minerva, Ulysses) are restored to their Greek forms — Aphrodite, Zeus, Ares, Athena, Odysseus."
     },
@@ -118,21 +118,21 @@
       "phrase": "μένος καὶ θάρσος (menos kai tharsos)",
       "older": "“valour” (Butler), “fills with her force, and warms with all her fires” (Pope)",
       "lectio": "“courage and fire”",
-      "note": "Athena’s gift that launches Diomedes’ aristeia. Menos is battle-fury, the surge of fighting force a god can pour into a man; tharsos is boldness. Homer then literalizes it — Athena kindles real, unwearying fire (pῦr) from the hero’s helmet and shield. Lectio keeps both the inner drive and the visible blaze, so the metaphor and the flame are the same thing, as in the Greek."
+      "note": "Athena’s gift that launches Diomedes’ aristeia. Menos is battle-fury, the surge of fighting force a god can pour into a man; tharsos is boldness. Homer then literalizes it — Athena kindles real, unwearying fire (πῦρ) from the hero’s helmet and shield. Lectio keeps both the inner drive and the visible blaze, so the metaphor and the flame are the same thing, as in the Greek."
     },
     {
       "locus": "Book 5, lines 339–342",
       "phrase": "ἰχώρ / ἄμβροτον αἷμα (ichōr / ambroton haima)",
-      "older": "“ichor” with the gloss kept (Butler); paraphrased to “celestial ichor” / “the blood divine” (Pope)",
+      "older": "“ichor” with the gloss kept (Butler); “a stream immortal,” with the word “ichor” held back until the wound is dressed (Pope)",
       "lectio": "“ichor” — the immortal blood, with Homer’s own explanation kept",
       "note": "When Diomedes spears Aphrodite, what flows is not blood but ichor — and Homer pauses to explain why: the gods eat no bread and drink no wine, so they have no blood as we do, and are called the deathless ones. Lectio keeps the strange word and the strange reasoning intact rather than smoothing it into ‘blood,’ because the alienness — a wounded goddess bleeding something that isn’t blood — is the point of the scene."
     },
     {
       "locus": "Book 5, lines 859–861",
       "phrase": "ὅσσον τ’ ἐννεάχιλοι ἐπίαχον ἢ δεκάχιλοι (Ares’ war cry)",
-      "older": "“as loudly as nine or ten thousand men” (Butler), “loud as the roar...of ten thousand” (Pope)",
+      "older": "“as loudly as nine or ten thousand men” (Butler), “When shouting millions shake the thundering field” (Pope)",
       "lectio": "“loud as the war cry of nine thousand men, ten thousand”",
-      "note": "When Athena drives Diomedes’ spear into Ares, the war-god screams with the volume of an army. Homer’s number is doubled and rising — nine thousand or ten thousand — the bard reaching for a figure and then topping it. Lectio keeps both numbers and the climbing rhythm rather than settling on the round ‘ten thousand,’ so the cry keeps growing as you read it."
+      "note": "When Athena drives Diomedes’ spear into Ares, the war-god screams with the volume of an army. Homer’s number is doubled and rising — nine thousand or ten thousand — the bard reaching for a figure and then topping it. Lectio keeps both numbers and the climbing rhythm rather than rounding them to one figure or, as Pope does, swelling them to ‘millions,’ so the cry keeps growing as you read it."
     },
     {
       "locus": "Book 6, lines 146-149",
@@ -158,7 +158,7 @@
     {
       "locus": "Book 7, lines 282, 293 (Idaeus and Hector on the coming night)",
       "phrase": "νυκτὶ δὲ πείθεσθαι ἀγαθόν",
-      "older": "“the behests of night may not be well gainsaid” (Butler); “the night invades the plain” / heavy paraphrase (Pope)",
+      "older": "“the behests of night may not be well gainsaid” (Butler); “be the night obey’d” (Pope)",
       "lectio": "“it is good to give way to the night”",
       "note": "The herald’s line, repeated by Hector, is plain in the Greek — literally “and it is good to obey night.” Butler reaches for a sonorous archaism that no one would say aloud. Lectio keeps the simple, almost gentle sense — night ends the day’s fighting, and a wise man yields to it — and lets the line recur in Hector’s mouth as it does in Homer."
     },
@@ -186,9 +186,9 @@
     {
       "locus": "Book 8, lines 69–74",
       "phrase": "χρύσεια τάλαντα … δύο κῆρε (chryseia talanta … dyo kēre) — the golden scales",
-      "older": "“balanced his golden scales, and put two fates of death within them” (Butler); “Th’ eternal scales … he weighs” (Pope)",
+      "older": "“balanced his golden scales, and put two fates of death within them” (Butler); “The sire of gods his golden scales suspends” (Pope)",
       "lectio": "“the Father lifted his golden scales. In them he set two fates of death, two heavy dooms … The Greeks’ day sank. Their doom settled down to the ground that feeds us all, while the Trojans’ fate rose toward the sky.”",
-      "note": "Homer’s kerostasia — the weighing of fates. The two kḗre are not abstract ‘fates’ but death-portions, literally ‘slices’ (from keirein, to cut), heavy enough that the loser’s pan sinks to earth. Zeus does not choose the outcome so much as read it: even the king of gods consults the scale. Lectio keeps the doom physical and falling — ‘their doom settled down to the ground that feeds us all’ — and reserves the weight of the image rather than smoothing it to Pope’s tidy ‘eternal scales,’ so the strangeness of a god weighing death like grain survives."
+      "note": "Homer’s kerostasia — the weighing of fates. The two kḗre are not abstract ‘fates’ but death-portions, literally ‘slices’ (from keirein, to cut), heavy enough that the loser’s pan sinks to earth. Zeus does not choose the outcome so much as read it: even the king of gods consults the scale. Lectio keeps the doom physical and falling — ‘their doom settled down to the ground that feeds us all’ — and reserves the weight of the image rather than smoothing it into Pope’s tidy couplet, so the strangeness of a god weighing death like grain survives."
     },
     {
       "locus": "Book 8, lines 555–559",
@@ -228,7 +228,7 @@
     {
       "locus": "Book 10, line 107",
       "phrase": "ἐκ χόλου ἀργαλέοιο (ek cholou argaleoio)",
-      "older": "“if Achilles will lay aside his anger” (Butler); “shou’d stern Achilles to the field repair” (Pope, paraphrasing)",
+      "older": "“if Achilles will lay aside his anger” (Butler); “if the gods ordain / That great Achilles rise and rage again” (Pope, paraphrasing)",
       "lectio": "“if Achilles ever turns his heart back from this bitter anger”",
       "note": "Nestor names the wrath that drives the whole poem — but the Greek word here is cholos (grievous, galling anger), not the rare mēnis that is the poem’s first word and keynote. Following the rule set in Book I, Lectio reserves “rage” for mēnis at its formal naming and renders this everyday reference as “anger,” exactly as it handled the same glancing mention in Books IV and IX. The great word is kept for the great place."
     },
@@ -298,14 +298,14 @@
     {
       "locus": "Book 13, line 837 (the close of the book)",
       "phrase": "αἰθέρα καὶ Διὸς αὐγάς",
-      "older": "“to heaven and to the brightness of Jove’s presence” (Butler), “the bright realms of day” (Pope, expanded)",
+      "older": "“to heaven and to the brightness of Jove’s presence” (Butler), “Shook the fix’d splendours of the throne of Jove” (Pope, expanded)",
       "lectio": "“into the high clear air and the brightness of Zeus”",
       "note": "The book ends on the two armies’ roar rising to the aithēr — the bright upper air — and to ‘the radiance of Zeus’ (Dios augas): the daylight itself seen as the god’s brightness. Lectio keeps the literal pairing of clear air and the brightness of Zeus rather than flattening it to ‘heaven,’ preserving the old sense that the shining sky is the god."
     },
     {
       "locus": "Book 14, ~line 214",
       "phrase": "κεστὸς ἱμάς (kestos himas)",
-      "older": "“the cestus” (Pope), “the curiously embroidered girdle” (Butler)",
+      "older": "“the powerful cestus” (Pope), “the curiously embroidered girdle” (Butler)",
       "lectio": "“the embroidered band” — holding love, longing, and the soft talk of lovers",
       "note": "Aphrodite’s love-charm. The Greek himas is a worked leather strap (the word for reins or a boxing-thong), and kestos means ‘stitched, needle-pierced’ — not the soft Victorian ‘girdle’ the tradition settled on. Lectio keeps it a stitched band, and lists the three powers Homer names inside it: philotēs (love), himeros (longing), and oaristys — the murmured, coaxing talk of lovers, a thing most translators flatten to ‘allurement.’"
     },
@@ -333,14 +333,14 @@
     {
       "locus": "Book 15, line 186",
       "phrase": "ὁμότιμον (homotimon)",
-      "older": "“of like honour with himself” (Butler), “equal empire” (Pope)",
+      "older": "“of like honour with himself” (Butler), “No vassal god, nor of his train, am I” (Pope)",
       "lectio": "“of equal honor with him”",
       "note": "The hinge of Poseidon’s defiance. He and Zeus are homotimon — of equal honor, equal standing — because the world was split three ways by lot among the sons of Cronus: Poseidon the gray sea, Hades the misty dark, Zeus the wide sky, and earth and Olympus common to all. Lectio keeps this division literal and unsmoothed; it is the closest the poem comes to questioning whether Zeus’s rule is just, and Poseidon yields only to seniority, not to right."
     },
     {
       "locus": "Book 15, lines 362–364",
       "phrase": "ψάμαθον … ἀθύρματα … ἀθύρων (psamathon … athurmata … athurōn)",
-      "older": "“a house of sand … and then kicks it down again” (Butler), “the toys he made” (Pope, loosely)",
+      "older": "“a house of sand … and then kicks it down again” (Butler), “draws imagined houses in the sands” (Pope)",
       "lectio": "“builds his sand into toys and then, in play, kicks them flat again”",
       "note": "Apollo destroys the Greek wall as easily as a child wrecks his own sand-play. The Greek is not “house of sand” — there is no house in it. The child makes athurmata, playthings, out of sand (psamathos) and then scatters them, athurōn, “in play.” Lectio restores the actual image: not a castle, but the careless, total ease of a child knocking flat what he idly built — which is the point of the simile, the wall the Greeks sweated over undone like nothing."
     },
@@ -389,7 +389,7 @@
     {
       "locus": "Book 17, lines 446-447",
       "phrase": "οὐ μὲν γάρ τί πού ἐστιν ὀιζυρώτερον ἀνδρὸς (oudén oïzyrōteron andros)",
-      "older": "“of all creatures that live and move upon the earth there is none so pitiable as he is” (Butler), “of all that breathes… nothing so wretched as a man” (Pope)",
+      "older": "“of all creatures that live and move upon the earth there is none so pitiable as he is” (Butler), “What wretched creature of what wretched kind, / Than man more weak, calamitous, and blind?” (Pope)",
       "lectio": "“of all things that breathe and move upon the earth, there is nothing more wretched than a man”",
       "note": "Zeus’s reflection over the immortal horses of Achilles, who stand weeping like a gravestone for their dead charioteer. The line is the closest the Iliad comes to stating its own theme aloud — the god who cannot die pities the creature who must. Lectio keeps it plain and unhedged, refusing to soften ‘nothing more wretched’ (oïzyrōteron, more full of woe) into anything gentler, because the bleakness coming from the mouth of Zeus himself is the whole point; and it keeps the strangeness of the scene intact — deathless horses grieving, a god moved to pity by his own gift."
     },
@@ -425,7 +425,7 @@
       "locus": "Book 19, lines 91–138",
       "phrase": "Ἄτη (Atē)",
       "older": "“Folly, eldest of Jove’s daughters” (Butler, who lowercases and abstracts her); “vengeful Ate … Jove’s dread daughter” (Pope, who keeps the name)",
-      "lectio": "“Ate, eldest daughter of Zeus … ruin herself — the one who blinds us all”",
+      "lectio": "“Ate, eldest daughter of Zeus, is the one who blinds us all — ruin herself”",
       "note": "Agamemnon blames a goddess for the quarrel that opened the poem. Atē is delusion and the ruin it brings — a real divine figure who walks across men’s heads, never touching the ground, and trips them. Butler flattens her to “Folly,” a moral failing; but Atē is not a character flaw, she is a power from outside, and the proof is that she once blinded Zeus himself. Lectio keeps her name and her strangeness, the soft-footed goddess who blinds even the king of the gods — because the whole speech is Agamemnon arguing that his blindness came from somewhere larger than himself."
     },
     {

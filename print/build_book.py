@@ -33,6 +33,8 @@ ACCENT = "#9E3B2E"
 GOLD = "#B98A2E"
 PARCHMENT = "#F4EEE1"
 # Faces tried, in order, for a glyph the text face lacks (a macron with an acute, Greek).
+# A connection type that reads as a database key gets a plain label in print.
+THREAD_LABELS = {"shares-theme": "related reading"}
 FALLBACK = ["Libertinus Serif", "Iowan Old Style", "Baskerville"]
 
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII",
@@ -127,7 +129,7 @@ STRINGS = {
             "sandiegotech.org",
         ],
         "themes": "Themes",
-        "whoswho": "Who's who in Book I",
+        "whoswho": "People named in this book",
         "colophon": "Colophon",
         "colophon_1": "{title}, the Lectio Edition: {books} books, {secs} numbered sections.",
         "colophon_2": "The text is {font}. Headings and "
@@ -861,7 +863,7 @@ def build_typ(args) -> str:
         add(f'#prose(size: 9.2pt, fill: soft, indent: false)[{mk(S["threads_lede"])}]\n#v(8pt)\n')
         for c in explore["connections"]:
             add(f'''#block(spacing: 13pt, breakable: false)[
-  #rubric({tqs(c.get("type",""))}, size: 7pt, fill: gold)
+  #rubric({tqs(THREAD_LABELS.get(c.get("type",""), c.get("type","")))}, size: 7pt, fill: gold)
   #h(0.6em) #text(size: 10pt, style: "italic", fill: ink)[{mk(c.get("to",""))}]
   #v(4pt)
   #block(width: 100%)[#set par(justify: true, leading: 0.72em)
@@ -893,7 +895,8 @@ def build_typ(args) -> str:
                 add(f'#prose(size: 9.6pt, fill: ink, indent: false)[{mk(t)}]\n')
 
     # Colophon.
-    nsegs = sum(len(s["segments"]) for s in body_secs)
+    # Count what prints: a segment marked "omit" is kept only for its id.
+    nsegs = sum(1 for s in body_secs for g in s["segments"] if g.get("kind") != "omit")
     add('\n#rh.update(none)\n#pagebreak(to: "odd", weak: true)\n')
     add(f'#matter-title({tq(S["colophon"])}) #metadata(none) <note-colophon>\n')
     add(f'''#align(center, block(width: 82%)[
