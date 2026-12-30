@@ -32,6 +32,8 @@ SOFT = "#6B6355"
 ACCENT = "#9E3B2E"
 GOLD = "#B98A2E"
 PARCHMENT = "#F4EEE1"
+# Faces tried, in order, for a glyph the text face lacks (a macron with an acute, Greek).
+FALLBACK = ["Libertinus Serif", "Iowan Old Style", "Baskerville"]
 
 ROMAN = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII",
          "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI", "XXII",
@@ -53,8 +55,8 @@ STRINGS = {
         "rights_3": "The historical translations and the original from which this edition was made "
                     "are in the public domain. This rendering is Lectio's own edition, derived from "
                     "those public-domain sources — not a historical translation.",
-        "rights_4": "Set from the Lectio content bundle. Text, book arguments and notes are "
-                    "identical to those in the Lectio app.",
+        "rights_4": "This book is the printed form of the Lectio Edition. The same text is free "
+                    "to read at books.sandiegotech.org.",
         "rights_5": "Published by the San Diego Institute of Technology, a 501(c)(3) nonprofit · "
                     "San Diego, California · sandiegotech.org/lectio",
         "rights_6": "The Lectio Edition text is released under CC BY-NC 4.0 — free to read, share, "
@@ -82,33 +84,58 @@ STRINGS = {
                           "the Lectio Edition sets some runs of short sayings and quoted fragments as "
                           "sections of their own, so the counts can part company with the older "
                           "numbering toward the end of a book. Where you need to cite by the standard "
-                          "reference, check the passage against a historical translation — in the app, "
-                          "the Compare panel puts them side by side.",
+                          "reference, check the passage against a historical translation.",
+        "numbering_note_line": "#emph[On the numbering.] The paragraphs are numbered as they fall "
+                               "in this edition, book by book, so a passage can be found again. "
+                               "They are not the poem's line numbers. To cite by book and line, "
+                               "check the passage against a line-numbered translation.",
         "differs": "Where This Edition Differs",
         "differs_lede": "Places where the Lectio Edition departs from the older translations, and why.",
         "compare": "The Same Passage, Four Ways",
-        "compare_lede": "Book {book}, section {sec}, in every edition Lectio carries for this work — "
-                        "the modern rendering you have just read, the historical translations, and the "
-                        "original. In the app these sit side by side, aligned line for line; here they "
-                        "are set one after another.",
+        "compare_lede": "Book {book}, section {sec}, as this edition has it, as the older "
+                        "translations have it, and in the original where it is given. They are set "
+                        "one after another so the choices can be seen.",
         "this_edition": "The Lectio Edition",
         "modern_other": "The Lectio Edition",
         "original_head": "The original",
-        "editions": "The Other Editions in Lectio",
-        "editions_lede": "Every work in Lectio carries its modern edition and the public-domain texts "
-                         "behind it. The reader moves freely between them; they are listed here as "
-                         "they stand in the library.",
+        "editions": "The Texts Behind This Edition",
+        "editions_lede": "The public-domain texts this edition was made from and checked against. "
+                         "Each is free to read, beside this edition, at books.sandiegotech.org.",
         "threads": "Where This Book Leads",
-        "threads_lede": "The threads Lectio draws from this work to others in the library.",
+        "threads_lede": "Threads from this work to other great books.",
+        "about": "About Lectio and the Institute",
+        "about_lectio": "Lectio",
+        "about_lectio_text": [
+            "The greatest books ever written are free and almost entirely unread. What stops "
+            "most people is the way in. The free copy of each is a translation a century or more "
+            "old, and its English keeps even a native speaker at a distance.",
+            "Lectio brings the classics into clear, modern English. Each edition is faithful to "
+            "the original, with nothing cut and nothing summarized. It is made from the "
+            "public-domain translations and the original language together, then checked "
+            "against them. What was used, how it was made, and where it departs from the older "
+            "versions is printed in the book itself, as it is in this one.",
+            "Every volume is freely available to readers everywhere.",
+        ],
+        "about_sdit": "The San Diego Institute of Technology",
+        "about_sdit_text": [
+            "Lectio is the first project of the San Diego Institute of Technology, a California "
+            "501(c)(3) nonprofit founded in 2025. The Institute is building a four-year college "
+            "where artists and engineers learn, create, and work together. Students read the "
+            "great books, learn the mathematics and the code, and spend every semester on a "
+            "team that builds something.",
+            "Print sales support that work.",
+            "sandiegotech.org",
+        ],
         "themes": "Themes",
         "whoswho": "Who's who in Book I",
         "colophon": "Colophon",
-        "colophon_1": "{title} — the Lectio Edition — was set from the Lectio content bundle: "
-                      "{books} books, {secs} sections, the same text the reader carries.",
-        "colophon_2": "The text is {font}, Apple's serif, the face the app reads in. Headings and "
+        "colophon_1": "{title}, the Lectio Edition: {books} books, {secs} numbered sections.",
+        "colophon_2": "The text is {font}. Headings and "
                       "running heads are letterspaced small capitals; the section figures and rubrics "
                       "are set in a single rubrication red, after the medieval practice the design "
                       "language is named for. Trim {w} × {h} inches.",
+        "colophon_2_other": "The text is set in {font}. Headings and running heads are "
+                            "letterspaced small capitals. Trim {w} × {h} inches.",
     },
     "es": {
         "book": "Libro",
@@ -354,7 +381,7 @@ PREAMBLE = r"""
 #let accent = rgb("%(accent)s")
 #let gold = rgb("%(gold)s")
 #let paper = %(paper)s
-#let bodyfont = "%(bodyfont)s"
+#let bodyfont = ("%(bodyfont)s", %(fallback)s)
 
 #set document(title: %(doctitle)s, author: %(docauthor)s)
 
@@ -499,15 +526,30 @@ def build_typ(args) -> str:
     if args.overlay:
         S.update(json.loads(Path(args.overlay).read_text()).get("strings", {}))
 
+    # The compare page is named for how many editions the work really has, and a poem is
+    # cited by line, not by section.
+    ways = len(passage_across_editions(editions, ed["id"], args.compare_locus))
+    if ways in (2, 3):
+        S["compare"] = (S["compare"].replace("Four", ("Two", "Three")[ways - 2])
+                        .replace("cuatro", ("dos", "tres")[ways - 2]))
+    if work.get("referenceScheme") == "book.line":
+        S["compare_lede"] = (S["compare_lede"].replace("section {sec}", "line {sec}")
+                             .replace("sección {sec}", "verso {sec}"))
+
     prov = ed.get("provenance", {})
     chapters = {str(k): v for k, v in (enrich.get("chapters") or {}).items()}
 
     paper = f'rgb("{PARCHMENT}")' if args.paper == "parchment" else "white"
+    # --mono: a black-and-white press halftones every grey and every colour, and small type
+    # in a halftone prints ragged. So the whole book is set in solid black; the hierarchy is
+    # carried by size, italic and small capitals alone.
+    ink, soft, accent, gold = (("#000000",) * 4 if args.mono else (INK, SOFT, ACCENT, GOLD))
     L = []
     add = L.append
 
     add(PREAMBLE % dict(
-        ink=INK, soft=SOFT, accent=ACCENT, gold=GOLD, paper=paper, bodyfont=args.font,
+        ink=ink, soft=soft, accent=accent, gold=gold, paper=paper, bodyfont=args.font,
+        fallback=", ".join(f'"{f}"' for f in FALLBACK if f != args.font),
         doctitle=tq(work["title"]), docauthor=tq(work["author"]), lang=lang,
         booklabel=tq(S["book"]),
         pw=args.width, ph=args.height, mi=args.inside, mo=args.outside,
@@ -628,7 +670,9 @@ def build_typ(args) -> str:
             (S["compare"], "", "note-compare"),
             (S["editions"], "", "note-editions"),
             (S["threads"], "", "note-threads"),
+            (S.get("about", ""), "", "note-about"),
             (S["colophon"], "", "note-colophon")]
+    back = [r for r in back if r[0]]
 
     def toc_row(label, title, tag, roman=False):
         t = f' #h(0.5em) #text(size: 9pt, style: "italic", fill: soft)[{title}]' if title else ""
@@ -742,7 +786,7 @@ def build_typ(args) -> str:
         add(f'#datarow({tq(S["row_base"])}, {tqs(prov["baseTextLabel"])})\n')
     add(f'#datarow({tq(S["row_reference"])}, {tq(work.get("referenceScheme", ""))})\n')
     add('#v(12pt)\n')
-    add(f'#prose(size: 8.4pt, fill: soft, indent: false)[{S["numbering_note"]}]\n')
+    add(f'#prose(size: 8.4pt, fill: soft, indent: false)[{S.get("numbering_note_line", S["numbering_note"]) if work.get("referenceScheme") == "book.line" else S["numbering_note"]}]\n')
 
     # Divergences.
     divs = ed.get("divergences") or []
@@ -775,7 +819,7 @@ def build_typ(args) -> str:
         for e2, text in rowsx:
             head = edition_head(e2, ed["id"], S)
             grc = e2.get("language") == "grc"
-            font = ', font: "New York"' if grc else ""
+            font = ""
             add(f'''#block(spacing: 15pt)[
   #rubric({tqs(head)}, size: 7.4pt, fill: accent)
   #v(3pt)
@@ -839,6 +883,15 @@ def build_typ(args) -> str:
         add(f'#prose(size: 9pt, fill: ink, indent: false)'
             f'[{mk(" · ".join(dict.fromkeys(people)))}]\n')
 
+    # About the edition's publisher: what Lectio is and what the Institute is.
+    if S.get("about"):
+        add('\n#rh.update(none)\n#pagebreak(to: "odd", weak: true)\n')
+        add(f'#matter-title({tq(S["about"])}) #metadata(none) <note-about>\n')
+        for head, body in (("about_lectio", "about_lectio_text"), ("about_sdit", "about_sdit_text")):
+            add(f'#sublabel({tq(S[head])})\n')
+            for t in S[body]:
+                add(f'#prose(size: 9.6pt, fill: ink, indent: false)[{mk(t)}]\n')
+
     # Colophon.
     nsegs = sum(len(s["segments"]) for s in body_secs)
     add('\n#rh.update(none)\n#pagebreak(to: "odd", weak: true)\n')
@@ -848,7 +901,8 @@ def build_typ(args) -> str:
   #text(size: 9pt, fill: ink)[
     {mk(S["colophon_1"].format(title=work["title"], books=len(body_secs), secs=nsegs))}
     #v(9pt)
-    {mk(S["colophon_2"].format(font=args.font,
+    {mk((S["colophon_2"] if args.font == "New York" and not args.mono
+            else S.get("colophon_2_other", S["colophon_2"])).format(font=args.font,
                                w=args.width.replace("in", ""), h=args.height.replace("in", "")))}
     #v(9pt)
     #rubric("Lectio", size: 9pt, fill: ink, track: 0.34em)
@@ -871,6 +925,8 @@ def main() -> int:
     ap.add_argument("--out", default=None)
     ap.add_argument("--paper", choices=["white", "parchment"], default="white")
     ap.add_argument("--font", default="New York")
+    ap.add_argument("--mono", action="store_true",
+                    help="solid black throughout, for a black-and-white press")
     ap.add_argument("--width", default="5.5in")
     ap.add_argument("--height", default="8.5in")
     ap.add_argument("--inside", default="0.86in")
